@@ -1,11 +1,86 @@
-# HKUST · CIVL5220 · Fall 2026
-## Title
-## Important 
+# Reliable Text-to-Revit Generation for Modular Housing
 
-| Assessment Component | Weight | Due Date | Format / Length / Duration | Key Requirements |
-|---|---:|---|---|---|
-| Group Proposal | 5% | 13 Oct 2026 (Tuesday), 11:59pm | 1 page | Title, problem statement, proposed methodology, proposed work plan, expected results; grammar and clarity |
-| Project Progress Report | 5% | 3 Nov 2026 (Tuesday), 11:59pm | Max 10 pages | Title, problem statement, proposed and conducted methodology, completed and future work plan with schedule, preliminary results, expected results; grammar and clarity |
-| Project Progress Reporting | 3% | 24 Nov 2026 (Tuesday), 11:59pm | 2.5 minutes, 5 slides | Satisfactory project progress; clear presentation |
-| In-class Group Presentation | 8% | 15 Dec 2026 (Tuesday), 7:00pm–9:50pm, F2F, venue TBC | 10 minutes, including Q&A | Start with a cover slide and one summary slide, both with project title and team member information; smooth and clear delivery with logical organization; presentation skills (voice, eye contact, fluency, etc.); time management |
-| Group Report | 8% | 16 Dec 2026 (Wednesday), 11:59pm | Not specified | Grammar; organization of contents (with Executive Summary); clarity and writing style |
+HKUST · CIVL5220 · Fall 2026 · **Group 9**: LIN Fengyan, GAO Yuanyuan, Tu Tianyu, CHIU Ka Ho, ZHANG Meng
+
+We generate editable Revit models of MiC (modular integrated construction) flats from natural-language briefs.
+Our claim is that **dependency-aware local repair** produces more valid models than single-agent and unrestricted-repair
+baselines with the same budget. The repair patches only failing statements and their dependents, accepts a patch
+only if no previously satisfied constraint breaks, and rolls back otherwise.
+
+📌 **Start here:** [docs/PROJECT_LOG.md](docs/PROJECT_LOG.md) covers what is done, what is not, and who does what next.
+
+---
+
+## Architecture
+
+```
+ Part 1 · Data                                    Part 2 · Framework (framework/)
+ ─────────────                                    ───────────────────────────────
+ HK BD MiC drawings (PDF)                         brief (natural language)
+   │ pipeline/get_mic.py                            │
+   ▼                                                ▼
+ datasets/mic/raw_pdfs                            Planner ⬜ ──▶ requirement graph (typed constraints)
+   │ pipeline/split_mic.py                          │
+   ▼                                                ▼
+ datasets/mic/panels                              Coder ⬜ ──▶ program = Text2MBL C# subset → AST   dsl/ ✅
+   │ pipeline/pdf2json.py                           │
+   ▼                                                ▼
+ datasets/mic/extracted ⬜ ──┐                     Executor ──▶ snapshot           sim/ ✅ (Mac) · revit/ ⬜ (Revit 2025)
+   (unseen 2025–26 test set) │                      │
+                             ├──▶ evaluation ⬜      ▼
+ datasets/text2mbl ✅ ───────┘                     Verifier ⬜ ── failing constraints ──▶ Repairer ⬜
+   (396 gold records)                               ▲                                     │ patch
+                                                    └──────────── Gate ⬜ ◀────────────────┘
+                                          accept only if nothing that passed breaks; else roll back; ≤3 rounds
+```
+
+Key choices are explained in [docs/framework_design.md](docs/framework_design.md):
+- **Action language:** Text2MBL's relational C# API. Calls such as `new Module(..., module: m1, direction: "north")` are
+  themselves the dependency graph.
+- **No free-form C# from the LLM.** Programs are parsed into an AST. The Python simulator (macOS) and the Revit
+  interpreter execute the same AST and emit the same snapshot format.
+
+## Repository map
+
+| Path | What | Status |
+|---|---|---|
+| `framework/dsl/` | Signature table, parser (named and positional), printer, statement dependency graph | ✅ |
+| `framework/sim/` | Geometric simulator (modules, units, rooms, doors, holes, split/merge) and the snapshot format | ✅ reproduces 394/396 gold coordinates (the other 2 are wrong in the gold data) |
+| `framework/constraints/`, `repair/`, `agents/`, … | Verifier, repair, agents, baselines, evaluation | ⬜ see the log |
+| `revit/` | Original Text2MBL C# library (2022); the Revit 2025 bridge goes here | 🟡 [README](revit/README.md) |
+| `pipeline/` | Part 1 scripts: download, split and extract the BD MiC drawings | 🟡 `pdf2json.py` not run yet, and it emits a non-Text2MBL API |
+| `datasets/text2mbl/` | Gold data (authors' permission; do not redistribute) | ✅ [README](datasets/text2mbl/README.md) lists known data errors |
+| `datasets/mic/` | Our drawings: `raw_pdfs/` → `panels/` → `extracted/` | 🟡 [README](datasets/mic/README.md) |
+| `scripts/` | `validate_simulator.py`: parser and simulator checked against the gold data | ✅ |
+| `tests/` | Unit tests | ✅ 20 passing |
+| `docs/` | Project log, design, literature notes, course brief, proposal | |
+| `_local/` | **Not in git.** Personal or large local files (coursework, Revit models) | |
+
+## Quick start
+
+```bash
+uv run --group dev pytest                      # unit tests
+python3 scripts/validate_simulator.py          # parser + simulator vs Text2MBL gold
+```
+
+```python
+from framework.dsl import parse_program
+from framework.sim import simulate
+program, issues = parse_program(open("my_program.cs").read())
+snapshot = simulate(program)       # snapshot.modules / rooms / openings / diagnostics
+```
+
+Part 1 pipeline (run from the repo root): `pip install -r pipeline/requirements.txt`, then
+`python pipeline/pdf2json.py --dry-run --limit 1`. It needs `OPENAI_API_KEY` for real runs; keep keys in `.env`, which git ignores.
+
+## Deadlines
+
+| Assessment | Weight | Due | Format |
+|---|---:|---|---|
+| Group Proposal | 5% | 13 Oct 2026 ✅ | 1 page ([docs/deliverables/proposal.pdf](docs/deliverables/proposal.pdf)) |
+| Project Progress Report | 5% | 3 Nov 2026 | Max 10 pages |
+| Project Progress Reporting | 3% | **24 Nov 2026**, 11:59pm | 2.5 min, 5 slides |
+| In-class Group Presentation | 8% | 15 Dec 2026, 7:00–9:50pm | 10 min incl. Q&A; cover slide and summary slide with title and members |
+| Group Report | 8% | 16 Dec 2026, 11:59pm | With Executive Summary |
+
+Course brief and grading: [docs/course/project_description.pdf](docs/course/project_description.pdf).
