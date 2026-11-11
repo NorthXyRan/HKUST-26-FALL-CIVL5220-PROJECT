@@ -3,7 +3,7 @@
 Semantics follow the C# library in revit/text2mbl_csharp at the level of module/room
 rectangles and wall openings.  Known simplifications (to be calibrated against Revit):
   * walls are zero-thickness lines on rectangle boundaries (C# insets module walls 0.25 ft);
-  * a regular=false room is "host minus the other rooms", reported by its bounding box;
+  * whole / remainder rooms (regular=true/false on a whole host) are reported by the host's bounding box;
   * door recesses (set != "none") are recorded but not modelled geometrically.
 
 ``quirks="text2mbl"`` reproduces a bug in Text2MBL's coordinate.py so that our output can
@@ -221,11 +221,11 @@ class Simulator:
         env[stmt.var] = room
 
     def _Room_module(self, stmt, a, g, env, snap):
-        self._add_room(stmt, a, g("module").rect, "rect" if a["regular"] else "remainder", env, snap,
+        self._add_room(stmt, a, g("module").rect, "whole" if a["regular"] else "remainder", env, snap,
                        module=g("module").var)
 
     def _Room_unit(self, stmt, a, g, env, snap):
-        self._add_room(stmt, a, g("unit").rect, "rect" if a["regular"] else "remainder", env, snap)
+        self._add_room(stmt, a, g("unit").rect, "whole" if a["regular"] else "remainder", env, snap)
 
     def _Room_central(self, stmt, a, g, env, snap):
         _positive(("length", a["length"]), ("width", a["width"]))

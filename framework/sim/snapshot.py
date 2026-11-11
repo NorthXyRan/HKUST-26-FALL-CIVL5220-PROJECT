@@ -86,7 +86,7 @@ class RoomGeom:
     var: str
     name: str
     rect: Rect                         # bounding box (equal to region for kind == "rect")
-    kind: Literal["rect", "remainder"]  # remainder = host minus the other rooms in it
+    kind: Literal["rect", "whole", "remainder"]  # whole = the entire host; remainder = host minus its other rooms
     unit: str
     module: str | None
     open: bool                         # True: boundary lines instead of walls
