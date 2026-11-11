@@ -1,0 +1,14 @@
+[project]
+name = "civl5220-text2revit"
+version = "0.1.0"
+description = "Group 9: reliable text-to-Revit generation for modular housing (multi-agent + dependency-aware repair)"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+# pdf2json.py / split_mic.py dependencies live in requirements.txt
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
