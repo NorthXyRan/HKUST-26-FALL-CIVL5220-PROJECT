@@ -3,10 +3,10 @@
 Install:
     python -m pip install pypdfium2 Pillow 'pydantic>=2.7'
 
-Run from the project directory containing mic_input:
+Run from the repository root:
     export OPENAI_API_KEY='your-api-key'
-    python pdf2json.py --input mic_input --output mic_json --limit 2
-    python pdf2json.py --input mic_input --output mic_json
+    python pipeline/pdf2json.py --input datasets/mic/panels --output datasets/mic/extracted --limit 2
+    python pipeline/pdf2json.py --input datasets/mic/panels --output datasets/mic/extracted
 
 Useful options:
     --allow-estimates       Permit explicitly labelled schematic estimates.
@@ -458,8 +458,8 @@ def convert_pdf(pdf_path: Path, input_root: Path, output_root: Path,
 
 def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--input", type=Path, default=Path("mic_input"), help="PDF file or directory (recursive)")
-    parser.add_argument("--output", type=Path, default=Path("mic_json"))
+    parser.add_argument("--input", type=Path, default=Path("datasets/mic/panels"), help="PDF file or directory (recursive)")
+    parser.add_argument("--output", type=Path, default=Path("datasets/mic/extracted"))
     parser.add_argument("--model", default=os.getenv("OPENAI_MODEL", "gpt-5.5"))
     parser.add_argument("--limit", type=int, default=0, help="Maximum PDFs; 0 means all")
     parser.add_argument("--allow-estimates", action="store_true")

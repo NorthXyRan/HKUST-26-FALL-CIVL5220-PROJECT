@@ -1,0 +1,8 @@
+# Part 1 data pipeline (get_mic.py, split_mic.py, pdf2json.py)
+requests>=2.31          # get_mic.py
+beautifulsoup4>=4.12    # get_mic.py
+numpy>=1.24             # split_mic.py
+Pillow>=10.1            # split_mic.py, pdf2json.py
+pypdfium2>=4.30         # split_mic.py, pdf2json.py
+pypdf>=5.0              # split_mic.py
+pydantic>=2.7           # pdf2json.py

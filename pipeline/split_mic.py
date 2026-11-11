@@ -318,8 +318,8 @@ def preview(image, area, boxes, path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('input', nargs='?', type=Path, default=Path('mic_data'))
-    parser.add_argument('output', nargs='?', type=Path, default=Path('mic_input'))
+    parser.add_argument('input', nargs='?', type=Path, default=Path('datasets/mic/raw_pdfs'))
+    parser.add_argument('output', nargs='?', type=Path, default=Path('datasets/mic/panels'))
     parser.add_argument('--pattern', default='*.pdf', help='Filename glob, default *.pdf; recursive search')
     parser.add_argument('--dpi', type=int, default=120, help='Detection/rendering resolution (default 120)')
     parser.add_argument('--gap', type=float, default=.006,

@@ -1,0 +1,33 @@
+# Local-only files: personal coursework, large Revit/Navisworks models, scratch.
+# Anything under _local/ is never pushed.
+_local/
+
+# macOS
+.DS_Store
+
+# Large BIM files anywhere else (share via OneDrive/Teams, not git)
+*.rvt
+*.rfa
+*.rws
+*.nwd
+*.nwc
+*.ifc
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets (API keys etc.)
+.env
+.env.*
+
+# pdf2json.py caches/previews (the extracted dataset itself IS committed)
+datasets/mic/extracted/_cache/
+datasets/mic/extracted/_previews/
+
+# Experiment outputs (commit summaries, not raw runs)
+runs/

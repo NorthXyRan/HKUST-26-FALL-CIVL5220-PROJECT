@@ -1,4 +1,0 @@
-numpy>=1.24
-Pillow>=10.1
-pypdfium2>=4.30
-pypdf>=5.0

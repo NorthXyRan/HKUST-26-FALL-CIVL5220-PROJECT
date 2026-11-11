@@ -10,7 +10,7 @@ def download_mic_pdfs():
         "concrete": "https://www.bd.gov.hk/en/resources/codes-and-references/modular-integrated-construction/mic_concreteList.html"
     }
     
-    output_dir = "mic_data"
+    output_dir = "datasets/mic/raw_pdfs"
 
     # Create the target directory if it doesn't exist
     os.makedirs(output_dir, exist_ok=True)
