@@ -1,0 +1,134 @@
+[
+  {
+    "k": 1,
+    "method": "no repair",
+    "n": 240,
+    "success": 13.3,
+    "gold_sat": 93.2,
+    "iou": 86.18,
+    "regressions": 0,
+    "records_with_regressions": 0,
+    "sim_evals": 0
+  },
+  {
+    "k": 1,
+    "method": "search, scope=dependency, gate=strict (ours)",
+    "n": 240,
+    "success": 81.7,
+    "gold_sat": 98.4,
+    "iou": 97.83,
+    "regressions": 0,
+    "records_with_regressions": 0,
+    "sim_evals": 29164
+  },
+  {
+    "k": 1,
+    "method": "search, scope=dependency, gate=total",
+    "n": 240,
+    "success": 81.2,
+    "gold_sat": 98.4,
+    "iou": 97.83,
+    "regressions": 1,
+    "records_with_regressions": 1,
+    "sim_evals": 29125
+  },
+  {
+    "k": 1,
+    "method": "search, scope=all, gate=strict",
+    "n": 240,
+    "success": 82.5,
+    "gold_sat": 98.8,
+    "iou": 98.14,
+    "regressions": 0,
+    "records_with_regressions": 0,
+    "sim_evals": 66743
+  },
+  {
+    "k": 2,
+    "method": "no repair",
+    "n": 240,
+    "success": 2.9,
+    "gold_sat": 87.6,
+    "iou": 79.74,
+    "regressions": 0,
+    "records_with_regressions": 0,
+    "sim_evals": 0
+  },
+  {
+    "k": 2,
+    "method": "search, scope=dependency, gate=strict (ours)",
+    "n": 240,
+    "success": 55.4,
+    "gold_sat": 96.4,
+    "iou": 93.84,
+    "regressions": 0,
+    "records_with_regressions": 0,
+    "sim_evals": 54821
+  },
+  {
+    "k": 2,
+    "method": "search, scope=dependency, gate=total",
+    "n": 240,
+    "success": 55.8,
+    "gold_sat": 96.3,
+    "iou": 93.88,
+    "regressions": 2,
+    "records_with_regressions": 2,
+    "sim_evals": 54803
+  },
+  {
+    "k": 2,
+    "method": "search, scope=all, gate=strict",
+    "n": 240,
+    "success": 38.3,
+    "gold_sat": 95.7,
+    "iou": 93.11,
+    "regressions": 0,
+    "records_with_regressions": 0,
+    "sim_evals": 81337
+  },
+  {
+    "k": 3,
+    "method": "no repair",
+    "n": 240,
+    "success": 1.7,
+    "gold_sat": 82.2,
+    "iou": 71.73,
+    "regressions": 0,
+    "records_with_regressions": 0,
+    "sim_evals": 0
+  },
+  {
+    "k": 3,
+    "method": "search, scope=dependency, gate=strict (ours)",
+    "n": 240,
+    "success": 28.7,
+    "gold_sat": 92.7,
+    "iou": 88.15,
+    "regressions": 0,
+    "records_with_regressions": 0,
+    "sim_evals": 68579
+  },
+  {
+    "k": 3,
+    "method": "search, scope=dependency, gate=total",
+    "n": 240,
+    "success": 28.7,
+    "gold_sat": 92.7,
+    "iou": 88.08,
+    "regressions": 3,
+    "records_with_regressions": 3,
+    "sim_evals": 68607
+  },
+  {
+    "k": 3,
+    "method": "search, scope=all, gate=strict",
+    "n": 240,
+    "success": 21.7,
+    "gold_sat": 92.0,
+    "iou": 86.24,
+    "regressions": 0,
+    "records_with_regressions": 0,
+    "sim_evals": 84860
+  }
+]

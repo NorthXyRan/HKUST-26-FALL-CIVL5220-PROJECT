@@ -19,18 +19,18 @@ only if no previously satisfied constraint breaks, and rolls back otherwise.
  HK BD MiC drawings (PDF)                         brief (natural language)
    │ pipeline/get_mic.py                            │
    ▼                                                ▼
- datasets/mic/raw_pdfs                            Planner ⬜ ──▶ requirement graph (typed constraints)
+ datasets/mic/raw_pdfs                            Planner ✅ ──▶ requirement graph (typed constraints)
    │ pipeline/split_mic.py                          │
    ▼                                                ▼
- datasets/mic/panels                              Coder ⬜ ──▶ program = Text2MBL C# subset → AST   dsl/ ✅
+ datasets/mic/panels                              Coder ✅ ──▶ program = Text2MBL C# subset → AST   dsl/ ✅
    │ pipeline/pdf2json.py                           │
    ▼                                                ▼
  datasets/mic/extracted ⬜ ──┐                     Executor ──▶ snapshot           sim/ ✅ (Mac) · revit/ ⬜ (Revit 2025)
    (unseen 2025–26 test set) │                      │
-                             ├──▶ evaluation ⬜      ▼
- datasets/text2mbl ✅ ───────┘                     Verifier ⬜ ── failing constraints ──▶ Repairer ⬜
+                             ├──▶ evaluation ✅      ▼
+ datasets/text2mbl ✅ ───────┘                     Verifier ✅ ── failing constraints ──▶ Repairer ✅
    (396 gold records)                               ▲                                     │ patch
-                                                    └──────────── Gate ⬜ ◀────────────────┘
+                                                    └──────────── Gate ✅ ◀────────────────┘
                                           accept only if nothing that passed breaks; else roll back; ≤3 rounds
 ```
 
@@ -46,32 +46,36 @@ Key choices are explained in [docs/framework_design.md](docs/framework_design.md
 |---|---|---|
 | `framework/dsl/` | Signature table, parser (named and positional), printer, statement dependency graph | ✅ |
 | `framework/sim/` | Geometric simulator (modules, units, rooms, doors, holes, split/merge) and the snapshot format | ✅ reproduces 394/396 gold coordinates (the other 2 are wrong in the gold data) |
-| `framework/constraints/`, `repair/`, `agents/`, … | Verifier, repair, agents, baselines, evaluation | ⬜ see the log |
+| `framework/constraints/` | Verifier: 14 constraint types + 5 well-formedness rules; `derive` builds the requirement graph from a gold program | ✅ |
+| `framework/agents/` | LLM layer (OpenAI/Anthropic, no SDK) and the Planner / Coder / Rewriter / Repairer agents, plus offline oracles | ✅ v1, not yet run with a real LLM |
+| `framework/core.py`, `repair.py`, `orchestrator.py` | Candidate state; scope / search / gate; one loop with every method as a `Strategy` preset | ✅ |
+| `framework/eval.py` | `python -m framework.eval`: runs a method on Text2MBL briefs and judges it against gold | ✅ |
 | `revit/` | Original Text2MBL C# library (2022); the Revit 2025 bridge goes here | 🟡 [README](revit/README.md) |
 | `pipeline/` | Part 1 scripts: download, split and extract the BD MiC drawings | 🟡 `pdf2json.py` not run yet, and it emits a non-Text2MBL API |
 | `datasets/text2mbl/` | Gold data (authors' permission; do not redistribute) | ✅ [README](datasets/text2mbl/README.md) lists known data errors |
 | `datasets/mic/` | Our drawings: `raw_pdfs/` → `panels/` → `extracted/` | 🟡 [README](datasets/mic/README.md) |
-| `scripts/` | `validate_simulator.py`: parser and simulator checked against the gold data | ✅ |
-| `tests/` | Unit tests | ✅ 20 passing |
-| `docs/` | Project log, design, literature notes, course brief, proposal | |
+| `scripts/` | `validate_simulator.py` (simulator vs gold), `check_dataset.py` (dataset acceptance), `offline_repair_experiment.py` | ✅ |
+| `tests/` | Unit tests, including agents with a fake LLM | ✅ 30 passing |
+| `docs/` | Project log, design, data spec, results, literature notes, course brief, proposal | |
 | `_local/` | **Not in git.** Personal or large local files (coursework, Revit models) | |
 
 ## Quick start
 
 ```bash
-uv run --group dev pytest                      # unit tests
-python3 scripts/validate_simulator.py          # parser + simulator vs Text2MBL gold
+uv run --group dev pytest                                   # 30 unit tests
+python3 scripts/validate_simulator.py                       # simulator vs Text2MBL gold
+python3 scripts/offline_repair_experiment.py                # repair experiment, no LLM needed (~5 min)
+python3 -m framework.eval --method ours --llm openai:gpt-4.1 --limit 10 -v    # needs a key in .env
 ```
 
-```python
-from framework.dsl import parse_program
-from framework.sim import simulate
-program, issues = parse_program(open("my_program.cs").read())
-snapshot = simulate(program)       # snapshot.modules / rooms / openings / diagnostics
-```
+Methods (`--method`): `one_shot`, `single_agent`, `unrestricted`, `ours`, `ours-no_{gate,scope,search,plan}`, `search_only*`.
+API keys go in `.env` (`OPENAI_API_KEY=...` / `ANTHROPIC_API_KEY=...`); git ignores it.
+
+Results so far: [docs/results/offline_repair.md](docs/results/offline_repair.md).
+All data must follow [docs/data_spec.md](docs/data_spec.md); check a dataset file with `python3 scripts/check_dataset.py <file>`.
 
 Part 1 pipeline (run from the repo root): `pip install -r pipeline/requirements.txt`, then
-`python pipeline/pdf2json.py --dry-run --limit 1`. It needs `OPENAI_API_KEY` for real runs; keep keys in `.env`, which git ignores.
+`python pipeline/pdf2json.py --dry-run --limit 1`.
 
 ## Deadlines
 

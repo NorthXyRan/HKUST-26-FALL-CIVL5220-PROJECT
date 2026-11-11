@@ -142,14 +142,14 @@ Group 9 · 2026-11-11 · v1，已确认（2026-11-11）。依据见 [reference_n
 
 ```
 framework/
-  dsl/          ✅ signatures.py  parser.py  printer.py  graph.py
-  sim/          ✅ snapshot.py  simulator.py  compat.py
-  constraints/  ⬜ types.py  derive.py  check.py
-  repair/       ⬜ scope.py  search.py  gate.py
-  agents/       ⬜ planner.py  coder.py  repairer.py  prompts/
-  baselines/    ⬜ one_shot.py  single_agent.py  unrestricted.py
-  eval/         ⬜ run_eval.py  metrics.py
-  ⬜ orchestrator.py  llm.py  budget.py
+  dsl/              ✅ signatures.py  parser.py  printer.py  graph.py
+  sim/              ✅ snapshot.py  simulator.py  compat.py
+  constraints/      ✅ core.py（注册表 / World / verify）  types.py（14 种约束 + 5 条良构性规则）  derive.py
+  agents/           ✅ llm.py  prompts.py  agents.py（Planner / Coder / Rewriter / Repairer + 离线 oracle）
+  core.py           ✅ Candidate + evaluate()
+  repair.py         ✅ scope / search / gate / apply_patch
+  orchestrator.py   ✅ 唯一的循环；所有方法都是 Strategy 配置
+  eval.py           ✅ 和金标准对比的评测
 revit/
   text2mbl_csharp/  ✅ 原版 C# 库（Revit 2022）
   RevitBridge/      ⬜ 移植到 2025 的库 + 解释器 + HTTP
