@@ -1,0 +1,619 @@
+{
+  "source_pdf": "steel_MIC0142025_GL.pdf",
+  "sha256": "2911f10c0f9689d143d0c3fda8d790b1eb1b8e09b12fd9863888d1edb233dd37",
+  "extraction_method": "assistant_visual_transcription_of_local_pdf",
+  "scope": "residential_candidate",
+  "policy": "printed_or_dimension_chain_only_no_estimates",
+  "notes": [
+    "Only the actually drawn plans are transcribed. Mirrored types mentioned in titles are not fabricated as new examples."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type A",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 114,
+                  "y": 2517,
+                  "length": 830,
+                  "width": 1898
+                },
+                "basis": "derived",
+                "evidence": "Clear bathroom 830 x 1898; x=114; y=4600-185-1898=2517. Uses printed clear dimensions, not outside dimensions including wall thickness.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen is labelled. The 850 dimension is the clear activity space measured from the counter front, not a complete kitchen depth.",
+                "module_id": "m1"
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN occupies the remaining area. A remainder annotation needs the completed kitchen boundary.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door symbol visible; clear opening and along-wall location are not dimensioned."
+              }
+            ],
+            "notes": [
+              "Complete the kitchen rectangle from an explicitly dimensioned counter depth/boundary.",
+              "Entry and bathroom/cubicle doors are visible without complete opening widths and offsets."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Complete the kitchen rectangle from an explicitly dimensioned counter depth/boundary.",
+            "Entry and bathroom/cubicle doors are visible without complete opening widths and offsets."
+          ],
+          "annotations": {
+            "rooms": {
+              "bathroom": {
+                "open": false
+              }
+            }
+          }
+        }
+      ],
+      "excluded_views": [
+        "Section 2 is not another dwelling."
+      ]
+    },
+    {
+      "page": 2,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type B",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 1856,
+                  "y": 4317,
+                  "length": 830,
+                  "width": 1898
+                },
+                "basis": "derived",
+                "evidence": "Clear bathroom 830 x 1898; x=1856; y=6400-185-1898=4317. Uses printed clear dimensions, not outside dimensions including wall thickness.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen is labelled. The 850 dimension is the clear activity space measured from the counter front, not a complete kitchen depth.",
+                "module_id": "m1"
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN occupies the remaining area. A remainder annotation needs the completed kitchen boundary.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door symbol visible; clear opening and along-wall location are not dimensioned."
+              }
+            ],
+            "notes": [
+              "Complete the kitchen rectangle from an explicitly dimensioned counter depth/boundary.",
+              "Entry and bathroom/cubicle doors are visible without complete opening widths and offsets."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Complete the kitchen rectangle from an explicitly dimensioned counter depth/boundary.",
+            "Entry and bathroom/cubicle doors are visible without complete opening widths and offsets."
+          ],
+          "annotations": {
+            "rooms": {
+              "bathroom": {
+                "open": false
+              }
+            }
+          }
+        }
+      ],
+      "excluded_views": [
+        "Section 2 is not another dwelling."
+      ]
+    },
+    {
+      "page": 3,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type C",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 4600
+                },
+                "basis": "derived",
+                "evidence": "Two 2800 mm modules separated by a printed 20 mm joint: x2=2800+20=2820."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 114,
+                  "y": 2517,
+                  "length": 830,
+                  "width": 1898
+                },
+                "basis": "derived",
+                "evidence": "Clear bathroom 830 x 1898; x=114; y=4600-185-1898=2517. Uses printed clear dimensions, not outside dimensions including wall thickness.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen is labelled. The 850 dimension is the clear activity space measured from the counter front, not a complete kitchen depth.",
+                "module_id": "m1"
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN occupies the remaining area. A remainder annotation needs the completed kitchen boundary.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door symbol visible; clear opening and along-wall location are not dimensioned."
+              }
+            ],
+            "notes": [
+              "Complete the kitchen rectangle from an explicitly dimensioned counter depth/boundary.",
+              "Entry and bathroom/cubicle doors are visible without complete opening widths and offsets.",
+              "Left top chain uses 1661; its components sum to 2801 rather than the 2800 overall module width. Check 1 mm drafting/rounding discrepancy."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Complete the kitchen rectangle from an explicitly dimensioned counter depth/boundary.",
+            "Entry and bathroom/cubicle doors are visible without complete opening widths and offsets.",
+            "Left top chain uses 1661; its components sum to 2801 rather than the 2800 overall module width. Check 1 mm drafting/rounding discrepancy."
+          ],
+          "annotations": {
+            "rooms": {
+              "bathroom": {
+                "open": false
+              }
+            }
+          }
+        }
+      ],
+      "excluded_views": [
+        "Section 2 is not another dwelling."
+      ]
+    },
+    {
+      "page": 4,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type D",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 6400
+                },
+                "basis": "derived",
+                "evidence": "Two 2800 mm modules separated by a printed 20 mm joint: x2=2800+20=2820."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 114,
+                  "y": 4317,
+                  "length": 830,
+                  "width": 1898
+                },
+                "basis": "derived",
+                "evidence": "Clear bathroom 830 x 1898; x=114; y=6400-185-1898=4317. Uses printed clear dimensions, not outside dimensions including wall thickness.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen is labelled. The 850 dimension is the clear activity space measured from the counter front, not a complete kitchen depth.",
+                "module_id": "m1"
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN occupies the remaining area. A remainder annotation needs the completed kitchen boundary.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door symbol visible; clear opening and along-wall location are not dimensioned."
+              }
+            ],
+            "notes": [
+              "Complete the kitchen rectangle from an explicitly dimensioned counter depth/boundary.",
+              "Entry and bathroom/cubicle doors are visible without complete opening widths and offsets.",
+              "Left top chain uses 1661; its components sum to 2801 rather than the 2800 overall module width. Check 1 mm drafting/rounding discrepancy."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Complete the kitchen rectangle from an explicitly dimensioned counter depth/boundary.",
+            "Entry and bathroom/cubicle doors are visible without complete opening widths and offsets.",
+            "Left top chain uses 1661; its components sum to 2801 rather than the 2800 overall module width. Check 1 mm drafting/rounding discrepancy."
+          ],
+          "annotations": {
+            "rooms": {
+              "bathroom": {
+                "open": false
+              }
+            }
+          }
+        }
+      ],
+      "excluded_views": [
+        "Section 2 is not another dwelling."
+      ]
+    },
+    {
+      "page": 5,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type E",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 6400
+                },
+                "basis": "derived",
+                "evidence": "Two 2800 mm modules separated by a printed 20 mm joint: x2=2800+20=2820."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 114,
+                  "y": 3751,
+                  "length": 1972,
+                  "width": 2465
+                },
+                "basis": "derived",
+                "evidence": "Clear bathroom 1972 x 2465; x=114; y=6400-184-2465=3751. Uses printed clear dimensions, not outside dimensions including wall thickness.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen is labelled. The 850 dimension is the clear activity space measured from the counter front, not a complete kitchen depth.",
+                "module_id": "m2"
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN occupies the remaining area. A remainder annotation needs the completed kitchen boundary.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m2",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "east",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door symbol visible; clear opening and along-wall location are not dimensioned."
+              }
+            ],
+            "notes": [
+              "Complete the kitchen rectangle from an explicitly dimensioned counter depth/boundary.",
+              "Entry and bathroom/cubicle doors are visible without complete opening widths and offsets.",
+              "Right clear-width top dimension chain and the overall 5620/2800/20/2800 chain need reconciliation; retain their printed values, do not adjust them silently."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Complete the kitchen rectangle from an explicitly dimensioned counter depth/boundary.",
+            "Entry and bathroom/cubicle doors are visible without complete opening widths and offsets.",
+            "Right clear-width top dimension chain and the overall 5620/2800/20/2800 chain need reconciliation; retain their printed values, do not adjust them silently."
+          ],
+          "annotations": {
+            "rooms": {
+              "bathroom": {
+                "open": false
+              }
+            }
+          }
+        }
+      ],
+      "excluded_views": [
+        "Section 2 is not another dwelling."
+      ]
+    }
+  ]
+}

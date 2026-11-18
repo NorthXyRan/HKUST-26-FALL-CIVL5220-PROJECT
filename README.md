@@ -25,7 +25,7 @@ only if no previously satisfied constraint breaks, and rolls back otherwise.
  datasets/mic/panels                              Coder ✅ ──▶ program = Text2MBL C# subset → AST   dsl/ ✅
    │ pipeline/pdf2json.py                           │
    ▼                                                ▼
- datasets/mic/extracted ⬜ ──┐                     Executor ──▶ snapshot           sim/ ✅ (Mac) · revit/ ⬜ (Revit 2025)
+ datasets/mic/extracted ✅ ──┐                     Executor ──▶ snapshot           sim/ ✅ (Mac) · revit/ ⬜ (Revit 2025)
    (unseen 2025–26 test set) │                      │
                              ├──▶ evaluation ✅      ▼
  datasets/text2mbl ✅ ───────┘                     Verifier ✅ ── failing constraints ──▶ Repairer ✅
@@ -51,18 +51,18 @@ Key choices are explained in [docs/framework_design.md](docs/framework_design.md
 | `framework/core.py`, `repair.py`, `orchestrator.py` | Candidate state; scope / search / gate; one loop with every method as a `Strategy` preset | ✅ |
 | `framework/eval.py` | `python -m framework.eval`: runs a method on Text2MBL briefs and judges it against gold | ✅ |
 | `revit/` | Original Text2MBL C# library (2022); the Revit 2025 bridge goes here | 🟡 [README](revit/README.md) |
-| `pipeline/` | Part 1 scripts: download, split and extract the BD MiC drawings | 🟡 `pdf2json.py` not run yet, and it emits a non-Text2MBL API |
+| `pipeline/` | Part 1 scripts: download, split, extract and convert BD MiC drawings | ✅ Text2MBL conversion; reviewed source annotations with labelled estimates |
 | `datasets/text2mbl/` | Gold data (authors' permission; do not redistribute) | ✅ [README](datasets/text2mbl/README.md) lists known data errors |
-| `datasets/mic/` | Our drawings: `raw_pdfs/` → `panels/` → `extracted/` | 🟡 [README](datasets/mic/README.md) |
+| `datasets/mic/` | Our drawings: `raw_pdfs/` → `panels/` → `extracted/` | ✅ 78 briefs / 39 deduplicated schematic layouts; [handoff](datasets/mic/README.md) |
 | `scripts/` | `validate_simulator.py` (simulator vs gold), `check_dataset.py` (dataset acceptance), `offline_repair_experiment.py` | ✅ |
-| `tests/` | Unit tests, including agents with a fake LLM | ✅ 30 passing |
+| `tests/` | Unit tests, including agents, source-to-Text2MBL conversion and offline curation | ✅ 106 passing with pipeline dependencies |
 | `docs/` | Project log, design, data spec, results, literature notes, course brief, proposal | |
 | `_local/` | **Not in git.** Personal or large local files (coursework, Revit models) | |
 
 ## Quick start
 
 ```bash
-uv run --group dev pytest                                   # 30 unit tests
+uv run --group dev pytest                                   # replay tests also need pipeline dependencies
 python3 scripts/validate_simulator.py                       # simulator vs Text2MBL gold
 python3 scripts/offline_repair_experiment.py                # repair experiment, no LLM needed (~5 min)
 python3 -m framework.eval --method ours --llm openai:gpt-4.1 --limit 10 -v    # needs a key in .env
@@ -75,7 +75,22 @@ Results so far: [docs/results/offline_repair.md](docs/results/offline_repair.md)
 All data must follow [docs/data_spec.md](docs/data_spec.md); check a dataset file with `python3 scripts/check_dataset.py <file>`.
 
 Part 1 pipeline (run from the repo root): `pip install -r pipeline/requirements.txt`, then
-`python pipeline/pdf2json.py --dry-run --limit 1`.
+`python pipeline/pdf2json.py --dry-run --limit 1`. The default input is the original sheets and only
+2025–2026 MIC groups are selected. Configure `OPENAI_API_KEY` and `OPENAI_MODEL` in `.env` to extract;
+`--from-extraction <audit.json>` rebuilds offline. See [docs/data_spec.md](docs/data_spec.md) §6.
+The completed MiC set needs no API key to rebuild:
+
+```bash
+python scripts/curate_mic.py --source-dir datasets/mic/estimated_extractions --allow-estimates
+python scripts/review_mic.py
+python scripts/check_dataset.py datasets/mic/extracted/unseen.json
+```
+
+`unseen.json` contains 39 deduplicated layout programs with d1/d2 (78 records), reserved for evaluation.
+The user authorized plan-proportion estimates for missing measurements; those are labelled in every record.
+All files pass the dataset checker with 0 errors / 0 warnings. The review report and layout previews are in
+`datasets/mic/extracted/`; native Revit execution and source-design overlap remain separate checks. See
+[data spec §7](docs/data_spec.md#7-reviewed-manual-curation-no-extra-api-key).
 
 ## Deadlines
 

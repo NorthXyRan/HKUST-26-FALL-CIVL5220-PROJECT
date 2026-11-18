@@ -28,12 +28,16 @@ REQUIRED = ("id", "description", "code", "coordinate")
 
 def check(records: list[dict], quirks: str | None) -> tuple[list[str], list[str]]:
     errors, warnings = [], []
+    if not records:
+        errors.append("Dataset contains no records")
     ids = Counter(r.get("id") for r in records)
     for dup, n in ids.items():
         if n > 1:
             errors.append(f"id {dup!r} appears {n} times")
     for r in records:
         rid = r.get("id", "?")
+        if (r.get("extras") or {}).get("completeness") == "partial":
+            errors.append(f"{rid}: partial drawing annotation; complete missing dimensions before using as gold")
         if missing := [k for k in REQUIRED if not r.get(k)]:
             errors.append(f"{rid}: missing {missing}")
             continue

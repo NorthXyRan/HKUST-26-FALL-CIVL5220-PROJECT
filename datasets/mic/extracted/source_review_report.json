@@ -1,0 +1,632 @@
+{
+  "policy": "user_authorized_labelled_estimates",
+  "source_pdfs": 7,
+  "reviewed_pages": 28,
+  "residential_views_needing_completion": 0,
+  "partial_draft_records": 0,
+  "complete_records": 90,
+  "reviews": [
+    {
+      "pdf": "concrete_MIC0182025_GL.pdf",
+      "mic": "concrete_MIC0182025",
+      "scope": "residential_candidate",
+      "notes": [
+        "Overall dimensions are explicit, but internal room dimensions and D1/D6 opening offsets are absent from this sheet.",
+        "Estimation authorized by the user after initial strict transcription. See each object basis/evidence and original_geometry."
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "excluded_views": [
+            "Elevation A views are not additional flats."
+          ],
+          "layouts": [
+            {
+              "id": "mic_concrete_MIC0182025_p001_l01",
+              "name": "Type A",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            },
+            {
+              "id": "mic_concrete_MIC0182025_p001_l02",
+              "name": "Type B",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf": "concrete_MIC0192025_GL.pdf",
+      "mic": "concrete_MIC0192025",
+      "scope": "residential_candidate",
+      "notes": [
+        "Estimation authorized by the user after initial strict transcription. See each object basis/evidence and original_geometry."
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "excluded_views": [],
+          "layouts": [
+            {
+              "id": "mic_concrete_MIC0192025_p001_l01",
+              "name": "Unit Type 1B",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 10
+            },
+            {
+              "id": "mic_concrete_MIC0192025_p001_l02",
+              "name": "Unit Type 2B",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf": "steel_MIC0012025_GL.pdf",
+      "mic": "steel_MIC0012025",
+      "scope": "residential_candidate",
+      "notes": [
+        "Eight separate residential views are drawn. Do not combine unrelated module alternatives into one flat.",
+        "Some overall dimensions include corridor slabs.",
+        "Estimation authorized by the user after initial strict transcription. See each object basis/evidence and original_geometry."
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "excluded_views": [],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC0012025_p001_l01",
+              "name": "Module 1",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            },
+            {
+              "id": "mic_steel_MIC0012025_p001_l02",
+              "name": "Module 3",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            },
+            {
+              "id": "mic_steel_MIC0012025_p001_l03",
+              "name": "Modules 5 and 6",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 8
+            },
+            {
+              "id": "mic_steel_MIC0012025_p001_l04",
+              "name": "Modules 9 and 10",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            },
+            {
+              "id": "mic_steel_MIC0012025_p001_l05",
+              "name": "Module 2",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            },
+            {
+              "id": "mic_steel_MIC0012025_p001_l06",
+              "name": "Module 4",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            },
+            {
+              "id": "mic_steel_MIC0012025_p001_l07",
+              "name": "Modules 7 and 8",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 8
+            },
+            {
+              "id": "mic_steel_MIC0012025_p001_l08",
+              "name": "Modules 11 and 12",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf": "steel_MIC012026_GL.pdf",
+      "mic": "steel_MIC012026",
+      "scope": "residential_candidate",
+      "notes": [
+        "Entry door widths and starts can be derived exactly from the printed bottom dimension chains.",
+        "Title block date is NOV 2024 although the MIC filename uses 2026; confirm source overlap before calling it unseen.",
+        "Estimation authorized by the user after initial strict transcription. See each object basis/evidence and original_geometry."
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "excluded_views": [
+            "Sections A are elevations/sections, not additional flats."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC012026_p001_l01",
+              "name": "Type A",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 3
+            },
+            {
+              "id": "mic_steel_MIC012026_p001_l02",
+              "name": "Type B",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf": "steel_MIC0142025_GL.pdf",
+      "mic": "steel_MIC0142025",
+      "scope": "residential_candidate",
+      "notes": [
+        "Only the actually drawn plans are transcribed. Mirrored types mentioned in titles are not fabricated as new examples.",
+        "Estimation authorized by the user after initial strict transcription. See each object basis/evidence and original_geometry."
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "excluded_views": [
+            "Section 2 is not another dwelling."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC0142025_p001_l01",
+              "name": "Type A",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 4
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "excluded_views": [
+            "Section 2 is not another dwelling."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC0142025_p002_l01",
+              "name": "Type B",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 4
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "excluded_views": [
+            "Section 2 is not another dwelling."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC0142025_p003_l01",
+              "name": "Type C",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "excluded_views": [
+            "Section 2 is not another dwelling."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC0142025_p004_l01",
+              "name": "Type D",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "excluded_views": [
+            "Section 2 is not another dwelling."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC0142025_p005_l01",
+              "name": "Type E",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf": "steel_MIC022026_GL.pdf",
+      "mic": "steel_MIC022026",
+      "scope": "excluded_office",
+      "notes": [
+        "Title explicitly says PROPOSED 3-STOREY ... FOR OFFICE USE; room labels are OFFICE. Exclude this source from the residential test set.",
+        "Estimation authorized by the user after initial strict transcription. See each object basis/evidence and original_geometry."
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "excluded_views": [
+            "Office module Types A, B and C; all outside residential dataset scope.",
+            "Elevation A views."
+          ],
+          "layouts": []
+        },
+        {
+          "page": 2,
+          "excluded_views": [
+            "Office module Types D, E and F; all outside residential dataset scope.",
+            "Inaccessible-roof plans and elevations."
+          ],
+          "layouts": []
+        }
+      ]
+    },
+    {
+      "pdf": "steel_MIC032026_GL.pdf",
+      "mic": "steel_MIC032026",
+      "scope": "residential_candidate",
+      "notes": [
+        "All 17 pages visually reviewed. 26 separate drawn residential views are retained as incomplete candidates, not 26 verified unique designs.",
+        "Repeated types/rotations must stay in one MIC group; deduplicate after full annotation.",
+        "Estimation authorized by the user after initial strict transcription. See each object basis/evidence and original_geometry."
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p001_l01",
+              "name": "Type 1 upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            },
+            {
+              "id": "mic_steel_MIC032026_p001_l02",
+              "name": "Type 1-R lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p002_l01",
+              "name": "Type 1A upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            },
+            {
+              "id": "mic_steel_MIC032026_p002_l02",
+              "name": "Type 1A lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p003_l01",
+              "name": "Types 2 and 3 upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            },
+            {
+              "id": "mic_steel_MIC032026_p003_l02",
+              "name": "Types 2-R and 3-R lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p004_l01",
+              "name": "Types 4 and 5 upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            },
+            {
+              "id": "mic_steel_MIC032026_p004_l02",
+              "name": "Types 4 and 5 lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p005_l01",
+              "name": "Types 4B and 5 upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            },
+            {
+              "id": "mic_steel_MIC032026_p005_l02",
+              "name": "Types 4B and 5 lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p006_l01",
+              "name": "Types 5 and 6 upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            },
+            {
+              "id": "mic_steel_MIC032026_p006_l02",
+              "name": "Types 5 and 6 lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p007_l01",
+              "name": "Type 6-R upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            },
+            {
+              "id": "mic_steel_MIC032026_p007_l02",
+              "name": "Types 6-R and 7-R lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p008_l01",
+              "name": "Types 7 and 7A",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 9,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p009_l01",
+              "name": "Types 7B and 7A",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 10,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p010_l01",
+              "name": "Type 8",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            }
+          ]
+        },
+        {
+          "page": 11,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p011_l01",
+              "name": "Type 8B",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            }
+          ]
+        },
+        {
+          "page": 12,
+          "excluded_views": [
+            "Lower management office is not a dwelling.",
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p012_l01",
+              "name": "Type 9 upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            }
+          ]
+        },
+        {
+          "page": 13,
+          "excluded_views": [
+            "Lower fire control room and security room are not dwellings.",
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p013_l01",
+              "name": "Types 10 and 11 upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 14,
+          "excluded_views": [
+            "Upper management office is not a dwelling; residential-looking section is not another flat.",
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p014_l01",
+              "name": "Type 12 lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            }
+          ]
+        },
+        {
+          "page": 15,
+          "excluded_views": [
+            "Upper fire control and security rooms are not dwellings.",
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p015_l01",
+              "name": "Types 13 and 14 lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 16,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p016_l01",
+              "name": "Types 101 and 102 upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            },
+            {
+              "id": "mic_steel_MIC032026_p016_l02",
+              "name": "Types 101 and 102 lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 6
+            }
+          ]
+        },
+        {
+          "page": 17,
+          "excluded_views": [
+            "Module sections and the shared corridor are not extra residential layouts."
+          ],
+          "layouts": [
+            {
+              "id": "mic_steel_MIC032026_p017_l01",
+              "name": "Type 103 upper",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            },
+            {
+              "id": "mic_steel_MIC032026_p017_l02",
+              "name": "Type 103 lower",
+              "status": "schematic_reviewed",
+              "missing": [],
+              "estimated_objects": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "all_view_records": 90,
+  "deduplicated_records": 78,
+  "deduplicated_layouts": 39,
+  "estimated_records": 78
+}

@@ -1,0 +1,32 @@
+{
+  "source_pdf": "steel_MIC022026_GL.pdf",
+  "sha256": "ff8fb27e55195a5278944e78300db061204ec683f386dad72c0a29da5699232f",
+  "extraction_method": "assistant_visual_transcription_of_local_pdf",
+  "scope": "excluded_office",
+  "policy": "printed_or_dimension_chain_only_no_estimates",
+  "notes": [
+    "Title explicitly says PROPOSED 3-STOREY ... FOR OFFICE USE; room labels are OFFICE. Exclude this source from the residential test set."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [],
+      "excluded_views": [
+        "Office module Types A, B and C; all outside residential dataset scope.",
+        "Elevation A views."
+      ]
+    },
+    {
+      "page": 2,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [],
+      "excluded_views": [
+        "Office module Types D, E and F; all outside residential dataset scope.",
+        "Inaccessible-roof plans and elevations."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3001 @@
+{
+  "source_pdf": "steel_MIC032026_GL.pdf",
+  "sha256": "79c13ecd347b54cf0b2ffb78162f19f42033eb26cd9ee3fbdba6188ed9b7cdf2",
+  "extraction_method": "assistant_visual_transcription_of_local_pdf",
+  "scope": "residential_candidate",
+  "policy": "printed_or_dimension_chain_only_no_estimates",
+  "notes": [
+    "All 17 pages visually reviewed. 26 separate drawn residential views are retained as incomplete candidates, not 26 verified unique designs.",
+    "Repeated types/rotations must stay in one MIC group; deduplicate after full annotation."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type 1 upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6260
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6260 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        },
+        {
+          "geometry": {
+            "name": "Type 1-R lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 2,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type 1A upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        },
+        {
+          "geometry": {
+            "name": "Type 1A lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6260
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6260 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 3,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Types 2 and 3 upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6260
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6260 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6260
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 6260 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        },
+        {
+          "geometry": {
+            "name": "Types 2-R and 3-R lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 4,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Types 4 and 5 upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6260
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6260 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6260
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 6260 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        },
+        {
+          "geometry": {
+            "name": "Types 4 and 5 lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 5,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Types 4B and 5 upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6260
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6260 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6260
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 6260 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        },
+        {
+          "geometry": {
+            "name": "Types 4B and 5 lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 6,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Types 5 and 6 upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6260
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6260 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6260
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 6260 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        },
+        {
+          "geometry": {
+            "name": "Types 5 and 6 lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 7,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type 6-R upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 4600 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        },
+        {
+          "geometry": {
+            "name": "Types 6-R and 7-R lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6400 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6400
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 6400 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 8,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Types 7 and 7A",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6400 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6400
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 6400 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 9,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Types 7B and 7A",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6400 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6400
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 6400 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 10,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type 8",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6400 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 11,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type 8B",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6400 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 12,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type 9 upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6340
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6340 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Lower management office is not a dwelling.",
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 13,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Types 10 and 11 upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6340
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6340 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6340
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 6340 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Lower fire control room and security room are not dwellings.",
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 14,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type 12 lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6340
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6340 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Upper management office is not a dwelling; residential-looking section is not another flat.",
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 15,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Types 13 and 14 lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6340
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6340 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6340
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 6340 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Upper fire control and security rooms are not dwellings.",
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 16,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Types 101 and 102 upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4473
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 4473 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4473
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 4473 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor.",
+              "The 950 mm bottom horizontal segment relates to the bathroom bay, not the entry door; do not reuse it as an entry opening width."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor.",
+            "The 950 mm bottom horizontal segment relates to the bathroom bay, not the entry door; do not reuse it as an entry opening width."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        },
+        {
+          "geometry": {
+            "name": "Types 101 and 102 lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6527
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6527 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              },
+              {
+                "id": "m2",
+                "name": "Module 2",
+                "rectangle": {
+                  "x": 2820,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6527
+                },
+                "basis": "derived",
+                "evidence": "2820 module width is printed on the plan/section; 6527 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor.",
+              "The 950 mm bottom horizontal segment relates to the bathroom bay, not the entry door; do not reuse it as an entry opening width."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor.",
+            "The 950 mm bottom horizontal segment relates to the bathroom bay, not the entry door; do not reuse it as an entry opening width."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    },
+    {
+      "page": 17,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type 103 upper",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 4473
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 4473 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor.",
+              "The 950 mm bottom horizontal segment relates to the bathroom bay, not the entry door; do not reuse it as an entry opening width."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor.",
+            "The 950 mm bottom horizontal segment relates to the bathroom bay, not the entry door; do not reuse it as an entry opening width."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        },
+        {
+          "geometry": {
+            "name": "Type 103 lower",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2820,
+                  "width": 6527
+                },
+                "basis": "printed",
+                "evidence": "2820 module width is printed on the plan/section; 6527 is the labelled dwelling envelope depth. Shared corridor is excluded."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": [
+              "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+              "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+              "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor.",
+              "The 950 mm bottom horizontal segment relates to the bathroom bay, not the entry door; do not reuse it as an entry opening width."
+            ]
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Exact kitchen depth and full functional-space boundary are not completely dimensioned.",
+            "Door clear widths and positions along walls are missing; an arc alone is not a measured offset.",
+            "Toilet cubicle versus washbasin-area room semantics need explicit annotation; do not merge unrelated flats across the corridor.",
+            "The 950 mm bottom horizontal segment relates to the bathroom bay, not the entry door; do not reuse it as an entry opening width."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Module sections and the shared corridor are not extra residential layouts."
+      ]
+    }
+  ]
+}

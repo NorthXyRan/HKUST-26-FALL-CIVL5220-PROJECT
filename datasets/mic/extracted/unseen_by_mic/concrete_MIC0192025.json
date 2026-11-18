@@ -1,0 +1,2775 @@
+[
+  {
+    "id": "mic_concrete_MIC0192025_p001_l01_d1",
+    "description": "Module Type 7 measures 4165 mm east-west by 2395 mm north-south. Its southwest corner is at (0, 0) mm. Module Type 5 measures 2870 mm east-west by 6195 mm north-south. Its southwest corner is at (1295, 2405) mm. Module Type 3 measures 2840 mm east-west by 10100 mm north-south. Its southwest corner is at (4175, 0) mm. The dwelling Unit uses the south 2395 mm strip of Module Type 7; the south 6195 mm strip of Module Type 5; the south 8600 mm strip of Module Type 3. Bathroom occupies a full-width strip 1700 mm deep along the south side of Module Type 5. It is enclosed by partitions. Kitchen occupies the whole of Module Type 7. Unlabelled Main Room occupies a full-width strip 8600 mm deep along the south side of Module Type 3. It is enclosed by partitions. Unlabelled Room 1 occupies the remaining area of Module Type 5 after the other rooms. There is an 810 mm wide door on the south wall of Module Type 3, with its centre 2100 mm from the west end. There is an 810 mm wide door on the north wall of Kitchen, with its centre 750 mm from the west end. There is an 810 mm wide door on the east wall of Bathroom, with its centre 700 mm from the south end. There is an 810 mm wide door on the north wall of Unlabelled Room 1, with its centre 2100 mm from the west end. There is an 810 mm wide door on the north wall of Unlabelled Main Room, with its centre 1600 mm from the west end. There is an 810 mm wide door on the east wall of Kitchen, with its centre 1900 mm from the south end. The west wall of Module Type 3 has a 900 mm wide passage, starting 1450 mm from the south end. The west wall of Module Type 3 has a 900 mm wide passage, starting 2655 mm from the south end.",
+    "code": "Module module_1 = new Module(name: \"Module Type 7\", point: initial_point, length: 4165, width: 2395);\nModule module_2 = new Module(name: \"Module Type 5\", point: new UV(1295, 2405), length: 2870, width: 6195);\nModule module_3 = new Module(name: \"Module Type 3\", point: new UV(4175, 0), length: 2840, width: 10100);\nUnit unit = new Unit(name: \"Unit\", modules: new List<Module> { module_1, module_2, module_3 }, direction: \"south\", dimensions: new List<double> { 2395, 6195, 8600 });\nRoom room_1 = new Room(name: \"Bathroom\", module: module_2, unit: unit, direction: \"south\", dimension: 1700, open: false);\nRoom room_2 = new Room(name: \"Kitchen\", module: module_1, unit: unit, regular: true);\nRoom room_3 = new Room(name: \"Unlabelled Main Room\", module: module_3, unit: unit, direction: \"south\", dimension: 8600, open: false);\nRoom room_4 = new Room(name: \"Unlabelled Room 1\", module: module_2, unit: unit, regular: false);\nUtils.CreateDoorForModule(module: module_3, direction: \"south\", alignment: \"west\", offset: 1520, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"north\", alignment: \"west\", offset: 173.79999999999995, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"east\", alignment: \"south\", offset: 123.79999999999995, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_4, direction: \"north\", alignment: \"west\", offset: 1523.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_3, direction: \"north\", alignment: \"west\", offset: 1023.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"east\", alignment: \"south\", offset: 1323.8, set: \"none\", set_dimension: 0);\nUtils.CreateHole(module: module_3, direction: \"west\", alignment: \"south\", offset: 1450, dimension: 900);\nUtils.CreateHole(module: module_3, direction: \"west\", alignment: \"south\", offset: 2655, dimension: 900);",
+    "coordinate": "MODULE:\n[Module Type 7|x coordinate=0.0|y coordinate=0.0|length=4165.0|width=2395.0]\n[Module Type 5|x coordinate=1295.0|y coordinate=2405.0|length=2870.0|width=6195.0]\n[Module Type 3|x coordinate=4175.0|y coordinate=0.0|length=2840.0|width=10100.0]\nUNIT:\n[Unit|x coordinate=0.0|y coordinate=0.0|length=7015.0|width=8600.0]\nROOM:\n[Bathroom|x coordinate=1295.0|y coordinate=2405.0|length=2870.0|width=1700.0]\n[Kitchen|x coordinate=0.0|y coordinate=0.0|length=4165.0|width=2395.0]\n[Unlabelled Main Room|x coordinate=4175.0|y coordinate=0.0|length=2840.0|width=8600.0]\n[Unlabelled Room 1|x coordinate=1295.0|y coordinate=2405.0|length=2870.0|width=6195.0]",
+    "extras": {
+      "notes": [
+        "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+        "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+        "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room.",
+        "User-authorized schematic estimates: printed dimensions are retained; inferred room/door geometry is labelled estimated.",
+        "Room rectangles are nominal functional/reference envelopes. Interior wall thickness, fixtures, internal toilet cubicle partitions and facade/window details are not separate target entities.",
+        "The balcony is outside the dwelling strip, while the physical module retains its full printed height. The printed 10 mm joints remain.",
+        "Door leaf/type and exact room partition thickness are schematic. Two-faced interface gaps need native Revit calibration.",
+        "Module Type 5: no edge-touching placed module; absolute placement preserves the gap.",
+        "Module Type 3: no edge-touching placed module; absolute placement preserves the gap.",
+        "entrance: source door width 1000 mm represented by the API's 810 mm door.",
+        "kitchen_entry: source door width 1000 mm represented by the API's 810 mm door.",
+        "bathroom_door: source door width 900 mm represented by the API's 810 mm door.",
+        "room1_external: source door width 1200 mm represented by the API's 810 mm door.",
+        "balcony: source door width 2000 mm represented by the API's 810 mm door.",
+        "kitchen_to_main: source door width 900 mm represented by the API's 810 mm door."
+      ],
+      "windows": [],
+      "unsupported_openings": [],
+      "door_width_normalizations": [
+        {
+          "id": "entrance",
+          "source_width_mm": 1000.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "kitchen_entry",
+          "source_width_mm": 1000.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "bathroom_door",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "room1_external",
+          "source_width_mm": 1200.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "balcony",
+          "source_width_mm": 2000.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "kitchen_to_main",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        }
+      ],
+      "source_geometry": {
+        "name": "Unit Type 1B",
+        "description": "Schematic residential layout transcribed from the source plan; final briefs are generated from its executable Text2MBL program.",
+        "modules": [
+          {
+            "id": "type7",
+            "name": "Module Type 7",
+            "rectangle": {
+              "x": 0.0,
+              "y": 0.0,
+              "length": 4165.0,
+              "width": 2395.0
+            },
+            "basis": "printed",
+            "evidence": "Bottom module overall 4165 x 2395."
+          },
+          {
+            "id": "type5",
+            "name": "Module Type 5",
+            "rectangle": {
+              "x": 1295.0,
+              "y": 2405.0,
+              "length": 2870.0,
+              "width": 6195.0
+            },
+            "basis": "derived",
+            "evidence": "Top x chain: 1295 + 2870 + 10 + 2840. y=2395+10; height=6195."
+          },
+          {
+            "id": "type3",
+            "name": "Module Type 3",
+            "rectangle": {
+              "x": 4175.0,
+              "y": 0.0,
+              "length": 2840.0,
+              "width": 10100.0
+            },
+            "basis": "derived",
+            "evidence": "x=4165+10; module overall height=10100."
+          }
+        ],
+        "rooms": [
+          {
+            "id": "bathroom",
+            "name": "Bathroom",
+            "rectangle": {
+              "x": 1295.0,
+              "y": 2405.0,
+              "length": 2870.0,
+              "width": 1700.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type5"
+          },
+          {
+            "id": "kitchen",
+            "name": "Kitchen",
+            "rectangle": {
+              "x": 0.0,
+              "y": 0.0,
+              "length": 4165.0,
+              "width": 2395.0
+            },
+            "basis": "derived",
+            "evidence": "The kitchen occupies the drawn bottom module envelope, dimensioned 4165 x 2395.",
+            "module_id": "type7"
+          },
+          {
+            "id": "living",
+            "name": "Unlabelled Main Room",
+            "rectangle": {
+              "x": 4175.0,
+              "y": 0.0,
+              "length": 2840.0,
+              "width": 8600.0
+            },
+            "basis": "derived",
+            "evidence": "The north 1500 mm projection is balcony; occupied depth=10100-1500=8600.",
+            "module_id": "type3"
+          },
+          {
+            "id": "room1",
+            "name": "Unlabelled Room 1",
+            "rectangle": {
+              "x": 1295.0,
+              "y": 2405.0,
+              "length": 2870.0,
+              "width": 6195.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type5"
+          }
+        ],
+        "openings": [
+          {
+            "id": "entrance",
+            "name": "entrance",
+            "kind": "door",
+            "module_id": "type3",
+            "room_id": null,
+            "wall": "south",
+            "offset_mm": 1600.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "kitchen_entry",
+            "name": "kitchen_entry",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "kitchen",
+            "wall": "north",
+            "offset_mm": 250.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "bathroom_door",
+            "name": "bathroom_door",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "bathroom",
+            "wall": "east",
+            "offset_mm": 250.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "room1_external",
+            "name": "room1_external",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "room1",
+            "wall": "north",
+            "offset_mm": 1500.0,
+            "width_mm": 1200.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "balcony",
+            "name": "balcony",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "living",
+            "wall": "north",
+            "offset_mm": 600.0,
+            "width_mm": 2000.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "kitchen_to_main",
+            "name": "kitchen_to_main",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "kitchen",
+            "wall": "east",
+            "offset_mm": 1450.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "kitchen_opposite_leaf",
+            "name": "kitchen_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type3",
+            "room_id": null,
+            "wall": "west",
+            "offset_mm": 1450.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "bathroom_opposite_leaf",
+            "name": "bathroom_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type3",
+            "room_id": null,
+            "wall": "west",
+            "offset_mm": 2655.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          }
+        ],
+        "notes": [
+          "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+          "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+          "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room.",
+          "User-authorized schematic estimates: printed dimensions are retained; inferred room/door geometry is labelled estimated.",
+          "Room rectangles are nominal functional/reference envelopes. Interior wall thickness, fixtures, internal toilet cubicle partitions and facade/window details are not separate target entities.",
+          "The balcony is outside the dwelling strip, while the physical module retains its full printed height. The printed 10 mm joints remain.",
+          "Door leaf/type and exact room partition thickness are schematic. Two-faced interface gaps need native Revit calibration."
+        ]
+      },
+      "coordinate_translation_mm": {
+        "x": -0.0,
+        "y": -0.0
+      },
+      "room_annotations": {
+        "bathroom": {
+          "open": false
+        },
+        "kitchen": {
+          "open": false
+        },
+        "living": {
+          "open": false
+        },
+        "room1": {
+          "remainder": true
+        }
+      },
+      "unit_annotations": {
+        "direction": "south",
+        "dimensions": {
+          "type7": 2395,
+          "type5": 6195,
+          "type3": 8600
+        }
+      },
+      "validation": {
+        "representable_geometry_match": true,
+        "source_geometry_match": false,
+        "rectangles_match": true,
+        "door_centres_match": true,
+        "passage_intervals_match": true,
+        "tolerance_mm": 1e-06,
+        "wellformed_warnings": [],
+        "drawing_review": "approved_schematic_with_estimates",
+        "revit_validated": false
+      },
+      "description_variant": "d1",
+      "omitted": [],
+      "completeness": "complete",
+      "contains_estimates": true,
+      "estimated_objects": [
+        {
+          "kind": "rooms",
+          "id": "bathroom",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "rooms",
+          "id": "room1",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "openings",
+          "id": "entrance",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_entry",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "bathroom_door",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "room1_external",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "balcony",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_to_main",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "bathroom_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        }
+      ],
+      "estimation": {
+        "method": "visual plan proportions calibrated to printed dimension chains; approximately 50 mm rounding for unmeasured coordinates",
+        "error_bounds_validated": false,
+        "uncertainty_note": "Plan-proportion estimates have no measured error bound. Printed and dimension-chain-derived measurements take priority. Structural/interface assumptions are schematic.",
+        "source_views_checked": true,
+        "actual_revit_execution": false,
+        "semantic_assumptions": [
+          "Unlabelled source spaces retain neutral room names; bedroom/living functionality is not asserted."
+        ],
+        "boundary_convention": "Printed module envelopes are retained. Open rooms may include exterior/partition wall strips so their reference rectangles use an existing Text2MBL corner/side constructor; printed clear spans remain in original_transcription."
+      },
+      "original_transcription": {
+        "name": "Unit Type 1B",
+        "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+        "modules": [
+          {
+            "id": "type7",
+            "name": "Module Type 7",
+            "rectangle": {
+              "x": 0,
+              "y": 0,
+              "length": 4165,
+              "width": 2395
+            },
+            "basis": "printed",
+            "evidence": "Bottom module overall 4165 x 2395."
+          },
+          {
+            "id": "type5",
+            "name": "Module Type 5",
+            "rectangle": {
+              "x": 1295,
+              "y": 2405,
+              "length": 2870,
+              "width": 6195
+            },
+            "basis": "derived",
+            "evidence": "Top x chain: 1295 + 2870 + 10 + 2840. y=2395+10; height=6195."
+          },
+          {
+            "id": "type3",
+            "name": "Module Type 3",
+            "rectangle": {
+              "x": 4175,
+              "y": 0,
+              "length": 2840,
+              "width": 10100
+            },
+            "basis": "derived",
+            "evidence": "x=4165+10; module overall height=10100."
+          }
+        ],
+        "rooms": [
+          {
+            "id": "bathroom",
+            "name": "Bathroom",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Sanitary fixtures drawn in Type 5; internal dimensions absent.",
+            "module_id": "type5"
+          },
+          {
+            "id": "kitchen",
+            "name": "Kitchen",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Kitchen fixtures in Type 7; exact clear bounds and doorway locations absent.",
+            "module_id": "type7"
+          },
+          {
+            "id": "living",
+            "name": "Living Room",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Unit function/remaining-room labels and exact clear geometry need source confirmation.",
+            "module_id": null
+          }
+        ],
+        "openings": [
+          {
+            "id": "entrance",
+            "name": "entrance",
+            "kind": "door",
+            "module_id": "type7",
+            "room_id": null,
+            "wall": "south",
+            "offset_mm": null,
+            "width_mm": null,
+            "basis": "unknown",
+            "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+          },
+          {
+            "id": "bathroom_door",
+            "name": "Bathroom Door",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "bathroom",
+            "wall": null,
+            "offset_mm": null,
+            "width_mm": null,
+            "basis": "unknown",
+            "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+          }
+        ],
+        "notes": [
+          "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+          "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+          "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room."
+        ]
+      },
+      "duplicate_geometry_of": null
+    },
+    "source": {
+      "pdf": "concrete_MIC0192025_GL.pdf",
+      "sha256": "93278160918f3e932012816cc956f5284a0df882def4c40bbcfd5f60f7367672",
+      "mic": "concrete_MIC0192025",
+      "year": 2025,
+      "page": 1,
+      "layout": 1,
+      "split": "unseen",
+      "view_name": "Unit Type 1B",
+      "extraction_method": "assistant_visual_transcription_with_labelled_plan_estimates",
+      "overlap_with_text2mbl": "not_yet_verified",
+      "annotation_quality": "schematic_estimated"
+    }
+  },
+  {
+    "id": "mic_concrete_MIC0192025_p001_l01_d2",
+    "description": "Module Type 7 measures 4165 mm east-west by 2395 mm north-south. Its southwest corner is at (0, 0) mm. Module Type 5 measures 2870 mm east-west by 6195 mm north-south. Its southwest corner is at (1295, 2405) mm. Module Type 3 measures 2840 mm east-west by 10100 mm north-south. Its southwest corner is at (4175, 0) mm. The dwelling Unit uses the south 2395 mm strip of Module Type 7; the south 6195 mm strip of Module Type 5; the south 8600 mm strip of Module Type 3. Bathroom is within Module Type 5. Kitchen is within Module Type 7. Unlabelled Main Room is within Module Type 3. Unlabelled Room 1 is within Module Type 5. There is a door on the south wall of Module Type 3. There is a door on the north wall of Kitchen. There is a door on the east wall of Bathroom. There is a door on the north wall of Unlabelled Room 1. There is a door on the north wall of Unlabelled Main Room. There is a door on the east wall of Kitchen. The west wall of Module Type 3 has a passage. The west wall of Module Type 3 has a passage.",
+    "code": "Module module_1 = new Module(name: \"Module Type 7\", point: initial_point, length: 4165, width: 2395);\nModule module_2 = new Module(name: \"Module Type 5\", point: new UV(1295, 2405), length: 2870, width: 6195);\nModule module_3 = new Module(name: \"Module Type 3\", point: new UV(4175, 0), length: 2840, width: 10100);\nUnit unit = new Unit(name: \"Unit\", modules: new List<Module> { module_1, module_2, module_3 }, direction: \"south\", dimensions: new List<double> { 2395, 6195, 8600 });\nRoom room_1 = new Room(name: \"Bathroom\", module: module_2, unit: unit, direction: \"south\", dimension: 1700, open: false);\nRoom room_2 = new Room(name: \"Kitchen\", module: module_1, unit: unit, regular: true);\nRoom room_3 = new Room(name: \"Unlabelled Main Room\", module: module_3, unit: unit, direction: \"south\", dimension: 8600, open: false);\nRoom room_4 = new Room(name: \"Unlabelled Room 1\", module: module_2, unit: unit, regular: false);\nUtils.CreateDoorForModule(module: module_3, direction: \"south\", alignment: \"west\", offset: 1520, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"north\", alignment: \"west\", offset: 173.79999999999995, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"east\", alignment: \"south\", offset: 123.79999999999995, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_4, direction: \"north\", alignment: \"west\", offset: 1523.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_3, direction: \"north\", alignment: \"west\", offset: 1023.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"east\", alignment: \"south\", offset: 1323.8, set: \"none\", set_dimension: 0);\nUtils.CreateHole(module: module_3, direction: \"west\", alignment: \"south\", offset: 1450, dimension: 900);\nUtils.CreateHole(module: module_3, direction: \"west\", alignment: \"south\", offset: 2655, dimension: 900);",
+    "coordinate": "MODULE:\n[Module Type 7|x coordinate=0.0|y coordinate=0.0|length=4165.0|width=2395.0]\n[Module Type 5|x coordinate=1295.0|y coordinate=2405.0|length=2870.0|width=6195.0]\n[Module Type 3|x coordinate=4175.0|y coordinate=0.0|length=2840.0|width=10100.0]\nUNIT:\n[Unit|x coordinate=0.0|y coordinate=0.0|length=7015.0|width=8600.0]\nROOM:\n[Bathroom|x coordinate=1295.0|y coordinate=2405.0|length=2870.0|width=1700.0]\n[Kitchen|x coordinate=0.0|y coordinate=0.0|length=4165.0|width=2395.0]\n[Unlabelled Main Room|x coordinate=4175.0|y coordinate=0.0|length=2840.0|width=8600.0]\n[Unlabelled Room 1|x coordinate=1295.0|y coordinate=2405.0|length=2870.0|width=6195.0]",
+    "extras": {
+      "notes": [
+        "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+        "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+        "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room.",
+        "User-authorized schematic estimates: printed dimensions are retained; inferred room/door geometry is labelled estimated.",
+        "Room rectangles are nominal functional/reference envelopes. Interior wall thickness, fixtures, internal toilet cubicle partitions and facade/window details are not separate target entities.",
+        "The balcony is outside the dwelling strip, while the physical module retains its full printed height. The printed 10 mm joints remain.",
+        "Door leaf/type and exact room partition thickness are schematic. Two-faced interface gaps need native Revit calibration.",
+        "Module Type 5: no edge-touching placed module; absolute placement preserves the gap.",
+        "Module Type 3: no edge-touching placed module; absolute placement preserves the gap.",
+        "entrance: source door width 1000 mm represented by the API's 810 mm door.",
+        "kitchen_entry: source door width 1000 mm represented by the API's 810 mm door.",
+        "bathroom_door: source door width 900 mm represented by the API's 810 mm door.",
+        "room1_external: source door width 1200 mm represented by the API's 810 mm door.",
+        "balcony: source door width 2000 mm represented by the API's 810 mm door.",
+        "kitchen_to_main: source door width 900 mm represented by the API's 810 mm door."
+      ],
+      "windows": [],
+      "unsupported_openings": [],
+      "door_width_normalizations": [
+        {
+          "id": "entrance",
+          "source_width_mm": 1000.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "kitchen_entry",
+          "source_width_mm": 1000.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "bathroom_door",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "room1_external",
+          "source_width_mm": 1200.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "balcony",
+          "source_width_mm": 2000.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "kitchen_to_main",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        }
+      ],
+      "source_geometry": {
+        "name": "Unit Type 1B",
+        "description": "Schematic residential layout transcribed from the source plan; final briefs are generated from its executable Text2MBL program.",
+        "modules": [
+          {
+            "id": "type7",
+            "name": "Module Type 7",
+            "rectangle": {
+              "x": 0.0,
+              "y": 0.0,
+              "length": 4165.0,
+              "width": 2395.0
+            },
+            "basis": "printed",
+            "evidence": "Bottom module overall 4165 x 2395."
+          },
+          {
+            "id": "type5",
+            "name": "Module Type 5",
+            "rectangle": {
+              "x": 1295.0,
+              "y": 2405.0,
+              "length": 2870.0,
+              "width": 6195.0
+            },
+            "basis": "derived",
+            "evidence": "Top x chain: 1295 + 2870 + 10 + 2840. y=2395+10; height=6195."
+          },
+          {
+            "id": "type3",
+            "name": "Module Type 3",
+            "rectangle": {
+              "x": 4175.0,
+              "y": 0.0,
+              "length": 2840.0,
+              "width": 10100.0
+            },
+            "basis": "derived",
+            "evidence": "x=4165+10; module overall height=10100."
+          }
+        ],
+        "rooms": [
+          {
+            "id": "bathroom",
+            "name": "Bathroom",
+            "rectangle": {
+              "x": 1295.0,
+              "y": 2405.0,
+              "length": 2870.0,
+              "width": 1700.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type5"
+          },
+          {
+            "id": "kitchen",
+            "name": "Kitchen",
+            "rectangle": {
+              "x": 0.0,
+              "y": 0.0,
+              "length": 4165.0,
+              "width": 2395.0
+            },
+            "basis": "derived",
+            "evidence": "The kitchen occupies the drawn bottom module envelope, dimensioned 4165 x 2395.",
+            "module_id": "type7"
+          },
+          {
+            "id": "living",
+            "name": "Unlabelled Main Room",
+            "rectangle": {
+              "x": 4175.0,
+              "y": 0.0,
+              "length": 2840.0,
+              "width": 8600.0
+            },
+            "basis": "derived",
+            "evidence": "The north 1500 mm projection is balcony; occupied depth=10100-1500=8600.",
+            "module_id": "type3"
+          },
+          {
+            "id": "room1",
+            "name": "Unlabelled Room 1",
+            "rectangle": {
+              "x": 1295.0,
+              "y": 2405.0,
+              "length": 2870.0,
+              "width": 6195.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type5"
+          }
+        ],
+        "openings": [
+          {
+            "id": "entrance",
+            "name": "entrance",
+            "kind": "door",
+            "module_id": "type3",
+            "room_id": null,
+            "wall": "south",
+            "offset_mm": 1600.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "kitchen_entry",
+            "name": "kitchen_entry",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "kitchen",
+            "wall": "north",
+            "offset_mm": 250.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "bathroom_door",
+            "name": "bathroom_door",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "bathroom",
+            "wall": "east",
+            "offset_mm": 250.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "room1_external",
+            "name": "room1_external",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "room1",
+            "wall": "north",
+            "offset_mm": 1500.0,
+            "width_mm": 1200.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "balcony",
+            "name": "balcony",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "living",
+            "wall": "north",
+            "offset_mm": 600.0,
+            "width_mm": 2000.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "kitchen_to_main",
+            "name": "kitchen_to_main",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "kitchen",
+            "wall": "east",
+            "offset_mm": 1450.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "kitchen_opposite_leaf",
+            "name": "kitchen_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type3",
+            "room_id": null,
+            "wall": "west",
+            "offset_mm": 1450.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "bathroom_opposite_leaf",
+            "name": "bathroom_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type3",
+            "room_id": null,
+            "wall": "west",
+            "offset_mm": 2655.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          }
+        ],
+        "notes": [
+          "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+          "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+          "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room.",
+          "User-authorized schematic estimates: printed dimensions are retained; inferred room/door geometry is labelled estimated.",
+          "Room rectangles are nominal functional/reference envelopes. Interior wall thickness, fixtures, internal toilet cubicle partitions and facade/window details are not separate target entities.",
+          "The balcony is outside the dwelling strip, while the physical module retains its full printed height. The printed 10 mm joints remain.",
+          "Door leaf/type and exact room partition thickness are schematic. Two-faced interface gaps need native Revit calibration."
+        ]
+      },
+      "coordinate_translation_mm": {
+        "x": -0.0,
+        "y": -0.0
+      },
+      "room_annotations": {
+        "bathroom": {
+          "open": false
+        },
+        "kitchen": {
+          "open": false
+        },
+        "living": {
+          "open": false
+        },
+        "room1": {
+          "remainder": true
+        }
+      },
+      "unit_annotations": {
+        "direction": "south",
+        "dimensions": {
+          "type7": 2395,
+          "type5": 6195,
+          "type3": 8600
+        }
+      },
+      "validation": {
+        "representable_geometry_match": true,
+        "source_geometry_match": false,
+        "rectangles_match": true,
+        "door_centres_match": true,
+        "passage_intervals_match": true,
+        "tolerance_mm": 1e-06,
+        "wellformed_warnings": [],
+        "drawing_review": "approved_schematic_with_estimates",
+        "revit_validated": false
+      },
+      "description_variant": "d2",
+      "omitted": [
+        {
+          "cid": "c8",
+          "type": "room_strip",
+          "args": {
+            "room": "Bathroom",
+            "host": "Module Type 5",
+            "direction": "south",
+            "depth": 1700
+          },
+          "hard": true,
+          "source": "gold:s5"
+        },
+        {
+          "cid": "c9",
+          "type": "room_whole",
+          "args": {
+            "room": "Kitchen",
+            "host": "Module Type 7"
+          },
+          "hard": true,
+          "source": "gold:s6"
+        },
+        {
+          "cid": "c10",
+          "type": "room_strip",
+          "args": {
+            "room": "Unlabelled Main Room",
+            "host": "Module Type 3",
+            "direction": "south",
+            "depth": 8600
+          },
+          "hard": true,
+          "source": "gold:s7"
+        },
+        {
+          "cid": "c11",
+          "type": "room_remainder",
+          "args": {
+            "room": "Unlabelled Room 1",
+            "host": "Module Type 5"
+          },
+          "hard": true,
+          "source": "gold:s8"
+        },
+        {
+          "cid": "c12",
+          "type": "door",
+          "args": {
+            "host": "Module Type 3",
+            "side": "south",
+            "alignment": "west",
+            "offset": 1520
+          },
+          "hard": true,
+          "source": "gold:s9"
+        },
+        {
+          "cid": "c13",
+          "type": "door",
+          "args": {
+            "host": "Kitchen",
+            "side": "north",
+            "alignment": "west",
+            "offset": 173.79999999999995
+          },
+          "hard": true,
+          "source": "gold:s10"
+        },
+        {
+          "cid": "c14",
+          "type": "door",
+          "args": {
+            "host": "Bathroom",
+            "side": "east",
+            "alignment": "south",
+            "offset": 123.79999999999995
+          },
+          "hard": true,
+          "source": "gold:s11"
+        },
+        {
+          "cid": "c15",
+          "type": "door",
+          "args": {
+            "host": "Unlabelled Room 1",
+            "side": "north",
+            "alignment": "west",
+            "offset": 1523.8
+          },
+          "hard": true,
+          "source": "gold:s12"
+        },
+        {
+          "cid": "c16",
+          "type": "door",
+          "args": {
+            "host": "Unlabelled Main Room",
+            "side": "north",
+            "alignment": "west",
+            "offset": 1023.8
+          },
+          "hard": true,
+          "source": "gold:s13"
+        },
+        {
+          "cid": "c17",
+          "type": "door",
+          "args": {
+            "host": "Kitchen",
+            "side": "east",
+            "alignment": "south",
+            "offset": 1323.8
+          },
+          "hard": true,
+          "source": "gold:s14"
+        },
+        {
+          "cid": "c18",
+          "type": "hole",
+          "args": {
+            "module": "Module Type 3",
+            "side": "west",
+            "alignment": "south",
+            "offset": 1450,
+            "width": 900
+          },
+          "hard": true,
+          "source": "gold:s15"
+        },
+        {
+          "cid": "c19",
+          "type": "hole",
+          "args": {
+            "module": "Module Type 3",
+            "side": "west",
+            "alignment": "south",
+            "offset": 2655,
+            "width": 900
+          },
+          "hard": true,
+          "source": "gold:s16"
+        }
+      ],
+      "completeness": "complete",
+      "contains_estimates": true,
+      "estimated_objects": [
+        {
+          "kind": "rooms",
+          "id": "bathroom",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "rooms",
+          "id": "room1",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "openings",
+          "id": "entrance",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_entry",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "bathroom_door",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "room1_external",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "balcony",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_to_main",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "bathroom_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        }
+      ],
+      "estimation": {
+        "method": "visual plan proportions calibrated to printed dimension chains; approximately 50 mm rounding for unmeasured coordinates",
+        "error_bounds_validated": false,
+        "uncertainty_note": "Plan-proportion estimates have no measured error bound. Printed and dimension-chain-derived measurements take priority. Structural/interface assumptions are schematic.",
+        "source_views_checked": true,
+        "actual_revit_execution": false,
+        "semantic_assumptions": [
+          "Unlabelled source spaces retain neutral room names; bedroom/living functionality is not asserted."
+        ],
+        "boundary_convention": "Printed module envelopes are retained. Open rooms may include exterior/partition wall strips so their reference rectangles use an existing Text2MBL corner/side constructor; printed clear spans remain in original_transcription."
+      },
+      "original_transcription": {
+        "name": "Unit Type 1B",
+        "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+        "modules": [
+          {
+            "id": "type7",
+            "name": "Module Type 7",
+            "rectangle": {
+              "x": 0,
+              "y": 0,
+              "length": 4165,
+              "width": 2395
+            },
+            "basis": "printed",
+            "evidence": "Bottom module overall 4165 x 2395."
+          },
+          {
+            "id": "type5",
+            "name": "Module Type 5",
+            "rectangle": {
+              "x": 1295,
+              "y": 2405,
+              "length": 2870,
+              "width": 6195
+            },
+            "basis": "derived",
+            "evidence": "Top x chain: 1295 + 2870 + 10 + 2840. y=2395+10; height=6195."
+          },
+          {
+            "id": "type3",
+            "name": "Module Type 3",
+            "rectangle": {
+              "x": 4175,
+              "y": 0,
+              "length": 2840,
+              "width": 10100
+            },
+            "basis": "derived",
+            "evidence": "x=4165+10; module overall height=10100."
+          }
+        ],
+        "rooms": [
+          {
+            "id": "bathroom",
+            "name": "Bathroom",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Sanitary fixtures drawn in Type 5; internal dimensions absent.",
+            "module_id": "type5"
+          },
+          {
+            "id": "kitchen",
+            "name": "Kitchen",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Kitchen fixtures in Type 7; exact clear bounds and doorway locations absent.",
+            "module_id": "type7"
+          },
+          {
+            "id": "living",
+            "name": "Living Room",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Unit function/remaining-room labels and exact clear geometry need source confirmation.",
+            "module_id": null
+          }
+        ],
+        "openings": [
+          {
+            "id": "entrance",
+            "name": "entrance",
+            "kind": "door",
+            "module_id": "type7",
+            "room_id": null,
+            "wall": "south",
+            "offset_mm": null,
+            "width_mm": null,
+            "basis": "unknown",
+            "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+          },
+          {
+            "id": "bathroom_door",
+            "name": "Bathroom Door",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "bathroom",
+            "wall": null,
+            "offset_mm": null,
+            "width_mm": null,
+            "basis": "unknown",
+            "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+          }
+        ],
+        "notes": [
+          "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+          "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+          "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room."
+        ]
+      },
+      "duplicate_geometry_of": null
+    },
+    "source": {
+      "pdf": "concrete_MIC0192025_GL.pdf",
+      "sha256": "93278160918f3e932012816cc956f5284a0df882def4c40bbcfd5f60f7367672",
+      "mic": "concrete_MIC0192025",
+      "year": 2025,
+      "page": 1,
+      "layout": 1,
+      "split": "unseen",
+      "view_name": "Unit Type 1B",
+      "extraction_method": "assistant_visual_transcription_with_labelled_plan_estimates",
+      "overlap_with_text2mbl": "not_yet_verified",
+      "annotation_quality": "schematic_estimated"
+    }
+  },
+  {
+    "id": "mic_concrete_MIC0192025_p001_l02_d1",
+    "description": "Module Type 6 measures 6020 mm east-west by 1690 mm north-south. Its southwest corner is at (0, 0) mm. Module Type 2 measures 2840 mm east-west by 8400 mm north-south. Its southwest corner is at (0, 1700) mm. Module Type 1 measures 3170 mm east-west by 6900 mm north-south. Its southwest corner is at (2850, 1700) mm. The dwelling Unit uses the south 1690 mm strip of Module Type 6; the south 6900 mm strip of Module Type 2; the south 6900 mm strip of Module Type 1. Bathroom measures 1800 mm east-west by 1700 mm north-south, centred at (4950, 5050) mm within Unit. Kitchen occupies a full-width strip 4270 mm deep along the east side of Module Type 6. It is enclosed by partitions. Entry Hall occupies a full-width strip 1750 mm deep along the west side of Module Type 6. It is enclosed by partitions. Unlabelled Main Room occupies a full-width strip 6900 mm deep along the south side of Module Type 2. It is enclosed by partitions. Unlabelled South Room occupies a full-width strip 2500 mm deep along the south side of Module Type 1. It is enclosed by partitions. Unlabelled Remaining Room occupies the remaining area of Module Type 1 after the other rooms. There is an 810 mm wide door on the north wall of Entry Hall, with its centre 750 mm from the west end. There is an 810 mm wide door on the north wall of Kitchen, with its centre 3770 mm from the east end. There is an 810 mm wide door on the east wall of Kitchen, at the wall midpoint. There is an 810 mm wide door on the north wall of Unlabelled Main Room, at the wall midpoint. There is an 810 mm wide door on the west wall of Bathroom, with its centre 1200 mm from the north end. There is an 810 mm wide door on the west wall of Unlabelled South Room, with its centre 2050 mm from the south end. There is an 810 mm wide door on the east wall of Unlabelled South Room, with its centre 2050 mm from the south end. There is an 810 mm wide door on the west wall of Unlabelled Remaining Room, with its centre 4100 mm from the south end. There is an 810 mm wide door on the north wall of Unlabelled Remaining Room, with its centre 2670 mm from the east end. The east wall of Module Type 2 has a 1000 mm wide passage, starting 2600 mm from the south end. The west wall of Module Type 1 has a 1000 mm wide passage, starting 2600 mm from the south end. The east wall of Module Type 2 has a 900 mm wide passage, starting 1600 mm from the south end. The east wall of Module Type 2 has a 900 mm wide passage, starting 3650 mm from the south end. The south wall of Module Type 2 has a 1000 mm wide passage, starting 250 mm from the west end. The south wall of Module Type 2 has a 900 mm wide passage, starting 1800 mm from the west end.",
+    "code": "Module module_1 = new Module(name: \"Module Type 6\", point: initial_point, length: 6020, width: 1690);\nModule module_2 = new Module(name: \"Module Type 2\", point: new UV(0, 1700), length: 2840, width: 8400);\nModule module_3 = new Module(name: \"Module Type 1\", point: new UV(2850, 1700), length: 3170, width: 6900);\nUnit unit = new Unit(name: \"Unit\", modules: new List<Module> { module_1, module_2, module_3 }, direction: \"south\", dimensions: new List<double> { 1690, 6900, 6900 });\nRoom room_1 = new Room(name: \"Bathroom\", unit: unit, central_point: new UV(4950, 5050), length: 1800, width: 1700);\nRoom room_2 = new Room(name: \"Kitchen\", module: module_1, unit: unit, direction: \"east\", dimension: 4270, open: false);\nRoom room_3 = new Room(name: \"Entry Hall\", module: module_1, unit: unit, direction: \"west\", dimension: 1750, open: false);\nRoom room_4 = new Room(name: \"Unlabelled Main Room\", module: module_2, unit: unit, direction: \"south\", dimension: 6900, open: false);\nRoom room_5 = new Room(name: \"Unlabelled South Room\", module: module_3, unit: unit, direction: \"south\", dimension: 2500, open: false);\nRoom room_6 = new Room(name: \"Unlabelled Remaining Room\", module: module_3, unit: unit, regular: false);\nUtils.CreateDoorForRoom(room: room_3, direction: \"north\", alignment: \"west\", offset: 173.79999999999995, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"north\", alignment: \"east\", offset: 3193.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_2, direction: \"east\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_4, direction: \"north\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"west\", alignment: \"north\", offset: 623.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"west\", alignment: \"south\", offset: 1473.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"east\", alignment: \"south\", offset: 1473.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_6, direction: \"west\", alignment: \"south\", offset: 3523.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_6, direction: \"north\", alignment: \"east\", offset: 2093.8, set: \"none\", set_dimension: 0);\nUtils.CreateHole(module: module_2, direction: \"east\", alignment: \"south\", offset: 2600, dimension: 1000);\nUtils.CreateHole(module: module_3, direction: \"west\", alignment: \"south\", offset: 2600, dimension: 1000);\nUtils.CreateHole(module: module_2, direction: \"east\", alignment: \"south\", offset: 1600, dimension: 900);\nUtils.CreateHole(module: module_2, direction: \"east\", alignment: \"south\", offset: 3650, dimension: 900);\nUtils.CreateHole(module: module_2, direction: \"south\", alignment: \"west\", offset: 250, dimension: 1000);\nUtils.CreateHole(module: module_2, direction: \"south\", alignment: \"west\", offset: 1800, dimension: 900);",
+    "coordinate": "MODULE:\n[Module Type 6|x coordinate=0.0|y coordinate=0.0|length=6020.0|width=1690.0]\n[Module Type 2|x coordinate=0.0|y coordinate=1700.0|length=2840.0|width=8400.0]\n[Module Type 1|x coordinate=2850.0|y coordinate=1700.0|length=3170.0|width=6900.0]\nUNIT:\n[Unit|x coordinate=0.0|y coordinate=0.0|length=6020.0|width=8600.0]\nROOM:\n[Bathroom|x coordinate=4050.0|y coordinate=4200.0|length=1800.0|width=1700.0]\n[Kitchen|x coordinate=1750.0|y coordinate=0.0|length=4270.0|width=1690.0]\n[Entry Hall|x coordinate=0.0|y coordinate=0.0|length=1750.0|width=1690.0]\n[Unlabelled Main Room|x coordinate=0.0|y coordinate=1700.0|length=2840.0|width=6900.0]\n[Unlabelled South Room|x coordinate=2850.0|y coordinate=1700.0|length=3170.0|width=2500.0]\n[Unlabelled Remaining Room|x coordinate=2850.0|y coordinate=1700.0|length=3170.0|width=6900.0]",
+    "extras": {
+      "notes": [
+        "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+        "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+        "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room.",
+        "User-authorized schematic estimates: printed dimensions are retained; inferred room/door geometry is labelled estimated.",
+        "Room rectangles are nominal functional/reference envelopes. Interior wall thickness, fixtures, internal toilet cubicle partitions and facade/window details are not separate target entities.",
+        "The balcony is excluded using Unit.direction. Neutral names are used for source rooms without functional labels.",
+        "Small vestibule/partition returns are represented by estimated nominal envelopes, with no measured error bound.",
+        "Module Type 2: no edge-touching placed module; absolute placement preserves the gap.",
+        "Module Type 1: no edge-touching placed module; absolute placement preserves the gap.",
+        "Bathroom: interior rectangle uses the supported unit/central-point constructor; the source module assignment is retained in source_geometry.",
+        "entry: source door width 1000 mm represented by the API's 810 mm door.",
+        "kitchen_north: source door width 900 mm represented by the API's 810 mm door.",
+        "kitchen_external: source door width 1600 mm represented by the API's 810 mm door.",
+        "balcony: source door width 2000 mm represented by the API's 810 mm door.",
+        "bathroom_door: source door width 900 mm represented by the API's 810 mm door.",
+        "south_room_entry: source door width 900 mm represented by the API's 810 mm door.",
+        "south_room_external: source door width 900 mm represented by the API's 810 mm door.",
+        "north_room_entry: source door width 900 mm represented by the API's 810 mm door.",
+        "north_room_external: source door width 900 mm represented by the API's 810 mm door."
+      ],
+      "windows": [],
+      "unsupported_openings": [],
+      "door_width_normalizations": [
+        {
+          "id": "entry",
+          "source_width_mm": 1000.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "kitchen_north",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "kitchen_external",
+          "source_width_mm": 1600.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "balcony",
+          "source_width_mm": 2000.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "bathroom_door",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "south_room_entry",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "south_room_external",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "north_room_entry",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "north_room_external",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        }
+      ],
+      "source_geometry": {
+        "name": "Unit Type 2B",
+        "description": "Schematic residential layout transcribed from the source plan; final briefs are generated from its executable Text2MBL program.",
+        "modules": [
+          {
+            "id": "type6",
+            "name": "Module Type 6",
+            "rectangle": {
+              "x": 0.0,
+              "y": 0.0,
+              "length": 6020.0,
+              "width": 1690.0
+            },
+            "basis": "printed",
+            "evidence": "Overall bottom width=6020 and height=1690."
+          },
+          {
+            "id": "type2",
+            "name": "Module Type 2",
+            "rectangle": {
+              "x": 0.0,
+              "y": 1700.0,
+              "length": 2840.0,
+              "width": 8400.0
+            },
+            "basis": "derived",
+            "evidence": "y=1690+10; width2840 and height8400."
+          },
+          {
+            "id": "type1",
+            "name": "Module Type 1",
+            "rectangle": {
+              "x": 2850.0,
+              "y": 1700.0,
+              "length": 3170.0,
+              "width": 6900.0
+            },
+            "basis": "derived",
+            "evidence": "x=2840+10; y=1690+10; width3170 and height6900."
+          }
+        ],
+        "rooms": [
+          {
+            "id": "bathroom",
+            "name": "Bathroom",
+            "rectangle": {
+              "x": 4050.0,
+              "y": 4200.0,
+              "length": 1800.0,
+              "width": 1700.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type1"
+          },
+          {
+            "id": "kitchen",
+            "name": "Kitchen",
+            "rectangle": {
+              "x": 1750.0,
+              "y": 0.0,
+              "length": 4270.0,
+              "width": 1690.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type6"
+          },
+          {
+            "id": "entry_hall",
+            "name": "Entry Hall",
+            "rectangle": {
+              "x": 0.0,
+              "y": 0.0,
+              "length": 1750.0,
+              "width": 1690.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type6"
+          },
+          {
+            "id": "living",
+            "name": "Unlabelled Main Room",
+            "rectangle": {
+              "x": 0.0,
+              "y": 1700.0,
+              "length": 2840.0,
+              "width": 6900.0
+            },
+            "basis": "derived",
+            "evidence": "North balcony depth1500 removed from the 8400 module depth: occupied strip=6900.",
+            "module_id": "type2"
+          },
+          {
+            "id": "room2",
+            "name": "Unlabelled South Room",
+            "rectangle": {
+              "x": 2850.0,
+              "y": 1700.0,
+              "length": 3170.0,
+              "width": 2500.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type1"
+          },
+          {
+            "id": "room1",
+            "name": "Unlabelled Remaining Room",
+            "rectangle": {
+              "x": 2850.0,
+              "y": 1700.0,
+              "length": 3170.0,
+              "width": 6900.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type1"
+          }
+        ],
+        "openings": [
+          {
+            "id": "entry",
+            "name": "entry",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "entry_hall",
+            "wall": "north",
+            "offset_mm": 250.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "kitchen_north",
+            "name": "kitchen_north",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "kitchen",
+            "wall": "north",
+            "offset_mm": 50.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "kitchen_external",
+            "name": "kitchen_external",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "kitchen",
+            "wall": "east",
+            "offset_mm": 45.0,
+            "width_mm": 1600.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "balcony",
+            "name": "balcony",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "living",
+            "wall": "north",
+            "offset_mm": 420.0,
+            "width_mm": 2000.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "bathroom_door",
+            "name": "bathroom_door",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "bathroom",
+            "wall": "west",
+            "offset_mm": 50.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "south_room_entry",
+            "name": "south_room_entry",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "room2",
+            "wall": "west",
+            "offset_mm": 1600.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "south_room_external",
+            "name": "south_room_external",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "room2",
+            "wall": "east",
+            "offset_mm": 1600.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "north_room_entry",
+            "name": "north_room_entry",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "room1",
+            "wall": "west",
+            "offset_mm": 3650.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "north_room_external",
+            "name": "north_room_external",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "room1",
+            "wall": "north",
+            "offset_mm": 50.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "main_hall_interface_left",
+            "name": "main_hall_interface_left",
+            "kind": "passage",
+            "module_id": "type2",
+            "room_id": null,
+            "wall": "east",
+            "offset_mm": 2600.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "main_hall_interface_right",
+            "name": "main_hall_interface_right",
+            "kind": "passage",
+            "module_id": "type1",
+            "room_id": null,
+            "wall": "west",
+            "offset_mm": 2600.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "south_room_opposite_leaf",
+            "name": "south_room_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type2",
+            "room_id": null,
+            "wall": "east",
+            "offset_mm": 1600.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "north_room_opposite_leaf",
+            "name": "north_room_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type2",
+            "room_id": null,
+            "wall": "east",
+            "offset_mm": 3650.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "entry_opposite_leaf",
+            "name": "entry_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type2",
+            "room_id": null,
+            "wall": "south",
+            "offset_mm": 250.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "kitchen_opposite_leaf",
+            "name": "kitchen_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type2",
+            "room_id": null,
+            "wall": "south",
+            "offset_mm": 1800.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          }
+        ],
+        "notes": [
+          "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+          "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+          "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room.",
+          "User-authorized schematic estimates: printed dimensions are retained; inferred room/door geometry is labelled estimated.",
+          "Room rectangles are nominal functional/reference envelopes. Interior wall thickness, fixtures, internal toilet cubicle partitions and facade/window details are not separate target entities.",
+          "The balcony is excluded using Unit.direction. Neutral names are used for source rooms without functional labels.",
+          "Small vestibule/partition returns are represented by estimated nominal envelopes, with no measured error bound."
+        ]
+      },
+      "coordinate_translation_mm": {
+        "x": -0.0,
+        "y": -0.0
+      },
+      "room_annotations": {
+        "bathroom": {
+          "open": false
+        },
+        "kitchen": {
+          "open": false
+        },
+        "entry_hall": {
+          "open": false
+        },
+        "living": {
+          "open": false
+        },
+        "room2": {
+          "open": false
+        },
+        "room1": {
+          "remainder": true
+        }
+      },
+      "unit_annotations": {
+        "direction": "south",
+        "dimensions": {
+          "type6": 1690,
+          "type2": 6900,
+          "type1": 6900
+        }
+      },
+      "validation": {
+        "representable_geometry_match": true,
+        "source_geometry_match": false,
+        "rectangles_match": true,
+        "door_centres_match": true,
+        "passage_intervals_match": true,
+        "tolerance_mm": 1e-06,
+        "wellformed_warnings": [],
+        "drawing_review": "approved_schematic_with_estimates",
+        "revit_validated": false
+      },
+      "description_variant": "d1",
+      "omitted": [],
+      "completeness": "complete",
+      "contains_estimates": true,
+      "estimated_objects": [
+        {
+          "kind": "rooms",
+          "id": "bathroom",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "rooms",
+          "id": "kitchen",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "rooms",
+          "id": "entry_hall",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "rooms",
+          "id": "room2",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "rooms",
+          "id": "room1",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "openings",
+          "id": "entry",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_north",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_external",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "balcony",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "bathroom_door",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "south_room_entry",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "south_room_external",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "north_room_entry",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "north_room_external",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "main_hall_interface_left",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "main_hall_interface_right",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "south_room_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "north_room_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "entry_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        }
+      ],
+      "estimation": {
+        "method": "visual plan proportions calibrated to printed dimension chains; approximately 50 mm rounding for unmeasured coordinates",
+        "error_bounds_validated": false,
+        "uncertainty_note": "Plan-proportion estimates have no measured error bound. Printed and dimension-chain-derived measurements take priority. Structural/interface assumptions are schematic.",
+        "source_views_checked": true,
+        "actual_revit_execution": false,
+        "semantic_assumptions": [
+          "The unlabelled residual region includes the circulation recess; it is not asserted to be a bedroom."
+        ],
+        "boundary_convention": "Printed module envelopes are retained. Open rooms may include exterior/partition wall strips so their reference rectangles use an existing Text2MBL corner/side constructor; printed clear spans remain in original_transcription."
+      },
+      "original_transcription": {
+        "name": "Unit Type 2B",
+        "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+        "modules": [
+          {
+            "id": "type6",
+            "name": "Module Type 6",
+            "rectangle": {
+              "x": 0,
+              "y": 0,
+              "length": 6020,
+              "width": 1690
+            },
+            "basis": "printed",
+            "evidence": "Overall bottom width=6020 and height=1690."
+          },
+          {
+            "id": "type2",
+            "name": "Module Type 2",
+            "rectangle": {
+              "x": 0,
+              "y": 1700,
+              "length": 2840,
+              "width": 8400
+            },
+            "basis": "derived",
+            "evidence": "y=1690+10; width2840 and height8400."
+          },
+          {
+            "id": "type1",
+            "name": "Module Type 1",
+            "rectangle": {
+              "x": 2850,
+              "y": 1700,
+              "length": 3170,
+              "width": 6900
+            },
+            "basis": "derived",
+            "evidence": "x=2840+10; y=1690+10; width3170 and height6900."
+          }
+        ],
+        "rooms": [
+          {
+            "id": "bathroom",
+            "name": "Bathroom",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Sanitary fixtures in Type 1; internal dimensions absent.",
+            "module_id": "type1"
+          },
+          {
+            "id": "kitchen",
+            "name": "Kitchen",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Kitchen fixtures in Type 6; exact clear bounds and doorway locations absent.",
+            "module_id": "type6"
+          },
+          {
+            "id": "living",
+            "name": "Living Room",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Unit function/remaining-room labels and exact clear geometry need source confirmation.",
+            "module_id": null
+          }
+        ],
+        "openings": [
+          {
+            "id": "entrance",
+            "name": "entrance",
+            "kind": "door",
+            "module_id": "type6",
+            "room_id": null,
+            "wall": "south",
+            "offset_mm": null,
+            "width_mm": null,
+            "basis": "unknown",
+            "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+          },
+          {
+            "id": "bathroom_door",
+            "name": "Bathroom Door",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "bathroom",
+            "wall": null,
+            "offset_mm": null,
+            "width_mm": null,
+            "basis": "unknown",
+            "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+          }
+        ],
+        "notes": [
+          "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+          "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+          "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room."
+        ]
+      },
+      "duplicate_geometry_of": null
+    },
+    "source": {
+      "pdf": "concrete_MIC0192025_GL.pdf",
+      "sha256": "93278160918f3e932012816cc956f5284a0df882def4c40bbcfd5f60f7367672",
+      "mic": "concrete_MIC0192025",
+      "year": 2025,
+      "page": 1,
+      "layout": 2,
+      "split": "unseen",
+      "view_name": "Unit Type 2B",
+      "extraction_method": "assistant_visual_transcription_with_labelled_plan_estimates",
+      "overlap_with_text2mbl": "not_yet_verified",
+      "annotation_quality": "schematic_estimated"
+    }
+  },
+  {
+    "id": "mic_concrete_MIC0192025_p001_l02_d2",
+    "description": "Module Type 6 measures 6020 mm east-west by 1690 mm north-south. Its southwest corner is at (0, 0) mm. Module Type 2 measures 2840 mm east-west by 8400 mm north-south. Its southwest corner is at (0, 1700) mm. Module Type 1 measures 3170 mm east-west by 6900 mm north-south. Its southwest corner is at (2850, 1700) mm. The dwelling Unit uses the south 1690 mm strip of Module Type 6; the south 6900 mm strip of Module Type 2; the south 6900 mm strip of Module Type 1. Bathroom is within Unit. Kitchen is within Module Type 6. Entry Hall is within Module Type 6. Unlabelled Main Room is within Module Type 2. Unlabelled South Room is within Module Type 1. Unlabelled Remaining Room is within Module Type 1. There is a door on the north wall of Entry Hall. There is a door on the north wall of Kitchen. There is a door on the east wall of Kitchen. There is a door on the north wall of Unlabelled Main Room. There is a door on the west wall of Bathroom. There is a door on the west wall of Unlabelled South Room. There is a door on the east wall of Unlabelled South Room. There is a door on the west wall of Unlabelled Remaining Room. There is a door on the north wall of Unlabelled Remaining Room. The east wall of Module Type 2 has a passage. The west wall of Module Type 1 has a passage. The east wall of Module Type 2 has a passage. The east wall of Module Type 2 has a passage. The south wall of Module Type 2 has a passage. The south wall of Module Type 2 has a passage.",
+    "code": "Module module_1 = new Module(name: \"Module Type 6\", point: initial_point, length: 6020, width: 1690);\nModule module_2 = new Module(name: \"Module Type 2\", point: new UV(0, 1700), length: 2840, width: 8400);\nModule module_3 = new Module(name: \"Module Type 1\", point: new UV(2850, 1700), length: 3170, width: 6900);\nUnit unit = new Unit(name: \"Unit\", modules: new List<Module> { module_1, module_2, module_3 }, direction: \"south\", dimensions: new List<double> { 1690, 6900, 6900 });\nRoom room_1 = new Room(name: \"Bathroom\", unit: unit, central_point: new UV(4950, 5050), length: 1800, width: 1700);\nRoom room_2 = new Room(name: \"Kitchen\", module: module_1, unit: unit, direction: \"east\", dimension: 4270, open: false);\nRoom room_3 = new Room(name: \"Entry Hall\", module: module_1, unit: unit, direction: \"west\", dimension: 1750, open: false);\nRoom room_4 = new Room(name: \"Unlabelled Main Room\", module: module_2, unit: unit, direction: \"south\", dimension: 6900, open: false);\nRoom room_5 = new Room(name: \"Unlabelled South Room\", module: module_3, unit: unit, direction: \"south\", dimension: 2500, open: false);\nRoom room_6 = new Room(name: \"Unlabelled Remaining Room\", module: module_3, unit: unit, regular: false);\nUtils.CreateDoorForRoom(room: room_3, direction: \"north\", alignment: \"west\", offset: 173.79999999999995, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"north\", alignment: \"east\", offset: 3193.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_2, direction: \"east\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_4, direction: \"north\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"west\", alignment: \"north\", offset: 623.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"west\", alignment: \"south\", offset: 1473.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"east\", alignment: \"south\", offset: 1473.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_6, direction: \"west\", alignment: \"south\", offset: 3523.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_6, direction: \"north\", alignment: \"east\", offset: 2093.8, set: \"none\", set_dimension: 0);\nUtils.CreateHole(module: module_2, direction: \"east\", alignment: \"south\", offset: 2600, dimension: 1000);\nUtils.CreateHole(module: module_3, direction: \"west\", alignment: \"south\", offset: 2600, dimension: 1000);\nUtils.CreateHole(module: module_2, direction: \"east\", alignment: \"south\", offset: 1600, dimension: 900);\nUtils.CreateHole(module: module_2, direction: \"east\", alignment: \"south\", offset: 3650, dimension: 900);\nUtils.CreateHole(module: module_2, direction: \"south\", alignment: \"west\", offset: 250, dimension: 1000);\nUtils.CreateHole(module: module_2, direction: \"south\", alignment: \"west\", offset: 1800, dimension: 900);",
+    "coordinate": "MODULE:\n[Module Type 6|x coordinate=0.0|y coordinate=0.0|length=6020.0|width=1690.0]\n[Module Type 2|x coordinate=0.0|y coordinate=1700.0|length=2840.0|width=8400.0]\n[Module Type 1|x coordinate=2850.0|y coordinate=1700.0|length=3170.0|width=6900.0]\nUNIT:\n[Unit|x coordinate=0.0|y coordinate=0.0|length=6020.0|width=8600.0]\nROOM:\n[Bathroom|x coordinate=4050.0|y coordinate=4200.0|length=1800.0|width=1700.0]\n[Kitchen|x coordinate=1750.0|y coordinate=0.0|length=4270.0|width=1690.0]\n[Entry Hall|x coordinate=0.0|y coordinate=0.0|length=1750.0|width=1690.0]\n[Unlabelled Main Room|x coordinate=0.0|y coordinate=1700.0|length=2840.0|width=6900.0]\n[Unlabelled South Room|x coordinate=2850.0|y coordinate=1700.0|length=3170.0|width=2500.0]\n[Unlabelled Remaining Room|x coordinate=2850.0|y coordinate=1700.0|length=3170.0|width=6900.0]",
+    "extras": {
+      "notes": [
+        "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+        "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+        "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room.",
+        "User-authorized schematic estimates: printed dimensions are retained; inferred room/door geometry is labelled estimated.",
+        "Room rectangles are nominal functional/reference envelopes. Interior wall thickness, fixtures, internal toilet cubicle partitions and facade/window details are not separate target entities.",
+        "The balcony is excluded using Unit.direction. Neutral names are used for source rooms without functional labels.",
+        "Small vestibule/partition returns are represented by estimated nominal envelopes, with no measured error bound.",
+        "Module Type 2: no edge-touching placed module; absolute placement preserves the gap.",
+        "Module Type 1: no edge-touching placed module; absolute placement preserves the gap.",
+        "Bathroom: interior rectangle uses the supported unit/central-point constructor; the source module assignment is retained in source_geometry.",
+        "entry: source door width 1000 mm represented by the API's 810 mm door.",
+        "kitchen_north: source door width 900 mm represented by the API's 810 mm door.",
+        "kitchen_external: source door width 1600 mm represented by the API's 810 mm door.",
+        "balcony: source door width 2000 mm represented by the API's 810 mm door.",
+        "bathroom_door: source door width 900 mm represented by the API's 810 mm door.",
+        "south_room_entry: source door width 900 mm represented by the API's 810 mm door.",
+        "south_room_external: source door width 900 mm represented by the API's 810 mm door.",
+        "north_room_entry: source door width 900 mm represented by the API's 810 mm door.",
+        "north_room_external: source door width 900 mm represented by the API's 810 mm door."
+      ],
+      "windows": [],
+      "unsupported_openings": [],
+      "door_width_normalizations": [
+        {
+          "id": "entry",
+          "source_width_mm": 1000.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "kitchen_north",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "kitchen_external",
+          "source_width_mm": 1600.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "balcony",
+          "source_width_mm": 2000.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "bathroom_door",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "south_room_entry",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "south_room_external",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "north_room_entry",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        },
+        {
+          "id": "north_room_external",
+          "source_width_mm": 900.0,
+          "code_width_mm": 810.0,
+          "centre_preserved": true
+        }
+      ],
+      "source_geometry": {
+        "name": "Unit Type 2B",
+        "description": "Schematic residential layout transcribed from the source plan; final briefs are generated from its executable Text2MBL program.",
+        "modules": [
+          {
+            "id": "type6",
+            "name": "Module Type 6",
+            "rectangle": {
+              "x": 0.0,
+              "y": 0.0,
+              "length": 6020.0,
+              "width": 1690.0
+            },
+            "basis": "printed",
+            "evidence": "Overall bottom width=6020 and height=1690."
+          },
+          {
+            "id": "type2",
+            "name": "Module Type 2",
+            "rectangle": {
+              "x": 0.0,
+              "y": 1700.0,
+              "length": 2840.0,
+              "width": 8400.0
+            },
+            "basis": "derived",
+            "evidence": "y=1690+10; width2840 and height8400."
+          },
+          {
+            "id": "type1",
+            "name": "Module Type 1",
+            "rectangle": {
+              "x": 2850.0,
+              "y": 1700.0,
+              "length": 3170.0,
+              "width": 6900.0
+            },
+            "basis": "derived",
+            "evidence": "x=2840+10; y=1690+10; width3170 and height6900."
+          }
+        ],
+        "rooms": [
+          {
+            "id": "bathroom",
+            "name": "Bathroom",
+            "rectangle": {
+              "x": 4050.0,
+              "y": 4200.0,
+              "length": 1800.0,
+              "width": 1700.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type1"
+          },
+          {
+            "id": "kitchen",
+            "name": "Kitchen",
+            "rectangle": {
+              "x": 1750.0,
+              "y": 0.0,
+              "length": 4270.0,
+              "width": 1690.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type6"
+          },
+          {
+            "id": "entry_hall",
+            "name": "Entry Hall",
+            "rectangle": {
+              "x": 0.0,
+              "y": 0.0,
+              "length": 1750.0,
+              "width": 1690.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type6"
+          },
+          {
+            "id": "living",
+            "name": "Unlabelled Main Room",
+            "rectangle": {
+              "x": 0.0,
+              "y": 1700.0,
+              "length": 2840.0,
+              "width": 6900.0
+            },
+            "basis": "derived",
+            "evidence": "North balcony depth1500 removed from the 8400 module depth: occupied strip=6900.",
+            "module_id": "type2"
+          },
+          {
+            "id": "room2",
+            "name": "Unlabelled South Room",
+            "rectangle": {
+              "x": 2850.0,
+              "y": 1700.0,
+              "length": 3170.0,
+              "width": 2500.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type1"
+          },
+          {
+            "id": "room1",
+            "name": "Unlabelled Remaining Room",
+            "rectangle": {
+              "x": 2850.0,
+              "y": 1700.0,
+              "length": 3170.0,
+              "width": 6900.0
+            },
+            "basis": "estimated",
+            "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement.",
+            "module_id": "type1"
+          }
+        ],
+        "openings": [
+          {
+            "id": "entry",
+            "name": "entry",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "entry_hall",
+            "wall": "north",
+            "offset_mm": 250.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "kitchen_north",
+            "name": "kitchen_north",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "kitchen",
+            "wall": "north",
+            "offset_mm": 50.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "kitchen_external",
+            "name": "kitchen_external",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "kitchen",
+            "wall": "east",
+            "offset_mm": 45.0,
+            "width_mm": 1600.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "balcony",
+            "name": "balcony",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "living",
+            "wall": "north",
+            "offset_mm": 420.0,
+            "width_mm": 2000.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "bathroom_door",
+            "name": "bathroom_door",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "bathroom",
+            "wall": "west",
+            "offset_mm": 50.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "south_room_entry",
+            "name": "south_room_entry",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "room2",
+            "wall": "west",
+            "offset_mm": 1600.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "south_room_external",
+            "name": "south_room_external",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "room2",
+            "wall": "east",
+            "offset_mm": 1600.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "north_room_entry",
+            "name": "north_room_entry",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "room1",
+            "wall": "west",
+            "offset_mm": 3650.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "north_room_external",
+            "name": "north_room_external",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "room1",
+            "wall": "north",
+            "offset_mm": 50.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+          },
+          {
+            "id": "main_hall_interface_left",
+            "name": "main_hall_interface_left",
+            "kind": "passage",
+            "module_id": "type2",
+            "room_id": null,
+            "wall": "east",
+            "offset_mm": 2600.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "main_hall_interface_right",
+            "name": "main_hall_interface_right",
+            "kind": "passage",
+            "module_id": "type1",
+            "room_id": null,
+            "wall": "west",
+            "offset_mm": 2600.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "south_room_opposite_leaf",
+            "name": "south_room_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type2",
+            "room_id": null,
+            "wall": "east",
+            "offset_mm": 1600.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "north_room_opposite_leaf",
+            "name": "north_room_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type2",
+            "room_id": null,
+            "wall": "east",
+            "offset_mm": 3650.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "entry_opposite_leaf",
+            "name": "entry_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type2",
+            "room_id": null,
+            "wall": "south",
+            "offset_mm": 250.0,
+            "width_mm": 1000.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          },
+          {
+            "id": "kitchen_opposite_leaf",
+            "name": "kitchen_opposite_leaf",
+            "kind": "passage",
+            "module_id": "type2",
+            "room_id": null,
+            "wall": "south",
+            "offset_mm": 1800.0,
+            "width_mm": 900.0,
+            "basis": "estimated",
+            "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+          }
+        ],
+        "notes": [
+          "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+          "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+          "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room.",
+          "User-authorized schematic estimates: printed dimensions are retained; inferred room/door geometry is labelled estimated.",
+          "Room rectangles are nominal functional/reference envelopes. Interior wall thickness, fixtures, internal toilet cubicle partitions and facade/window details are not separate target entities.",
+          "The balcony is excluded using Unit.direction. Neutral names are used for source rooms without functional labels.",
+          "Small vestibule/partition returns are represented by estimated nominal envelopes, with no measured error bound."
+        ]
+      },
+      "coordinate_translation_mm": {
+        "x": -0.0,
+        "y": -0.0
+      },
+      "room_annotations": {
+        "bathroom": {
+          "open": false
+        },
+        "kitchen": {
+          "open": false
+        },
+        "entry_hall": {
+          "open": false
+        },
+        "living": {
+          "open": false
+        },
+        "room2": {
+          "open": false
+        },
+        "room1": {
+          "remainder": true
+        }
+      },
+      "unit_annotations": {
+        "direction": "south",
+        "dimensions": {
+          "type6": 1690,
+          "type2": 6900,
+          "type1": 6900
+        }
+      },
+      "validation": {
+        "representable_geometry_match": true,
+        "source_geometry_match": false,
+        "rectangles_match": true,
+        "door_centres_match": true,
+        "passage_intervals_match": true,
+        "tolerance_mm": 1e-06,
+        "wellformed_warnings": [],
+        "drawing_review": "approved_schematic_with_estimates",
+        "revit_validated": false
+      },
+      "description_variant": "d2",
+      "omitted": [
+        {
+          "cid": "c8",
+          "type": "room_center",
+          "args": {
+            "room": "Bathroom",
+            "x": 4950,
+            "y": 5050,
+            "length": 1800,
+            "width": 1700
+          },
+          "hard": true,
+          "source": "gold:s5"
+        },
+        {
+          "cid": "c9",
+          "type": "room_strip",
+          "args": {
+            "room": "Kitchen",
+            "host": "Module Type 6",
+            "direction": "east",
+            "depth": 4270
+          },
+          "hard": true,
+          "source": "gold:s6"
+        },
+        {
+          "cid": "c10",
+          "type": "room_strip",
+          "args": {
+            "room": "Entry Hall",
+            "host": "Module Type 6",
+            "direction": "west",
+            "depth": 1750
+          },
+          "hard": true,
+          "source": "gold:s7"
+        },
+        {
+          "cid": "c11",
+          "type": "room_strip",
+          "args": {
+            "room": "Unlabelled Main Room",
+            "host": "Module Type 2",
+            "direction": "south",
+            "depth": 6900
+          },
+          "hard": true,
+          "source": "gold:s8"
+        },
+        {
+          "cid": "c12",
+          "type": "room_strip",
+          "args": {
+            "room": "Unlabelled South Room",
+            "host": "Module Type 1",
+            "direction": "south",
+            "depth": 2500
+          },
+          "hard": true,
+          "source": "gold:s9"
+        },
+        {
+          "cid": "c13",
+          "type": "room_remainder",
+          "args": {
+            "room": "Unlabelled Remaining Room",
+            "host": "Module Type 1"
+          },
+          "hard": true,
+          "source": "gold:s10"
+        },
+        {
+          "cid": "c14",
+          "type": "door",
+          "args": {
+            "host": "Entry Hall",
+            "side": "north",
+            "alignment": "west",
+            "offset": 173.79999999999995
+          },
+          "hard": true,
+          "source": "gold:s11"
+        },
+        {
+          "cid": "c15",
+          "type": "door",
+          "args": {
+            "host": "Kitchen",
+            "side": "north",
+            "alignment": "east",
+            "offset": 3193.8
+          },
+          "hard": true,
+          "source": "gold:s12"
+        },
+        {
+          "cid": "c16",
+          "type": "door",
+          "args": {
+            "host": "Kitchen",
+            "side": "east"
+          },
+          "hard": true,
+          "source": "gold:s13"
+        },
+        {
+          "cid": "c17",
+          "type": "door",
+          "args": {
+            "host": "Unlabelled Main Room",
+            "side": "north"
+          },
+          "hard": true,
+          "source": "gold:s14"
+        },
+        {
+          "cid": "c18",
+          "type": "door",
+          "args": {
+            "host": "Bathroom",
+            "side": "west",
+            "alignment": "north",
+            "offset": 623.8
+          },
+          "hard": true,
+          "source": "gold:s15"
+        },
+        {
+          "cid": "c19",
+          "type": "door",
+          "args": {
+            "host": "Unlabelled South Room",
+            "side": "west",
+            "alignment": "south",
+            "offset": 1473.8
+          },
+          "hard": true,
+          "source": "gold:s16"
+        },
+        {
+          "cid": "c20",
+          "type": "door",
+          "args": {
+            "host": "Unlabelled South Room",
+            "side": "east",
+            "alignment": "south",
+            "offset": 1473.8
+          },
+          "hard": true,
+          "source": "gold:s17"
+        },
+        {
+          "cid": "c21",
+          "type": "door",
+          "args": {
+            "host": "Unlabelled Remaining Room",
+            "side": "west",
+            "alignment": "south",
+            "offset": 3523.8
+          },
+          "hard": true,
+          "source": "gold:s18"
+        },
+        {
+          "cid": "c22",
+          "type": "door",
+          "args": {
+            "host": "Unlabelled Remaining Room",
+            "side": "north",
+            "alignment": "east",
+            "offset": 2093.8
+          },
+          "hard": true,
+          "source": "gold:s19"
+        },
+        {
+          "cid": "c23",
+          "type": "hole",
+          "args": {
+            "module": "Module Type 2",
+            "side": "east",
+            "alignment": "south",
+            "offset": 2600,
+            "width": 1000
+          },
+          "hard": true,
+          "source": "gold:s20"
+        },
+        {
+          "cid": "c24",
+          "type": "hole",
+          "args": {
+            "module": "Module Type 1",
+            "side": "west",
+            "alignment": "south",
+            "offset": 2600,
+            "width": 1000
+          },
+          "hard": true,
+          "source": "gold:s21"
+        },
+        {
+          "cid": "c25",
+          "type": "hole",
+          "args": {
+            "module": "Module Type 2",
+            "side": "east",
+            "alignment": "south",
+            "offset": 1600,
+            "width": 900
+          },
+          "hard": true,
+          "source": "gold:s22"
+        },
+        {
+          "cid": "c26",
+          "type": "hole",
+          "args": {
+            "module": "Module Type 2",
+            "side": "east",
+            "alignment": "south",
+            "offset": 3650,
+            "width": 900
+          },
+          "hard": true,
+          "source": "gold:s23"
+        },
+        {
+          "cid": "c27",
+          "type": "hole",
+          "args": {
+            "module": "Module Type 2",
+            "side": "south",
+            "alignment": "west",
+            "offset": 250,
+            "width": 1000
+          },
+          "hard": true,
+          "source": "gold:s24"
+        },
+        {
+          "cid": "c28",
+          "type": "hole",
+          "args": {
+            "module": "Module Type 2",
+            "side": "south",
+            "alignment": "west",
+            "offset": 1800,
+            "width": 900
+          },
+          "hard": true,
+          "source": "gold:s25"
+        }
+      ],
+      "completeness": "complete",
+      "contains_estimates": true,
+      "estimated_objects": [
+        {
+          "kind": "rooms",
+          "id": "bathroom",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "rooms",
+          "id": "kitchen",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "rooms",
+          "id": "entry_hall",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "rooms",
+          "id": "room2",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "rooms",
+          "id": "room1",
+          "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+        },
+        {
+          "kind": "openings",
+          "id": "entry",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_north",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_external",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "balcony",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "bathroom_door",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "south_room_entry",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "south_room_external",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "north_room_entry",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "north_room_external",
+          "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+        },
+        {
+          "kind": "openings",
+          "id": "main_hall_interface_left",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "main_hall_interface_right",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "south_room_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "north_room_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "entry_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        },
+        {
+          "kind": "openings",
+          "id": "kitchen_opposite_leaf",
+          "evidence": "Estimated shared-wall passage interval from the visible open module interface, calibrated to the printed module depth. A joint between physical modules is preserved."
+        }
+      ],
+      "estimation": {
+        "method": "visual plan proportions calibrated to printed dimension chains; approximately 50 mm rounding for unmeasured coordinates",
+        "error_bounds_validated": false,
+        "uncertainty_note": "Plan-proportion estimates have no measured error bound. Printed and dimension-chain-derived measurements take priority. Structural/interface assumptions are schematic.",
+        "source_views_checked": true,
+        "actual_revit_execution": false,
+        "semantic_assumptions": [
+          "The unlabelled residual region includes the circulation recess; it is not asserted to be a bedroom."
+        ],
+        "boundary_convention": "Printed module envelopes are retained. Open rooms may include exterior/partition wall strips so their reference rectangles use an existing Text2MBL corner/side constructor; printed clear spans remain in original_transcription."
+      },
+      "original_transcription": {
+        "name": "Unit Type 2B",
+        "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+        "modules": [
+          {
+            "id": "type6",
+            "name": "Module Type 6",
+            "rectangle": {
+              "x": 0,
+              "y": 0,
+              "length": 6020,
+              "width": 1690
+            },
+            "basis": "printed",
+            "evidence": "Overall bottom width=6020 and height=1690."
+          },
+          {
+            "id": "type2",
+            "name": "Module Type 2",
+            "rectangle": {
+              "x": 0,
+              "y": 1700,
+              "length": 2840,
+              "width": 8400
+            },
+            "basis": "derived",
+            "evidence": "y=1690+10; width2840 and height8400."
+          },
+          {
+            "id": "type1",
+            "name": "Module Type 1",
+            "rectangle": {
+              "x": 2850,
+              "y": 1700,
+              "length": 3170,
+              "width": 6900
+            },
+            "basis": "derived",
+            "evidence": "x=2840+10; y=1690+10; width3170 and height6900."
+          }
+        ],
+        "rooms": [
+          {
+            "id": "bathroom",
+            "name": "Bathroom",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Sanitary fixtures in Type 1; internal dimensions absent.",
+            "module_id": "type1"
+          },
+          {
+            "id": "kitchen",
+            "name": "Kitchen",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Kitchen fixtures in Type 6; exact clear bounds and doorway locations absent.",
+            "module_id": "type6"
+          },
+          {
+            "id": "living",
+            "name": "Living Room",
+            "rectangle": {
+              "x": null,
+              "y": null,
+              "length": null,
+              "width": null
+            },
+            "basis": "unknown",
+            "evidence": "Unit function/remaining-room labels and exact clear geometry need source confirmation.",
+            "module_id": null
+          }
+        ],
+        "openings": [
+          {
+            "id": "entrance",
+            "name": "entrance",
+            "kind": "door",
+            "module_id": "type6",
+            "room_id": null,
+            "wall": "south",
+            "offset_mm": null,
+            "width_mm": null,
+            "basis": "unknown",
+            "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+          },
+          {
+            "id": "bathroom_door",
+            "name": "Bathroom Door",
+            "kind": "door",
+            "module_id": null,
+            "room_id": "bathroom",
+            "wall": null,
+            "offset_mm": null,
+            "width_mm": null,
+            "basis": "unknown",
+            "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+          }
+        ],
+        "notes": [
+          "Room labels/boundaries and opening widths/offsets need detailed architectural plans.",
+          "Several 10 mm joints separate modules. Preserve them; do not snap them closed.",
+          "North projections include balcony/balustrade areas. Confirm physical module vs residential unit boundaries; do not call the whole module envelope a living room."
+        ]
+      },
+      "duplicate_geometry_of": null
+    },
+    "source": {
+      "pdf": "concrete_MIC0192025_GL.pdf",
+      "sha256": "93278160918f3e932012816cc956f5284a0df882def4c40bbcfd5f60f7367672",
+      "mic": "concrete_MIC0192025",
+      "year": 2025,
+      "page": 1,
+      "layout": 2,
+      "split": "unseen",
+      "view_name": "Unit Type 2B",
+      "extraction_method": "assistant_visual_transcription_with_labelled_plan_estimates",
+      "overlap_with_text2mbl": "not_yet_verified",
+      "annotation_quality": "schematic_estimated"
+    }
+  }
+]

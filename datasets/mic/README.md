@@ -1,19 +1,82 @@
 # Our MiC drawings (Proposal Part 1)
 
-Built by the scripts in `pipeline/`. Run them from the repository root.
+The completed handoff is **`extracted/unseen.json`: 78 records, representing 39 deduplicated layout programs**.
+Each layout has a detailed d1 and deliberately incomplete d2, sharing the same Text2MBL code and simulated
+coordinates. It is the new-project evaluation set; keep these MIC groups separate from training.
 
-| Folder | What it is | Made by | Status |
-|---|---|---|---|
-| `raw_pdfs/` | 96 general-layout (`_GL`) PDFs of HK BD accepted MiC systems, steel and concrete, 2018–2026 | `pipeline/get_mic.py` | ✅ |
-| `panels/` | 621 drawing panels cut from those sheets, plus a `preview.png` per page and `manifest.json`. Still drawings; they mix plans, elevations and sections | `pipeline/split_mic.py` | ✅ (splits are imperfect, e.g. dimension strips can end up as their own panel) |
-| `extracted/` | Vision-LLM extraction: layout JSON, then records `{id, description, code, coordinate}` | `pipeline/pdf2json.py` | ⬜ not run yet |
+The user authorized estimates on 2026-11-18 after the initial strict transcription. Printed/derived module
+values, seven dimensioned bathroom rectangles and two dimensioned entrance openings are preserved.
+Unmeasured room envelopes, module depths and opening geometry are labelled estimates, with source evidence
+and the original incomplete transcription retained. These are schematic layout targets, without a measured
+error bound. Native Revit execution has not been performed.
 
-> ⚠️ `pdf2json.py` currently generates C# for a coordinate API (`CreateRoomAtCoordinates`, …) that does **not**
-> exist in the Text2MBL library. Before its output is used, `make_record` must emit Text2MBL calls
-> (task B4 in docs/PROJECT_LOG.md).
+| Folder | Contents |
+|---|---|
+| `raw_pdfs/` | 96 HK BD accepted MiC general-layout PDFs, 2018–2026 |
+| `panels/` | 621 drawing panels plus page previews and the original split manifest |
+| `manual_extractions/` | Initial 7 source audits / 28 pages, with unknown dimensions retained as null |
+| `estimated_extractions/` | Completed annotations for 45 drawn residential views, including duplicates/rotations; per-object basis/evidence, room/unit semantics and original transcriptions |
+| `extracted/` | Usable Text2MBL records, source review, validation report and layout preview |
 
-Planned use: the 2025–2026 sheets (7 PDFs) are probably not in Text2MBL's data. They become the leakage-free
-"unseen projects" test set after manual checking.
+Run from the repository root, with the pipeline dependencies installed:
 
-`panels/manifest.json` still records the original absolute input path from CHIU's machine. The per-panel paths
-in it are relative and still valid.
+```bash
+python scripts/curate_mic.py --source-dir datasets/mic/estimated_extractions --allow-estimates
+python scripts/review_mic.py
+python scripts/check_dataset.py datasets/mic/extracted/unseen.json
+```
+
+No extra API key is needed. The optional automatic `pipeline/pdf2json.py` vision route still requires one.
+The curator verifies the original PDF hashes and reproduces the final records from the saved annotations.
+Run all seven audit files together: the aggregate files contain only the current invocation's records.
+
+| Handoff file | Use |
+|---|---|
+| [`extracted/unseen.json`](extracted/unseen.json) | Recommended aggregate: 39 distinct programs within their MIC groups × d1/d2 = 78 records |
+| [`extracted/unseen_by_mic/`](extracted/unseen_by_mic/) | The same records in six MIC files; keep each file together when partitioning |
+| [`extracted/all_views.json`](extracted/all_views.json) | All 45 drawn views × d1/d2 = 90 records, including six duplicate programs; provenance/review use |
+| [`extracted/layout_review.html`](extracted/layout_review.html) | Visual simulator previews, source-PDF links, d1/d2 and code |
+| [`extracted/validation_report.json`](extracted/validation_report.json) | Checker results, source fingerprints, preservation checks and scope |
+| [`extracted/source_review_report.json`](extracted/source_review_report.json) | Page/view review decisions and excluded nonresidential views |
+
+`geometry_reviewed.json` is a compatibility copy of `all_views.json`. `needs_completion.json` reports zero
+unresolved residential views under the authorized estimation policy; `drafts_known_geometry.json` is empty.
+The strict alternative can still be reproduced separately, without overwriting the completed handoff:
+
+```bash
+python scripts/curate_mic.py --output _local/mic_strict_review
+```
+
+That alternative contains 82 partial records and no complete records. The checker rejects partial/empty
+datasets for acceptance. The strict original source audits are retained for comparison.
+
+| MIC group | Drawn residential views | Distinct program layouts | Final d1/d2 records |
+|---|---:|---:|---:|
+| concrete_MIC0182025 | 2 | 2 | 4 |
+| concrete_MIC0192025 | 2 | 2 | 4 |
+| steel_MIC0012025 | 8 | 8 | 16 |
+| steel_MIC012026 | 2 | 2 | 4 |
+| steel_MIC0142025 | 5 | 5 | 10 |
+| steel_MIC032026 | 26 | 20 | 40 |
+| **Total** | **45** | **39** | **78** |
+
+All eight delivered aggregate/MIC dataset files pass `scripts/check_dataset.py`: **0 errors, 0 warnings**.
+`scripts/review_mic.py` additionally checks source hashes, original transcriptions, preserved dimensioned
+geometry, d1/d2 consistency, exact rebuilding and the MIC partition. Passing these checks establishes
+internal consistency of the schematic targets; estimates are not claimed to be exact source measurements.
+
+The office-only `steel_MIC022026` PDF is reviewed and excluded. Management, fire-control and security rooms
+in `steel_MIC032026` are also excluded. Public corridors, fixtures and windows are outside the room-level
+targets. Balcony exclusions use `Unit.direction`; physical module joints remain. Door centres follow the
+reviewed annotations, while widths use Text2MBL's fixed 810 mm family and original widths remain in extras.
+Interfaces drawn closed stay closed; no passage is added merely to force connectivity.
+
+Before claiming source-design independence from Text2MBL, confirm overlap against the authors' MIC mapping;
+a 2025/2026 acceptance filename can contain an older design. Both descriptions and repeated/rotated views of
+one MIC belong together. For d2, `extras.omitted` lists omitted constraints; the existing full-gold evaluator
+does not automatically apply omission-aware scoring. The records follow the existing loader format, e.g.
+`framework.eval.load("unseen", Path("datasets/mic/extracted"))`; the evaluator CLI currently defaults to the
+original Text2MBL directory.
+
+Details: [data spec](../../docs/data_spec.md). The panel manifest still contains CHIU's original absolute input
+path; its per-panel paths are relative and remain valid.

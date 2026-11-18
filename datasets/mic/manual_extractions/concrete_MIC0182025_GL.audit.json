@@ -1,0 +1,212 @@
+{
+  "source_pdf": "concrete_MIC0182025_GL.pdf",
+  "sha256": "97a131479cbec138a3ed3053d341eeabef800c5300007be6137208270d3dba1f",
+  "extraction_method": "assistant_visual_transcription_of_local_pdf",
+  "scope": "residential_candidate",
+  "policy": "printed_or_dimension_chain_only_no_estimates",
+  "notes": [
+    "Overall dimensions are explicit, but internal room dimensions and D1/D6 opening offsets are absent from this sheet."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type A",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2985,
+                  "width": 6000
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": []
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Complete the dimensioned room boundaries and every door/passage position before release."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        },
+        {
+          "geometry": {
+            "name": "Type B",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 3000,
+                  "width": 6000
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Bathroom visible; exact clear rectangle and source host require completion.",
+                "module_id": null
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Open kitchen visible. Do not treat the 850 mm activity-space dimension as the entire kitchen depth.",
+                "module_id": null
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "LIV/DIN or living area visible; its residual-region definition must be completed after the kitchen/bathroom.",
+                "module_id": null
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Door is visible, but its clear width and/or along-wall position are not dimensioned."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": null,
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Visible bathroom/cubicle doors require a door schedule and complete opening locations; no default offsets supplied."
+              }
+            ],
+            "notes": []
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Complete the dimensioned room boundaries and every door/passage position before release."
+          ],
+          "annotations": {
+            "rooms": {}
+          }
+        }
+      ],
+      "excluded_views": [
+        "Elevation A views are not additional flats."
+      ]
+    }
+  ]
+}

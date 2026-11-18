@@ -1,0 +1,223 @@
+{
+  "source_pdf": "steel_MIC012026_GL.pdf",
+  "sha256": "8d23237c14dd08aa1a8fe5e21951b2049e3c9f079fe35547ba37d246502c39b9",
+  "extraction_method": "assistant_visual_transcription_of_local_pdf",
+  "scope": "residential_candidate",
+  "policy": "printed_or_dimension_chain_only_no_estimates",
+  "notes": [
+    "Entry door widths and starts can be derived exactly from the printed bottom dimension chains.",
+    "Title block date is NOV 2024 although the MIC filename uses 2026; confirm source overlap before calling it unseen."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type A",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 1789,
+                  "y": 2466,
+                  "length": 811,
+                  "width": 2003
+                },
+                "basis": "derived",
+                "evidence": "x=200+1509+80=1789; width=811; north inner face is height-131. Bathroom envelope depth=1128+75+800=2003; y=4600-131-2003=2466. The envelope includes the internal cubicle partition; its internal doors are not separately reconstructed.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "The 1509 horizontal span and 850 activity space are printed, but no complete kitchen depth including the counter is given.",
+                "module_id": "m1"
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Remaining area needs the completed kitchen boundary.",
+                "module_id": "m1"
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": 732,
+                "width_mm": 950,
+                "basis": "derived",
+                "evidence": "South chain: 200+532+950+918+200=2800; opening start=200+532=732."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Main and cubicle folding doors are drawn, but their clear opening sizes are not explicitly dimensioned."
+              }
+            ],
+            "notes": []
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Complete kitchen depth and its explicit boundary.",
+            "Supply bathroom and cubicle clear door widths/offsets; do not assume they equal the room width."
+          ],
+          "annotations": {
+            "rooms": {
+              "bathroom": {
+                "open": false
+              }
+            }
+          }
+        },
+        {
+          "geometry": {
+            "name": "Type B",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 1789,
+                  "y": 3694,
+                  "length": 811,
+                  "width": 2575
+                },
+                "basis": "derived",
+                "evidence": "x=200+1509+80=1789; width=811; north inner face is height-131. Bathroom envelope depth=1500+75+1000=2575; y=6400-131-2575=3694. The envelope includes the internal cubicle partition; its internal doors are not separately reconstructed.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "The 1509 horizontal span and 850 activity space are printed, but no complete kitchen depth including the counter is given.",
+                "module_id": "m1"
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Remaining area needs the completed kitchen boundary.",
+                "module_id": "m1"
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": 1635,
+                "width_mm": 950,
+                "basis": "derived",
+                "evidence": "South chain: 200+1435+950+15+200=2800; opening start=200+1435=1635."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Main and cubicle folding doors are drawn, but their clear opening sizes are not explicitly dimensioned."
+              }
+            ],
+            "notes": []
+          },
+          "review_status": "needs_completion",
+          "needs_completion": [
+            "Complete kitchen depth and its explicit boundary.",
+            "Supply bathroom and cubicle clear door widths/offsets; do not assume they equal the room width."
+          ],
+          "annotations": {
+            "rooms": {
+              "bathroom": {
+                "open": false
+              }
+            }
+          }
+        }
+      ],
+      "excluded_views": [
+        "Sections A are elevations/sections, not additional flats."
+      ]
+    }
+  ]
+}

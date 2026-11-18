@@ -4,9 +4,9 @@ Install:
     python -m pip install pypdfium2 Pillow 'pydantic>=2.7'
 
 Run from the repository root:
-    export OPENAI_API_KEY='your-api-key'
-    python pipeline/pdf2json.py --input datasets/mic/panels --output datasets/mic/extracted --limit 2
-    python pipeline/pdf2json.py --input datasets/mic/panels --output datasets/mic/extracted
+    # Set OPENAI_API_KEY and OPENAI_MODEL in .env (or export them).
+    python pipeline/pdf2json.py --mic concrete_MIC0182025 --limit 1
+    python pipeline/pdf2json.py --years 2025 2026
 
 Useful options:
     --allow-estimates       Permit explicitly labelled schematic estimates.
@@ -14,6 +14,12 @@ Useful options:
     --code-only             Output only id and code in each record.
     --dry-run               Render previews without calling the API.
     --force                 Ignore extraction caches and call the API again.
+    --from-extraction PATH  Rebuild from saved extraction/audit JSON, without an API.
+
+The default input is the original sheets, preserving dimension chains and context.
+Only the seven 2025/2026 MIC source PDFs are selected by default. Generated records
+are candidates for the unseen test set; drawing review and source-overlap checks
+are still required. Vision extraction's schema, prompt and checks are unchanged.
 """
 
 from __future__ import annotations
@@ -26,6 +32,8 @@ import json
 import math
 import os
 import re
+import shutil
+import subprocess
 import sys
 import time
 import urllib.error
@@ -34,11 +42,18 @@ from pathlib import Path
 from typing import Literal, Optional
 
 from PIL import Image
-import pypdfium2 as pdfium
+try:
+    import pypdfium2 as pdfium
+except ImportError:
+    pdfium = None  # Poppler can render/read PDFs on machines without PDFium.
 from pydantic import BaseModel, ConfigDict
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from framework.agents.llm import load_dotenv
+from pipeline.text2mbl import ConversionError, make_records as text2mbl_records
 
 VERSION = "1.0"
+CONVERSION_VERSION = "text2mbl-1"
 API_URL = "https://api.openai.com/v1/responses"
 BASIS = Literal["printed", "derived", "estimated", "unknown"]
 SIDE = Literal["north", "south", "east", "west"]
@@ -230,62 +245,10 @@ def opening_endpoints(obj: Opening, host: Module) -> tuple[float, float, float, 
 
 
 def make_record(layout: Layout, record_id: str, args: argparse.Namespace) -> dict:
-    """Deterministic C# generation: the model never writes executable source."""
-    modules = {m.id: m for m in layout.modules}
-    rooms = {r.id: r for r in layout.rooms}
-    variables = {m.id: f"module_{i}" for i, m in enumerate(layout.modules, 1)}
-    code = ["// Unverified schematic layout. Coordinates and dimensions are in mm.",
-            "// Requires the Module/Unit library and the coordinate adapter hooks.",
-            "// Directions follow the drawing, not surveyed north."]
-    for m in layout.modules:
-        x, y, length, width = rectangle_values(m.rectangle)
-        # Each module is placed independently. This also handles gaps and offsets.
-        # TranslatePointMm must use the same point type as initial_point.
-        code.append(f"Module {variables[m.id]} = new Module({cs_string(m.name)}, "
-                    f"Utils.TranslatePointMm(initial_point, {number(x)}, {number(y)}), "
-                    f"{number(length)}, {number(width)});")
-    code += [f"Unit unit = new Unit({cs_string(layout.name)}, new List<Module> {{ "
-             + ", ".join(variables.values()) + " });",
-             f"Utils.SetWallHeight(unit, {number(args.wall_height)});",
-             f"Utils.SetSlabThickness(unit, {number(args.slab_thickness)});"]
-    for i, room in enumerate(layout.rooms, 1):
-        host = variables.get(room.module_id, "null")
-        values = ", ".join(number(v) for v in rectangle_values(room.rectangle))
-        code.append(f"Room room_{i} = Utils.CreateRoomAtCoordinates("
-                    f"{cs_string(room.name)}, {host}, unit, {values});")
-    for obj in layout.openings:
-        host = rooms[obj.room_id] if obj.room_id is not None else modules[obj.module_id]
-        endpoints = ", ".join(number(v) for v in opening_endpoints(obj, host))
-        if obj.kind == "window":
-            call = f"CreateWindowAtCoordinates(unit, {cs_string(obj.name)}, {endpoints}, "
-            call += f"{number(args.window_sill)}, {number(args.window_height)})"
-        else:
-            method = "CreateDoorAtCoordinates" if obj.kind == "door" else "CreatePassageAtCoordinates"
-            call = f"{method}(unit, {cs_string(obj.name)}, {endpoints}, {number(args.door_height)})"
-        code.append(f"Utils.{call};")
-
-    coords = ["MODULE:"]
-    def coord_line(obj: Module) -> str:
-        x, y, length, width = rectangle_values(obj.rectangle)
-        name = re.sub(r"[\[\]|\r\n]", " ", obj.name)
-        return (f"[{name}|x coordinate={number(x)}|y coordinate={number(y)}"
-                f"|length={number(length)}|width={number(width)}]")
-    coords += [coord_line(m) for m in layout.modules]
-    xmin = min(m.rectangle.x for m in layout.modules)
-    ymin = min(m.rectangle.y for m in layout.modules)
-    xmax = max(m.rectangle.x + m.rectangle.length for m in layout.modules)
-    ymax = max(m.rectangle.y + m.rectangle.width for m in layout.modules)
-    unit = Module(id="unit", name=layout.name, rectangle=Rectangle(
-        x=xmin, y=ymin, length=xmax - xmin, width=ymax - ymin), basis="derived", evidence="envelope")
-    coords += ["UNIT:", coord_line(unit), "ROOM:"] + [coord_line(r) for r in layout.rooms]
-    assumptions = (f" Schematic defaults: wall height {number(args.wall_height)} mm, "
-                   f"slab thickness {number(args.slab_thickness)} mm, door/passage height "
-                   f"{number(args.door_height)} mm, window sill {number(args.window_sill)} mm "
-                   f"and window height {number(args.window_height)} mm. These heights are "
-                   "assumptions, not measurements from the plan. Revit execution is untested.")
-    record = {"id": record_id, "description": layout.description + assumptions,
-              "code": "\n".join(code), "coordinate": "\n".join(coords)}
-    return {"id": record_id, "code": record["code"]} if args.code_only else record
+    """Compatibility entry point; full generation writes both description variants."""
+    record = text2mbl_records(layout.model_dump(), record_id)[0]
+    record["id"] = record_id
+    return {"id": record["id"], "code": record["code"]} if args.code_only else record
 
 
 def render_page(page, args: argparse.Namespace) -> tuple[list[tuple[str, Image.Image]], str]:
@@ -301,6 +264,10 @@ def render_page(page, args: argparse.Namespace) -> tuple[list[tuple[str, Image.I
         text = textpage.get_text_range()[:16000]
     finally:
         textpage.close()
+    return page_inputs(image, text, args)
+
+
+def page_inputs(image: Image.Image, text: str, args: argparse.Namespace) -> tuple[list[tuple[str, Image.Image]], str]:
     images = [("Whole page", image)]
     # Overlapping crops make dimension strings larger in the vision input.
     if not args.no_crops and max(image.size) / min(image.size) >= 1.5:
@@ -312,6 +279,72 @@ def render_page(page, args: argparse.Namespace) -> tuple[list[tuple[str, Image.I
             images += [("Left 60% of same page", image.crop((0, 0, round(w * .6), h))),
                        ("Right 60% of same page", image.crop((round(w * .4), 0, w, h)))]
     return images, text
+
+
+def poppler_page_count(path: Path) -> int:
+    for executable in ("pdfinfo", "pdftoppm", "pdftotext"):
+        if not shutil.which(executable):
+            raise RuntimeError("Install pypdfium2 or Poppler (pdfinfo, pdftoppm, pdftotext)")
+    info = subprocess.check_output(["pdfinfo", str(path)], text=True)
+    match = re.search(r"^Pages:\s+(\d+)", info, re.M)
+    if not match:
+        raise RuntimeError(f"Could not determine page count: {path}")
+    return int(match[1])
+
+
+def render_poppler_page(path: Path, page_number: int, args: argparse.Namespace):
+    page = str(page_number)
+    data = subprocess.check_output(["pdftoppm", "-f", page, "-l", page, "-singlefile", "-png",
+                                    "-r", str(args.dpi), "-scale-to", str(round(args.max_edge)), str(path)])
+    with Image.open(io.BytesIO(data)) as bitmap:
+        image = bitmap.convert("RGB")
+    text = subprocess.check_output(["pdftotext", "-f", page, "-l", page, str(path), "-"], text=True)[:16000]
+    return page_inputs(image, text, args)
+
+
+def mic_source(path: Path) -> tuple[str, int]:
+    match = re.search(r"(?P<material>steel|concrete)_(?P<mic>MIC\d*?(?P<year>20\d{2}))_GL", path.name, re.I)
+    if not match:
+        raise ValueError(f"Cannot determine MIC source from filename: {path.name}")
+    return f"{match['material'].lower()}_{match['mic'].upper()}", int(match["year"])
+
+
+def append_layouts(extraction: PageExtraction, source_pdf: Path, relative: Path, page_number: int,
+                   page_audit: dict, records: list[dict], args: argparse.Namespace,
+                   annotations: dict | None = None) -> None:
+    group, year = mic_source(source_pdf)
+    source_page = re.search(r"__p(\d+)", source_pdf.stem)
+    panel = re.search(r"__panel(\d+)", source_pdf.stem)
+    page_label = int(source_page[1]) if source_page else page_number
+    panel_label = f"_panel{int(panel[1]):02d}" if panel else ""
+    page_audit.update(drawing_type=extraction.drawing_type, notes=extraction.notes)
+    if not extraction.layouts:
+        page_audit["status"] = ("needs_review_no_layout" if extraction.drawing_type in ("floor_plan", "mixed")
+                                else "skipped_no_layout")
+    for i, layout in enumerate(extraction.layouts, 1):
+        record_id = f"mic_{group}_p{page_label:03d}{panel_label}_l{i:02d}"
+        errors = check_layout(layout, args.allow_estimates, args.tolerance)
+        if extraction.drawing_type not in ("floor_plan", "mixed"):
+            errors.append("Page was classified as a non-plan drawing")
+        item = {"id": record_id, "status": "needs_review" if errors else "generated_unverified",
+                "errors": errors, "geometry": layout.model_dump()}
+        page_audit["layouts"].append(item)
+        if errors:
+            continue
+        options = (annotations or {}).get(str(i), {}).get("rooms", {})
+        unit_options = (annotations or {}).get(str(i), {}).get("unit", {})
+        if options or unit_options:
+            item["annotations"] = {"rooms": options, "unit": unit_options}
+        source = {"pdf": relative.as_posix(), "page": page_label, "layout": i,
+                  "mic": group, "year": year, "split": "unseen",
+                  "overlap_with_text2mbl": "not_yet_verified"}
+        try:
+            generated = text2mbl_records(layout.model_dump(), record_id, source, options, unit_options)
+        except (ConversionError, ValueError) as exc:
+            item.update(status="needs_review", errors=[str(exc)])
+            continue
+        item["conversion_validation"] = generated[0]["extras"]["validation"]
+        records.extend({"id": r["id"], "code": r["code"]} if args.code_only else r for r in generated)
 
 
 class AuthenticationError(RuntimeError):
@@ -390,16 +423,20 @@ def convert_pdf(pdf_path: Path, input_root: Path, output_root: Path,
     records: list[dict] = []
     audit = {"source_pdf": relative.as_posix(), "sha256": fingerprint,
              "status": "dry_run" if args.dry_run else "processed",
-             "model": args.model, "revit_validated": False, "pages": [], "errors": []}
-    document = pdfium.PdfDocument(str(pdf_path))
+             "model": args.model, "conversion_version": CONVERSION_VERSION,
+             "revit_validated": False, "pages": [], "errors": []}
+    document = pdfium.PdfDocument(str(pdf_path)) if pdfium is not None else None
+    page_count = len(document) if document is not None else poppler_page_count(pdf_path)
     try:
-        for page_index in range(len(document)):
+        for page_index in range(page_count):
             page_number = page_index + 1
             page_audit = {"page": page_number, "layouts": [], "errors": []}
             audit["pages"].append(page_audit)
-            page = document[page_index]
+            page = document[page_index] if document is not None else None
+            images = []
             try:
-                images, text = render_page(page, args)
+                images, text = (render_page(page, args) if page is not None
+                                else render_poppler_page(pdf_path, page_number, args))
                 if args.dry_run:
                     preview = output_root / "_previews" / stem.parent / (stem.name + f"__p{page_number:03d}.png")
                     preview.parent.mkdir(parents=True, exist_ok=True)
@@ -425,41 +462,66 @@ def convert_pdf(pdf_path: Path, input_root: Path, output_root: Path,
                             break
                         extraction = api_extract(images, text, args, extraction, problems)
                     json_write(cache, extraction.model_dump())
-                page_audit.update(drawing_type=extraction.drawing_type, notes=extraction.notes)
-                if not extraction.layouts:
-                    page_audit["status"] = ("needs_review_no_layout" if
-                        extraction.drawing_type in ("floor_plan", "mixed") else "skipped_no_layout")
-                for i, layout in enumerate(extraction.layouts, 1):
-                    errors = check_layout(layout, args.allow_estimates, args.tolerance)
-                    if extraction.drawing_type not in ("floor_plan", "mixed"):
-                        errors.append("Page was classified as a non-plan drawing")
-                    # Relative-path digest prevents duplicate IDs for equal filenames in different folders.
-                    suffix = hashlib.sha256(relative.as_posix().encode()).hexdigest()[:8]
-                    record_id = f"{pdf_path.stem}__p{page_number:03d}__layout{i:02d}__{suffix}"
-                    page_audit["layouts"].append({"id": record_id,
-                        "status": "needs_review" if errors else "generated_unverified",
-                        "errors": errors, "geometry": layout.model_dump()})
-                    if not errors:
-                        records.append(make_record(layout, record_id, args))
+                append_layouts(extraction, pdf_path, relative, page_number, page_audit, records, args)
             except AuthenticationError:
                 raise
             except Exception as exc:
                 page_audit["errors"].append(str(exc))
                 audit["status"] = "partial_failure"
             finally:
-                page.close()
+                if page is not None:
+                    page.close()
+                for _, image in images:
+                    image.close()
     finally:
-        document.close()
+        if document is not None:
+            document.close()
     if not args.dry_run:
         json_write(output_root / relative.with_suffix(".json"), records)
     json_write(output_root / relative.with_suffix(".audit.json"), audit)
     return records, audit
 
 
+def convert_saved(path: Path, output_root: Path, args: argparse.Namespace) -> tuple[list[dict], dict]:
+    """Rebuild records from saved extraction/audit JSON, without an API call."""
+    saved = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(saved, dict):
+        raise ValueError("Expected an extraction/audit object, not an already generated dataset")
+    source = saved.get("source_pdf")
+    if source is None and args.input.is_file() and args.input.suffix.lower() == ".pdf":
+        source = args.input.name
+    if not source:
+        raise ValueError("Saved extraction needs source_pdf (or supply --input <source.pdf>)")
+    relative = Path(source)
+    if relative.is_absolute() or ".." in relative.parts:
+        raise ValueError("source_pdf must be a relative path")
+    records = []
+    audit = {"source_pdf": relative.as_posix(), "status": "processed", "from_extraction": str(path),
+             "sha256": saved.get("sha256"), "conversion_version": CONVERSION_VERSION,
+             "revit_validated": False, "pages": [], "errors": []}
+    pages = saved.get("pages", [saved])
+    for i, page in enumerate(pages, 1):
+        number_ = page.get("page", i)
+        geometry = [item.get("geometry", item) for item in page.get("layouts", [])]
+        extraction = PageExtraction.model_validate({"drawing_type": page.get("drawing_type", "floor_plan"),
+                                                    "layouts": geometry, "notes": page.get("notes", [])})
+        annotations = {str(j): item.get("annotations", {})
+                       for j, item in enumerate(page.get("layouts", []), 1)}
+        page_audit = {"page": number_, "layouts": [], "errors": []}
+        audit["pages"].append(page_audit)
+        append_layouts(extraction, relative, relative, number_, page_audit, records, args, annotations)
+    json_write(output_root / relative.with_suffix(".json"), records)
+    json_write(output_root / relative.with_suffix(".audit.json"), audit)
+    return records, audit
+
+
 def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--input", type=Path, default=Path("datasets/mic/panels"), help="PDF file or directory (recursive)")
+    parser.add_argument("--input", type=Path, default=Path("datasets/mic/raw_pdfs"), help="PDF file or directory (recursive)")
     parser.add_argument("--output", type=Path, default=Path("datasets/mic/extracted"))
+    parser.add_argument("--years", type=int, nargs="+", default=[2025, 2026], help="Source MIC years (default: 2025 2026)")
+    parser.add_argument("--mic", help="Process one source group, e.g. steel_MIC0012025")
+    parser.add_argument("--from-extraction", type=Path, help="Saved extraction/audit JSON file or directory; no API calls")
     parser.add_argument("--model", default=os.getenv("OPENAI_MODEL", "gpt-5.5"))
     parser.add_argument("--limit", type=int, default=0, help="Maximum PDFs; 0 means all")
     parser.add_argument("--allow-estimates", action="store_true")
@@ -474,12 +536,16 @@ def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
     parser.add_argument("--retries", type=int, default=3)
     parser.add_argument("--repair-attempts", type=int, default=1)
     parser.add_argument("--tolerance", type=float, default=10, help="Containment tolerance, mm")
-    parser.add_argument("--wall-height", type=float, default=3000)
-    parser.add_argument("--slab-thickness", type=float, default=150)
-    parser.add_argument("--door-height", type=float, default=2100)
-    parser.add_argument("--window-sill", type=float, default=900)
-    parser.add_argument("--window-height", type=float, default=1200)
+    # Retained for command-line compatibility. These unsupported 3D defaults are
+    # deliberately absent from the generated Text2MBL programs and design briefs.
+    parser.add_argument("--wall-height", type=float, default=3000, help=argparse.SUPPRESS)
+    parser.add_argument("--slab-thickness", type=float, default=150, help=argparse.SUPPRESS)
+    parser.add_argument("--door-height", type=float, default=2100, help=argparse.SUPPRESS)
+    parser.add_argument("--window-sill", type=float, default=900, help=argparse.SUPPRESS)
+    parser.add_argument("--window-height", type=float, default=1200, help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
+    if args.from_extraction and args.dry_run:
+        parser.error("--from-extraction and --dry-run cannot be combined")
     for name in ("dpi", "max_edge", "max_output_tokens", "timeout", "wall_height",
                  "slab_thickness", "door_height", "window_height"):
         value = getattr(args, name)
@@ -496,35 +562,57 @@ def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
 
 
 def main(argv: Optional[list[str]] = None) -> int:
+    load_dotenv(Path(__file__).resolve().parents[1] / ".env")
     args = parse_args(argv)
-    source = args.input.expanduser().resolve()
+    source = (args.from_extraction or args.input).expanduser().resolve()
     destination = args.output.expanduser().resolve()
     if not source.exists():
         raise SystemExit(f"Input does not exist: {source}")
     input_root = source if source.is_dir() else source.parent
-    files = ([source] if source.is_file() and source.suffix.lower() == ".pdf" else
-             sorted(p for p in source.rglob("*") if p.is_file() and p.suffix.lower() == ".pdf"))
+    suffix = ".json" if args.from_extraction else ".pdf"
+    files = ([source] if source.is_file() and source.suffix.lower() == suffix else
+             sorted(p for p in source.rglob("*") if p.is_file() and
+                    (p.name.endswith(".audit.json") if args.from_extraction else p.suffix.lower() == suffix)))
+    selected = []
+    for path in files:
+        try:
+            origin = path
+            if args.from_extraction:
+                saved = json.loads(path.read_text(encoding="utf-8"))
+                origin = Path(saved.get("source_pdf", args.input.name))
+            group, year = mic_source(origin)
+        except (ValueError, AttributeError):
+            continue
+        if year in args.years and (not args.mic or group.lower() == args.mic.lower()):
+            selected.append(path)
+    files = selected
     if not files:
-        raise SystemExit("No PDFs found")
+        raise SystemExit("No sources match the selected MIC years/group")
     if destination == input_root or input_root.is_relative_to(destination):
         raise SystemExit("Choose a separate output folder, not the input or an ancestor")
     if args.limit:
         files = files[:args.limit]
-    if not args.dry_run and not os.getenv("OPENAI_API_KEY", "").strip():
+    if not args.dry_run and not args.from_extraction and not os.getenv("OPENAI_API_KEY", "").strip():
         raise SystemExit("Set OPENAI_API_KEY before running, or use --dry-run")
     destination.mkdir(parents=True, exist_ok=True)
     dataset, manifest = [], []
     for i, pdf_path in enumerate(files, 1):
         print(f"[{i}/{len(files)}] {pdf_path.relative_to(input_root)}", flush=True)
         try:
-            records, audit = convert_pdf(pdf_path, input_root, destination, args)
+            records, audit = (convert_saved(pdf_path, destination, args) if args.from_extraction
+                              else convert_pdf(pdf_path, input_root, destination, args))
+            known_ids = {r["id"] for r in dataset}
+            if duplicates := known_ids & {r["id"] for r in records}:
+                raise ValueError(f"Duplicate source/layout ids: {sorted(duplicates)}; use original sheets or panels, not both")
             dataset.extend(records)
             summary = {"pdf": audit["source_pdf"], "status": audit["status"],
                        "records": len(records), "page_errors":
                        sum(len(page["errors"]) for page in audit["pages"]),
                        "layouts_needing_review": sum(
                            layout["status"] == "needs_review" for page in audit["pages"]
-                           for layout in page["layouts"])}
+                           for layout in page["layouts"]),
+                       "pages_needing_review": sum(page.get("status") == "needs_review_no_layout"
+                                                   for page in audit["pages"])}
         except AuthenticationError as exc:
             print(str(exc), file=sys.stderr)
             return 2
@@ -536,8 +624,11 @@ def main(argv: Optional[list[str]] = None) -> int:
         # Aggregate only this invocation. Per-PDF JSON files are retained across runs.
         if not args.dry_run:
             json_write(destination / "dataset.json", dataset)
+            json_write(destination / "unseen.json", dataset)
     print(f"Finished: {len(files)} PDFs, {len(dataset)} construction records. Output: {destination}")
-    return 1 if any(item["status"] in ("failed", "partial_failure") for item in manifest) else 0
+    return 1 if any(item["status"] in ("failed", "partial_failure") or item.get("page_errors")
+                    or item.get("layouts_needing_review") or item.get("pages_needing_review")
+                    for item in manifest) or (not args.dry_run and not dataset) else 0
 
 
 if __name__ == "__main__":

@@ -1,0 +1,429 @@
+{
+  "source_pdf": "steel_MIC012026_GL.pdf",
+  "sha256": "8d23237c14dd08aa1a8fe5e21951b2049e3c9f079fe35547ba37d246502c39b9",
+  "extraction_method": "assistant_visual_transcription_with_labelled_plan_estimates",
+  "scope": "residential_candidate",
+  "policy": "user_authorized_labelled_estimates",
+  "notes": [
+    "Entry door widths and starts can be derived exactly from the printed bottom dimension chains.",
+    "Title block date is NOV 2024 although the MIC filename uses 2026; confirm source overlap before calling it unseen.",
+    "Estimation authorized by the user after initial strict transcription. See each object basis/evidence and original_geometry."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "drawing_type": "mixed",
+      "notes": [],
+      "layouts": [
+        {
+          "geometry": {
+            "name": "Type A",
+            "description": "Schematic residential layout transcribed from the source plan; final briefs are generated from its executable Text2MBL program.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 1789,
+                  "y": 2466,
+                  "length": 811,
+                  "width": 2003
+                },
+                "basis": "derived",
+                "evidence": "x=200+1509+80=1789; width=811; north inner face is height-131. Bathroom envelope depth=1128+75+800=2003; y=4600-131-2003=2466. The envelope includes the internal cubicle partition; its internal doors are not separately reconstructed.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "module_id": "m1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 2750,
+                  "length": 1789,
+                  "width": 1850
+                },
+                "basis": "estimated",
+                "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "module_id": "m1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 4600
+                },
+                "basis": "estimated",
+                "evidence": "Remainder of the annotated dwelling/host after its named rooms. The bounding envelope follows module dimensions; the functional region depends on the estimated kitchen/bathroom boundaries."
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": 732,
+                "width_mm": 950,
+                "basis": "derived",
+                "evidence": "South chain: 200+532+950+918+200=2800; opening start=200+532=732."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "bathroom_door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "south",
+                "offset_mm": 5.5,
+                "width_mm": 800,
+                "basis": "estimated",
+                "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+              }
+            ],
+            "notes": [
+              "User-authorized schematic estimates: printed dimensions are retained; inferred room/door geometry is labelled estimated.",
+              "Room rectangles are nominal functional/reference envelopes. Interior wall thickness, fixtures, internal toilet cubicle partitions and facade/window details are not separate target entities.",
+              "The printed entrance dimension chain and bathroom envelope are unchanged. Only the kitchen extent and bathroom opening are estimated."
+            ]
+          },
+          "review_status": "approved_with_estimates",
+          "needs_completion": [],
+          "annotations": {
+            "rooms": {
+              "bathroom": {
+                "open": false
+              },
+              "kitchen": {
+                "open": true
+              },
+              "living": {
+                "remainder": true
+              }
+            }
+          },
+          "original_geometry": {
+            "name": "Type A",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 4600
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 1789,
+                  "y": 2466,
+                  "length": 811,
+                  "width": 2003
+                },
+                "basis": "derived",
+                "evidence": "x=200+1509+80=1789; width=811; north inner face is height-131. Bathroom envelope depth=1128+75+800=2003; y=4600-131-2003=2466. The envelope includes the internal cubicle partition; its internal doors are not separately reconstructed.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "The 1509 horizontal span and 850 activity space are printed, but no complete kitchen depth including the counter is given.",
+                "module_id": "m1"
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Remaining area needs the completed kitchen boundary.",
+                "module_id": "m1"
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": 732,
+                "width_mm": 950,
+                "basis": "derived",
+                "evidence": "South chain: 200+532+950+918+200=2800; opening start=200+532=732."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Main and cubicle folding doors are drawn, but their clear opening sizes are not explicitly dimensioned."
+              }
+            ],
+            "notes": []
+          },
+          "estimation": {
+            "method": "visual plan proportions calibrated to printed dimension chains; approximately 50 mm rounding for unmeasured coordinates",
+            "error_bounds_validated": false,
+            "uncertainty_note": "Plan-proportion estimates have no measured error bound. Printed and dimension-chain-derived measurements take priority. Structural/interface assumptions are schematic.",
+            "source_views_checked": true,
+            "actual_revit_execution": false,
+            "semantic_assumptions": [],
+            "boundary_convention": "Printed module envelopes are retained. Open rooms may include exterior/partition wall strips so their reference rectangles use an existing Text2MBL corner/side constructor; printed clear spans remain in original_transcription."
+          }
+        },
+        {
+          "geometry": {
+            "name": "Type B",
+            "description": "Schematic residential layout transcribed from the source plan; final briefs are generated from its executable Text2MBL program.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 1789,
+                  "y": 3694,
+                  "length": 811,
+                  "width": 2575
+                },
+                "basis": "derived",
+                "evidence": "x=200+1509+80=1789; width=811; north inner face is height-131. Bathroom envelope depth=1500+75+1000=2575; y=6400-131-2575=3694. The envelope includes the internal cubicle partition; its internal doors are not separately reconstructed.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "module_id": "m1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 4550,
+                  "length": 1789,
+                  "width": 1850
+                },
+                "basis": "estimated",
+                "evidence": "Estimated functional envelope from the plan proportions, calibrated to the printed module dimensions and rounded to about 50 mm. Open boundaries use module reference edges; this is a schematic annotation, not an as-built measurement."
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "module_id": "m1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 6400
+                },
+                "basis": "estimated",
+                "evidence": "Remainder of the annotated dwelling/host after its named rooms. The bounding envelope follows module dimensions; the functional region depends on the estimated kitchen/bathroom boundaries."
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": 1635,
+                "width_mm": 950,
+                "basis": "derived",
+                "evidence": "South chain: 200+1435+950+15+200=2800; opening start=200+1435=1635."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "bathroom_door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "south",
+                "offset_mm": 5.5,
+                "width_mm": 800,
+                "basis": "estimated",
+                "evidence": "Door centre and clear span estimated from the drawn leaf/arc relative to the dimensioned host. Width is retained here and normalized to the 810 mm Text2MBL family by the converter; cubicle fittings are abstracted at room level."
+              }
+            ],
+            "notes": [
+              "User-authorized schematic estimates: printed dimensions are retained; inferred room/door geometry is labelled estimated.",
+              "Room rectangles are nominal functional/reference envelopes. Interior wall thickness, fixtures, internal toilet cubicle partitions and facade/window details are not separate target entities.",
+              "The printed entrance dimension chain and bathroom envelope are unchanged. Only the kitchen extent and bathroom opening are estimated."
+            ]
+          },
+          "review_status": "approved_with_estimates",
+          "needs_completion": [],
+          "annotations": {
+            "rooms": {
+              "bathroom": {
+                "open": false
+              },
+              "kitchen": {
+                "open": true
+              },
+              "living": {
+                "remainder": true
+              }
+            }
+          },
+          "original_geometry": {
+            "name": "Type B",
+            "description": "Manual source transcription; incomplete dimensions are explicitly null.",
+            "modules": [
+              {
+                "id": "m1",
+                "name": "Module 1",
+                "rectangle": {
+                  "x": 0,
+                  "y": 0,
+                  "length": 2800,
+                  "width": 6400
+                },
+                "basis": "printed",
+                "evidence": "Overall module dimensions printed on the plan; x/y follow the drawn module assembly."
+              }
+            ],
+            "rooms": [
+              {
+                "id": "bathroom",
+                "name": "Bathroom",
+                "rectangle": {
+                  "x": 1789,
+                  "y": 3694,
+                  "length": 811,
+                  "width": 2575
+                },
+                "basis": "derived",
+                "evidence": "x=200+1509+80=1789; width=811; north inner face is height-131. Bathroom envelope depth=1500+75+1000=2575; y=6400-131-2575=3694. The envelope includes the internal cubicle partition; its internal doors are not separately reconstructed.",
+                "module_id": "m1"
+              },
+              {
+                "id": "kitchen",
+                "name": "Open Kitchen",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "The 1509 horizontal span and 850 activity space are printed, but no complete kitchen depth including the counter is given.",
+                "module_id": "m1"
+              },
+              {
+                "id": "living",
+                "name": "Living Room",
+                "rectangle": {
+                  "x": null,
+                  "y": null,
+                  "length": null,
+                  "width": null
+                },
+                "basis": "unknown",
+                "evidence": "Remaining area needs the completed kitchen boundary.",
+                "module_id": "m1"
+              }
+            ],
+            "openings": [
+              {
+                "id": "entrance",
+                "name": "entrance",
+                "kind": "door",
+                "module_id": "m1",
+                "room_id": null,
+                "wall": "south",
+                "offset_mm": 1635,
+                "width_mm": 950,
+                "basis": "derived",
+                "evidence": "South chain: 200+1435+950+15+200=2800; opening start=200+1435=1635."
+              },
+              {
+                "id": "bathroom_door",
+                "name": "Bathroom Door",
+                "kind": "door",
+                "module_id": null,
+                "room_id": "bathroom",
+                "wall": "south",
+                "offset_mm": null,
+                "width_mm": null,
+                "basis": "unknown",
+                "evidence": "Main and cubicle folding doors are drawn, but their clear opening sizes are not explicitly dimensioned."
+              }
+            ],
+            "notes": []
+          },
+          "estimation": {
+            "method": "visual plan proportions calibrated to printed dimension chains; approximately 50 mm rounding for unmeasured coordinates",
+            "error_bounds_validated": false,
+            "uncertainty_note": "Plan-proportion estimates have no measured error bound. Printed and dimension-chain-derived measurements take priority. Structural/interface assumptions are schematic.",
+            "source_views_checked": true,
+            "actual_revit_execution": false,
+            "semantic_assumptions": [],
+            "boundary_convention": "Printed module envelopes are retained. Open rooms may include exterior/partition wall strips so their reference rectangles use an existing Text2MBL corner/side constructor; printed clear spans remain in original_transcription."
+          }
+        }
+      ],
+      "excluded_views": [
+        "Sections A are elevations/sections, not additional flats."
+      ]
+    }
+  ],
+  "original_policy": "printed_or_dimension_chain_only_no_estimates"
+}

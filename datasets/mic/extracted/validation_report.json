@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "quality": "schematic_estimated",
+  "intended_split": "unseen_evaluation",
+  "records": 78,
+  "layout_programs": 39,
+  "all_view_records": 90,
+  "drawn_residential_views": 45,
+  "estimated_records": 78,
+  "mic_groups": {
+    "concrete_MIC0182025": 4,
+    "concrete_MIC0192025": 4,
+    "steel_MIC0012025": 16,
+    "steel_MIC012026": 4,
+    "steel_MIC0142025": 10,
+    "steel_MIC032026": 40
+  },
+  "source_pdf_fingerprints_verified": 7,
+  "original_transcriptions_preserved": 45,
+  "known_module_coordinates_and_dimensions_preserved": 278,
+  "dimensioned_bathroom_rectangles_preserved": 7,
+  "dimensioned_entry_openings_preserved": 2,
+  "checked_files": [
+    {
+      "file": "unseen.json",
+      "records": 78,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "all_views.json",
+      "records": 90,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "unseen_by_mic/concrete_MIC0182025.json",
+      "records": 4,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "unseen_by_mic/concrete_MIC0192025.json",
+      "records": 4,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "unseen_by_mic/steel_MIC0012025.json",
+      "records": 16,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "unseen_by_mic/steel_MIC012026.json",
+      "records": 4,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "unseen_by_mic/steel_MIC0142025.json",
+      "records": 10,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "unseen_by_mic/steel_MIC032026.json",
+      "records": 40,
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "limits": [
+    "Unmeasured geometry is a labelled plan-proportion estimate, without a measured error bound.",
+    "Door centres are preserved; door widths use Text2MBL's 810 mm family. Source widths remain in extras.",
+    "Room-level schematic geometry omits fixtures, facade/window details and internal cubicle partitions.",
+    "Closed module interfaces remain as drawn; connectivity after site assembly is not inferred.",
+    "Native Revit execution has not been performed.",
+    "Overlap with the original Text2MBL source designs has not been verified.",
+    "Keep all MIC groups and both descriptions reserved for evaluation; d2 omission-aware scoring is separate."
+  ]
+}
