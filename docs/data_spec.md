@@ -1,5 +1,10 @@
 # Dataset spec (all data must follow this)
 
+This spec covers text-to-program records. The independent PDF reprojection
+references use a separate [evaluation schema](reprojection_evaluation.md) with
+source geometry, calibrated views and review provenance; they are not gold-code
+training records and are not checked by `scripts/check_dataset.py`.
+
 Every dataset in the project (Text2MBL gold, and our own records from `pipeline/pdf2json.py`) uses **one format**,
 so that the framework, evaluation and checker work on any of them unchanged.
 

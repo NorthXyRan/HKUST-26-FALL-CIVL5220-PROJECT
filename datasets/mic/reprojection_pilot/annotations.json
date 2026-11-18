@@ -1,0 +1,1292 @@
+{
+  "schema_version": 1,
+  "name": "MiC six-view reprojection pilot",
+  "status": "assistant_draft_pending_independent_human_review",
+  "evaluation_claim": "Geometric consistency of annotated envelopes/window-group contours only; not complete BIM or 3D correctness.",
+  "tolerance_note": "25 mm is a pilot tracing tolerance, not an engineering acceptance standard; freeze after human calibration review.",
+  "cases": [
+    {
+      "id": "concrete0182025_A",
+      "source_design_id": "concrete_MIC0182025_GL",
+      "variant": "A",
+      "source_pdf": "datasets/mic/raw_pdfs/concrete_MIC0182025_GL.pdf",
+      "source_sha256": "97a131479cbec138a3ed3053d341eeabef800c5300007be6137208270d3dba1f",
+      "split": "pilot_development_not_held_out_test",
+      "annotation_status": "assistant_draft",
+      "human_reviewed": false,
+      "annotation_version": "0.1.0",
+      "annotator": "Codex",
+      "printed_dimensions_mm": {
+        "plan_width": 2985,
+        "plan_depth": 6000,
+        "elevation_height": 3140,
+        "vertical_chain": [
+          90,
+          1100,
+          1185,
+          440,
+          325
+        ]
+      },
+      "views": [
+        {
+          "id": "concrete0182025_A__plan",
+          "type": "plan",
+          "source": {
+            "page": 1,
+            "panel_index": 1,
+            "crop_bbox_pt": [
+              550.0,
+              240.0,
+              950.0,
+              730.0
+            ],
+            "image": "images/concrete0182025_A__plan.png",
+            "reference_overlay": "images/concrete0182025_A__plan__reference.png",
+            "image_size_px": [
+              800,
+              980
+            ],
+            "image_sha256": "e4212bdc8e3b48250408b45f469908b003661de5b2872316f051b5d679ec4b01",
+            "reference_overlay_sha256": "3e89fa1d93c02a19560715a5f89a1e470fe31525de2f6c14df4785fb5c244a03"
+          },
+          "frame": {
+            "origin_mm": [
+              0,
+              0,
+              0
+            ],
+            "u": [
+              1,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              1,
+              0
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          "projection": {
+            "mode": "outline",
+            "plane_offset_mm": 0
+          },
+          "calibration": {
+            "method": "printed_horizontal_dimension_uniform_scale",
+            "image_origin_px": [
+              139,
+              922
+            ],
+            "source_origin_pt": [
+              619.5,
+              701.0
+            ],
+            "image_px_per_mm": 0.1135678391959799,
+            "pdf_pt_per_mm": 0.05678391959798995,
+            "dimension_anchors_pt": [
+              [
+                619.5,
+                701.0
+              ],
+              [
+                789.0,
+                701.0
+              ]
+            ],
+            "printed_width_mm": 2985,
+            "vertical_checks": [
+              {
+                "axis": "v",
+                "source_span_px_at_2x": 681,
+                "printed_mm": 6000,
+                "traced_mm": 5996.416,
+                "residual_mm": -3.584
+              }
+            ],
+            "candidate_fitting_allowed": false
+          },
+          "annotations": [
+            {
+              "id": "concrete0182025_A__plan__outline",
+              "category": "module_envelope",
+              "closed": true,
+              "points_mm": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  2985.0,
+                  0.0
+                ],
+                [
+                  2985.0,
+                  5996.416
+                ],
+                [
+                  0.0,
+                  5996.416
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  619.5,
+                  701.0
+                ],
+                [
+                  789.0,
+                  701.0
+                ],
+                [
+                  789.0,
+                  360.5
+                ],
+                [
+                  619.5,
+                  360.5
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Printed overall width 2985 and depth 6000; dimensioned rectangular envelope, not wall linework."
+            }
+          ],
+          "evaluation": {
+            "categories": [
+              "module_envelope"
+            ],
+            "valid_polygons_mm": [
+              [
+                [
+                  -500.0,
+                  -500.0
+                ],
+                [
+                  3985.0,
+                  -500.0
+                ],
+                [
+                  3985.0,
+                  7496.416
+                ],
+                [
+                  -500.0,
+                  7496.416
+                ]
+              ]
+            ],
+            "ignore_polygons_mm": [],
+            "tolerance_mm": 25,
+            "sample_step_mm": 10
+          },
+          "unscored_content": [
+            "text, dimensions, title blocks and fixtures",
+            "wall thickness and internal topology",
+            "door swings, window mullions, finishes and hidden geometry"
+          ],
+          "notes": [
+            "Footprint envelope projection; no arbitrary plan cut height is inferred.",
+            "Source says DO NOT SCALE; tracing is schematic and provisional. Printed dimensions take precedence.",
+            "A/C equipment and protruding architectural-fin geometry are outside this envelope-only scope."
+          ]
+        },
+        {
+          "id": "concrete0182025_A__elevation_A",
+          "type": "elevation",
+          "source": {
+            "page": 1,
+            "panel_index": 3,
+            "crop_bbox_pt": [
+              545.0,
+              960.0,
+              820.0,
+              1250.0
+            ],
+            "image": "images/concrete0182025_A__elevation_A.png",
+            "reference_overlay": "images/concrete0182025_A__elevation_A__reference.png",
+            "image_size_px": [
+              550,
+              580
+            ],
+            "image_sha256": "c034e376b4dcab77a0204e2bd975d0c81f3a88d489f93b90c0e7ef9319a4039a",
+            "reference_overlay_sha256": "2f5800547d282cae3cb8fcac7072ca30074195408d80e28848508f70cfb40bb1"
+          },
+          "frame": {
+            "origin_mm": [
+              2985,
+              6000,
+              0
+            ],
+            "u": [
+              -1,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              0,
+              1
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ]
+          },
+          "projection": {
+            "mode": "outline",
+            "plane_offset_mm": 0
+          },
+          "calibration": {
+            "method": "printed_horizontal_dimension_uniform_scale",
+            "image_origin_px": [
+              149,
+              509
+            ],
+            "source_origin_pt": [
+              619.5,
+              1214.5
+            ],
+            "image_px_per_mm": 0.1135678391959799,
+            "pdf_pt_per_mm": 0.05678391959798995,
+            "dimension_anchors_pt": [
+              [
+                619.5,
+                1214.5
+              ],
+              [
+                789.0,
+                1214.5
+              ]
+            ],
+            "printed_width_mm": 2985,
+            "vertical_checks": [
+              {
+                "axis": "v",
+                "source_span_px_at_2x": 356,
+                "printed_mm": 3140,
+                "traced_mm": 3134.69,
+                "residual_mm": -5.31
+              }
+            ],
+            "candidate_fitting_allowed": false
+          },
+          "annotations": [
+            {
+              "id": "concrete0182025_A__elevation_A__outline",
+              "category": "module_envelope",
+              "closed": true,
+              "points_mm": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  2985.0,
+                  0.0
+                ],
+                [
+                  2985.0,
+                  3134.69
+                ],
+                [
+                  0.0,
+                  3134.69
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  619.5,
+                  1214.5
+                ],
+                [
+                  789.0,
+                  1214.5
+                ],
+                [
+                  789.0,
+                  1036.5
+                ],
+                [
+                  619.5,
+                  1036.5
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Printed elevation chain 90+1100+1185+440+325=3140; fin outline simplified to dimensioned envelope."
+            },
+            {
+              "id": "concrete0182025_A__elevation_A__window1",
+              "category": "window_opening",
+              "closed": true,
+              "points_mm": [
+                [
+                  246.549,
+                  1188.717
+                ],
+                [
+                  950.973,
+                  1188.717
+                ],
+                [
+                  950.973,
+                  2808.894
+                ],
+                [
+                  246.549,
+                  2808.894
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  633.5,
+                  1147.0
+                ],
+                [
+                  673.5,
+                  1147.0
+                ],
+                [
+                  673.5,
+                  1055.0
+                ],
+                [
+                  633.5,
+                  1055.0
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Outer window-group boundary; sill chain 90+1100=1190, height 1185+440=1625; mullions excluded."
+            },
+            {
+              "id": "concrete0182025_A__elevation_A__window2",
+              "category": "window_opening",
+              "closed": true,
+              "points_mm": [
+                [
+                  1030.221,
+                  1188.717
+                ],
+                [
+                  2791.283,
+                  1188.717
+                ],
+                [
+                  2791.283,
+                  2808.894
+                ],
+                [
+                  1030.221,
+                  2808.894
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  678.0,
+                  1147.0
+                ],
+                [
+                  778.0,
+                  1147.0
+                ],
+                [
+                  778.0,
+                  1055.0
+                ],
+                [
+                  678.0,
+                  1055.0
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Outer window-group boundary; sill chain 90+1100=1190, height 1185+440=1625; mullions excluded."
+            }
+          ],
+          "evaluation": {
+            "categories": [
+              "module_envelope",
+              "window_opening"
+            ],
+            "valid_polygons_mm": [
+              [
+                [
+                  -500.0,
+                  -500.0
+                ],
+                [
+                  3985.0,
+                  -500.0
+                ],
+                [
+                  3985.0,
+                  4634.6900000000005
+                ],
+                [
+                  -500.0,
+                  4634.6900000000005
+                ]
+              ]
+            ],
+            "ignore_polygons_mm": [],
+            "tolerance_mm": 25,
+            "sample_step_mm": 10
+          },
+          "unscored_content": [
+            "text, dimensions, title blocks and fixtures",
+            "wall thickness and internal topology",
+            "door swings, window mullions, finishes and hidden geometry"
+          ],
+          "notes": [
+            "View A looks toward -Y: its horizontal axis is -X. Fin and bathroom position confirm the reversal.",
+            "Z=0 is the bottom of the dimensioned elevation; it is not an assumed finished-floor datum.",
+            "Only envelope and outer window-group contours are evaluated; no glazing/material assessment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concrete0182025_B",
+      "source_design_id": "concrete_MIC0182025_GL",
+      "variant": "B",
+      "source_pdf": "datasets/mic/raw_pdfs/concrete_MIC0182025_GL.pdf",
+      "source_sha256": "97a131479cbec138a3ed3053d341eeabef800c5300007be6137208270d3dba1f",
+      "split": "pilot_development_not_held_out_test",
+      "annotation_status": "assistant_draft",
+      "human_reviewed": false,
+      "annotation_version": "0.1.0",
+      "annotator": "Codex",
+      "printed_dimensions_mm": {
+        "plan_width": 3000,
+        "plan_depth": 6000,
+        "elevation_height": 3140,
+        "vertical_chain": [
+          90,
+          1100,
+          1185,
+          440,
+          325
+        ]
+      },
+      "views": [
+        {
+          "id": "concrete0182025_B__plan",
+          "type": "plan",
+          "source": {
+            "page": 1,
+            "panel_index": 2,
+            "crop_bbox_pt": [
+              1220.0,
+              240.0,
+              1545.0,
+              730.0
+            ],
+            "image": "images/concrete0182025_B__plan.png",
+            "reference_overlay": "images/concrete0182025_B__plan__reference.png",
+            "image_size_px": [
+              650,
+              980
+            ],
+            "image_sha256": "d7a754b26d68ad42a9fc479d6418ea1ba72a686b7f1865747bc56ef76d057b75",
+            "reference_overlay_sha256": "6232c9436924c5494f210767a0d6912859ce6df2116b363ea6a97fd7b543b49d"
+          },
+          "frame": {
+            "origin_mm": [
+              0,
+              0,
+              0
+            ],
+            "u": [
+              1,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              1,
+              0
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          "projection": {
+            "mode": "outline",
+            "plane_offset_mm": 0
+          },
+          "calibration": {
+            "method": "printed_horizontal_dimension_uniform_scale",
+            "image_origin_px": [
+              228,
+              922
+            ],
+            "source_origin_pt": [
+              1334.0,
+              701.0
+            ],
+            "image_px_per_mm": 0.11333333333333333,
+            "pdf_pt_per_mm": 0.056666666666666664,
+            "dimension_anchors_pt": [
+              [
+                1334.0,
+                701.0
+              ],
+              [
+                1504.0,
+                701.0
+              ]
+            ],
+            "printed_width_mm": 3000,
+            "vertical_checks": [
+              {
+                "axis": "v",
+                "source_span_px_at_2x": 681,
+                "printed_mm": 6000,
+                "traced_mm": 6008.824,
+                "residual_mm": 8.824
+              }
+            ],
+            "candidate_fitting_allowed": false
+          },
+          "annotations": [
+            {
+              "id": "concrete0182025_B__plan__outline",
+              "category": "module_envelope",
+              "closed": true,
+              "points_mm": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  3000.0,
+                  0.0
+                ],
+                [
+                  3000.0,
+                  6008.824
+                ],
+                [
+                  0.0,
+                  6008.824
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  1334.0,
+                  701.0
+                ],
+                [
+                  1504.0,
+                  701.0
+                ],
+                [
+                  1504.0,
+                  360.5
+                ],
+                [
+                  1334.0,
+                  360.5
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Printed overall width 3000 and depth 6000; dimensioned rectangular envelope, not wall linework."
+            }
+          ],
+          "evaluation": {
+            "categories": [
+              "module_envelope"
+            ],
+            "valid_polygons_mm": [
+              [
+                [
+                  -500.0,
+                  -500.0
+                ],
+                [
+                  4000.0,
+                  -500.0
+                ],
+                [
+                  4000.0,
+                  7508.824
+                ],
+                [
+                  -500.0,
+                  7508.824
+                ]
+              ]
+            ],
+            "ignore_polygons_mm": [],
+            "tolerance_mm": 25,
+            "sample_step_mm": 10
+          },
+          "unscored_content": [
+            "text, dimensions, title blocks and fixtures",
+            "wall thickness and internal topology",
+            "door swings, window mullions, finishes and hidden geometry"
+          ],
+          "notes": [
+            "Footprint envelope projection; no arbitrary plan cut height is inferred.",
+            "Source says DO NOT SCALE; tracing is schematic and provisional. Printed dimensions take precedence.",
+            "A/C equipment and protruding architectural-fin geometry are outside this envelope-only scope."
+          ]
+        },
+        {
+          "id": "concrete0182025_B__elevation_A",
+          "type": "elevation",
+          "source": {
+            "page": 1,
+            "panel_index": 4,
+            "crop_bbox_pt": [
+              1225.0,
+              960.0,
+              1545.0,
+              1250.0
+            ],
+            "image": "images/concrete0182025_B__elevation_A.png",
+            "reference_overlay": "images/concrete0182025_B__elevation_A__reference.png",
+            "image_size_px": [
+              640,
+              580
+            ],
+            "image_sha256": "449490649f4711c182c245a060d2f04ca2e02ea989363b9e2730da32b1b1d6fa",
+            "reference_overlay_sha256": "28b5b3ead325281df11cda9b804b5aa51d6a6fc63917956429ae67ce42136ac3"
+          },
+          "frame": {
+            "origin_mm": [
+              3000,
+              6000,
+              0
+            ],
+            "u": [
+              -1,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              0,
+              1
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ]
+          },
+          "projection": {
+            "mode": "outline",
+            "plane_offset_mm": 0
+          },
+          "calibration": {
+            "method": "printed_horizontal_dimension_uniform_scale",
+            "image_origin_px": [
+              218,
+              509
+            ],
+            "source_origin_pt": [
+              1334.0,
+              1214.5
+            ],
+            "image_px_per_mm": 0.11333333333333333,
+            "pdf_pt_per_mm": 0.056666666666666664,
+            "dimension_anchors_pt": [
+              [
+                1334.0,
+                1214.5
+              ],
+              [
+                1504.0,
+                1214.5
+              ]
+            ],
+            "printed_width_mm": 3000,
+            "vertical_checks": [
+              {
+                "axis": "v",
+                "source_span_px_at_2x": 356,
+                "printed_mm": 3140,
+                "traced_mm": 3141.176,
+                "residual_mm": 1.176
+              }
+            ],
+            "candidate_fitting_allowed": false
+          },
+          "annotations": [
+            {
+              "id": "concrete0182025_B__elevation_A__outline",
+              "category": "module_envelope",
+              "closed": true,
+              "points_mm": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  3000.0,
+                  0.0
+                ],
+                [
+                  3000.0,
+                  3141.176
+                ],
+                [
+                  0.0,
+                  3141.176
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  1334.0,
+                  1214.5
+                ],
+                [
+                  1504.0,
+                  1214.5
+                ],
+                [
+                  1504.0,
+                  1036.5
+                ],
+                [
+                  1334.0,
+                  1036.5
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Printed elevation chain 90+1100+1185+440+325=3140; fin outline simplified to dimensioned envelope."
+            },
+            {
+              "id": "concrete0182025_B__elevation_A__window1",
+              "category": "window_opening",
+              "closed": true,
+              "points_mm": [
+                [
+                  194.118,
+                  1191.176
+                ],
+                [
+                  1058.824,
+                  1191.176
+                ],
+                [
+                  1058.824,
+                  2814.706
+                ],
+                [
+                  194.118,
+                  2814.706
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  1345.0,
+                  1147.0
+                ],
+                [
+                  1394.0,
+                  1147.0
+                ],
+                [
+                  1394.0,
+                  1055.0
+                ],
+                [
+                  1345.0,
+                  1055.0
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Outer window-group boundary; sill chain 90+1100=1190, height 1185+440=1625; mullions excluded."
+            },
+            {
+              "id": "concrete0182025_B__elevation_A__window2",
+              "category": "window_opening",
+              "closed": true,
+              "points_mm": [
+                [
+                  1138.235,
+                  1191.176
+                ],
+                [
+                  2797.059,
+                  1191.176
+                ],
+                [
+                  2797.059,
+                  2814.706
+                ],
+                [
+                  1138.235,
+                  2814.706
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  1398.5,
+                  1147.0
+                ],
+                [
+                  1492.5,
+                  1147.0
+                ],
+                [
+                  1492.5,
+                  1055.0
+                ],
+                [
+                  1398.5,
+                  1055.0
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Outer window-group boundary; sill chain 90+1100=1190, height 1185+440=1625; mullions excluded."
+            }
+          ],
+          "evaluation": {
+            "categories": [
+              "module_envelope",
+              "window_opening"
+            ],
+            "valid_polygons_mm": [
+              [
+                [
+                  -500.0,
+                  -500.0
+                ],
+                [
+                  4000.0,
+                  -500.0
+                ],
+                [
+                  4000.0,
+                  4641.1759999999995
+                ],
+                [
+                  -500.0,
+                  4641.1759999999995
+                ]
+              ]
+            ],
+            "ignore_polygons_mm": [],
+            "tolerance_mm": 25,
+            "sample_step_mm": 10
+          },
+          "unscored_content": [
+            "text, dimensions, title blocks and fixtures",
+            "wall thickness and internal topology",
+            "door swings, window mullions, finishes and hidden geometry"
+          ],
+          "notes": [
+            "View A looks toward -Y: its horizontal axis is -X. Fin and bathroom position confirm the reversal.",
+            "Z=0 is the bottom of the dimensioned elevation; it is not an assumed finished-floor datum.",
+            "Only envelope and outer window-group contours are evaluated; no glazing/material assessment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steel0142025_A",
+      "source_design_id": "steel_MIC0142025_GL",
+      "variant": "A (not mirrored A/R)",
+      "source_pdf": "datasets/mic/raw_pdfs/steel_MIC0142025_GL.pdf",
+      "source_sha256": "2911f10c0f9689d143d0c3fda8d790b1eb1b8e09b12fd9863888d1edb233dd37",
+      "split": "pilot_development_not_held_out_test",
+      "annotation_status": "assistant_draft",
+      "human_reviewed": false,
+      "annotation_version": "0.1.0",
+      "annotator": "Codex",
+      "printed_dimensions_mm": {
+        "plan_width": 2800,
+        "plan_depth": 4600,
+        "sfl_to_head_dimension": 2648,
+        "window_height": 1600,
+        "window_sill_above_sfl": 1000,
+        "window_widths": [
+          734,
+          1594
+        ]
+      },
+      "views": [
+        {
+          "id": "steel0142025_A__plan",
+          "type": "plan",
+          "source": {
+            "page": 1,
+            "panel_index": 1,
+            "crop_bbox_pt": [
+              365.0,
+              35.0,
+              695.0,
+              425.0
+            ],
+            "image": "images/steel0142025_A__plan.png",
+            "reference_overlay": "images/steel0142025_A__plan__reference.png",
+            "image_size_px": [
+              660,
+              780
+            ],
+            "image_sha256": "7f2af3399df5bf4ffc5b3e4d76f684c2edbc3fb3b67939d4be27036cab7c0937",
+            "reference_overlay_sha256": "5289abda3ac8f7949b6c1b6c4cb8d89359459ccb99601f8a43e79465ffc1ead1"
+          },
+          "frame": {
+            "origin_mm": [
+              0,
+              0,
+              0
+            ],
+            "u": [
+              1,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              1,
+              0
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ]
+          },
+          "projection": {
+            "mode": "outline",
+            "plane_offset_mm": 0
+          },
+          "calibration": {
+            "method": "printed_horizontal_dimension_uniform_scale",
+            "image_origin_px": [
+              136,
+              655
+            ],
+            "source_origin_pt": [
+              433.0,
+              362.5
+            ],
+            "image_px_per_mm": 0.11357142857142857,
+            "pdf_pt_per_mm": 0.05678571428571429,
+            "dimension_anchors_pt": [
+              [
+                433.0,
+                362.5
+              ],
+              [
+                592.0,
+                362.5
+              ]
+            ],
+            "printed_width_mm": 2800,
+            "vertical_checks": [
+              {
+                "axis": "v",
+                "source_span_px_at_2x": 521,
+                "printed_mm": 4600,
+                "traced_mm": 4587.421,
+                "residual_mm": -12.579
+              }
+            ],
+            "candidate_fitting_allowed": false
+          },
+          "annotations": [
+            {
+              "id": "steel0142025_A__plan__outline",
+              "category": "module_envelope",
+              "closed": true,
+              "points_mm": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  2800.0,
+                  0.0
+                ],
+                [
+                  2800.0,
+                  4587.421
+                ],
+                [
+                  0.0,
+                  4587.421
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  433.0,
+                  362.5
+                ],
+                [
+                  592.0,
+                  362.5
+                ],
+                [
+                  592.0,
+                  102.0
+                ],
+                [
+                  433.0,
+                  102.0
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Overall plan 2800 x 4600; vertical printed chain 185+1898+82+2293+142=4600."
+            }
+          ],
+          "evaluation": {
+            "categories": [
+              "module_envelope"
+            ],
+            "valid_polygons_mm": [
+              [
+                [
+                  -500.0,
+                  -500.0
+                ],
+                [
+                  3800.0,
+                  -500.0
+                ],
+                [
+                  3800.0,
+                  6087.421
+                ],
+                [
+                  -500.0,
+                  6087.421
+                ]
+              ]
+            ],
+            "ignore_polygons_mm": [],
+            "tolerance_mm": 25,
+            "sample_step_mm": 10
+          },
+          "unscored_content": [
+            "text, dimensions, title blocks and fixtures",
+            "wall thickness and internal topology",
+            "door swings, window mullions, finishes and hidden geometry"
+          ],
+          "notes": [
+            "Footprint only; door gaps, wall thickness, rooms and A/C are not evaluated."
+          ]
+        },
+        {
+          "id": "steel0142025_A__section_2_background",
+          "type": "section",
+          "source": {
+            "page": 1,
+            "panel_index": 2,
+            "crop_bbox_pt": [
+              355.0,
+              490.0,
+              705.0,
+              765.0
+            ],
+            "image": "images/steel0142025_A__section_2_background.png",
+            "reference_overlay": "images/steel0142025_A__section_2_background__reference.png",
+            "image_size_px": [
+              700,
+              550
+            ],
+            "image_sha256": "5521eb1fb9051c29b18374829da5b6337f3a408419ed2088db97cd91c650ee1d",
+            "reference_overlay_sha256": "c6f531d28d121306eb81420ce4a3f263e3b4dc9ad6657c8641a74993b327b789"
+          },
+          "frame": {
+            "origin_mm": [
+              0,
+              3601.258,
+              0
+            ],
+            "u": [
+              1,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              0,
+              1
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ]
+          },
+          "projection": {
+            "mode": "outline",
+            "plane_offset_mm": 0
+          },
+          "calibration": {
+            "method": "printed_horizontal_dimension_uniform_scale",
+            "image_origin_px": [
+              156,
+              416
+            ],
+            "source_origin_pt": [
+              433.0,
+              698.0
+            ],
+            "image_px_per_mm": 0.11357142857142857,
+            "pdf_pt_per_mm": 0.05678571428571429,
+            "dimension_anchors_pt": [
+              [
+                433.0,
+                698.0
+              ],
+              [
+                592.0,
+                698.0
+              ]
+            ],
+            "printed_width_mm": 2800,
+            "vertical_checks": [
+              {
+                "axis": "v",
+                "source_span_px_at_2x": 301,
+                "printed_mm": 2648,
+                "traced_mm": 2650.314,
+                "residual_mm": 2.314
+              }
+            ],
+            "candidate_fitting_allowed": false
+          },
+          "annotations": [
+            {
+              "id": "steel0142025_A__section_2_background__window1",
+              "category": "window_opening",
+              "closed": true,
+              "points_mm": [
+                [
+                  202.516,
+                  1003.774
+                ],
+                [
+                  933.333,
+                  1003.774
+                ],
+                [
+                  933.333,
+                  2597.484
+                ],
+                [
+                  202.516,
+                  2597.484
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  444.5,
+                  641.0
+                ],
+                [
+                  486.0,
+                  641.0
+                ],
+                [
+                  486.0,
+                  550.5
+                ],
+                [
+                  444.5,
+                  550.5
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Printed width 734 and height 1600; bottom 1000 above SFL. Horizontal placement is schematic pending review."
+            },
+            {
+              "id": "steel0142025_A__section_2_background__window2",
+              "category": "window_opening",
+              "closed": true,
+              "points_mm": [
+                [
+                  1012.579,
+                  1003.774
+                ],
+                [
+                  2615.094,
+                  1003.774
+                ],
+                [
+                  2615.094,
+                  2597.484
+                ],
+                [
+                  1012.579,
+                  2597.484
+                ]
+              ],
+              "source_points_pt": [
+                [
+                  490.5,
+                  641.0
+                ],
+                [
+                  581.5,
+                  641.0
+                ],
+                [
+                  581.5,
+                  550.5
+                ],
+                [
+                  490.5,
+                  550.5
+                ]
+              ],
+              "basis": "assistant_traced_source_pdf",
+              "evidence": "Printed width 1594 and height 1600; bottom 1000 above SFL. Horizontal placement is schematic pending review."
+            }
+          ],
+          "evaluation": {
+            "categories": [
+              "window_opening"
+            ],
+            "valid_polygons_mm": [
+              [
+                [
+                  -297.48400000000004,
+                  503.774
+                ],
+                [
+                  3615.094,
+                  503.774
+                ],
+                [
+                  3615.094,
+                  4097.484
+                ],
+                [
+                  -297.48400000000004,
+                  4097.484
+                ]
+              ]
+            ],
+            "ignore_polygons_mm": [],
+            "tolerance_mm": 25,
+            "sample_step_mm": 10
+          },
+          "unscored_content": [
+            "text, dimensions, title blocks and fixtures",
+            "wall thickness and internal topology",
+            "door swings, window mullions, finishes and hidden geometry"
+          ],
+          "notes": [
+            "Section 2 looks toward +Y, with Z=0 at SFL. Plan section line traced at source y=316 px (2x rendering).",
+            "Only visible BACKGROUND window contours are evaluated using orthographic outline. These windows lie behind the cut plane; this is not a cut-surface comparison.",
+            "2648 is an SFL-to-head dimension, not overall module solid height. Neither the enclosing solid nor floor/ceiling thickness is scored in this view.",
+            "The section line location is schematic; future true-section annotations require human confirmation."
+          ]
+        }
+      ]
+    }
+  ]
+}

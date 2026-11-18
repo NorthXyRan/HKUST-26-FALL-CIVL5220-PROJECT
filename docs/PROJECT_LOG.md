@@ -5,6 +5,17 @@
 
 ---
 
+## 2026-11-18 · PDF → 3D 回投评测试点（Codex）
+
+- 新增 `datasets/mic/reprojection_pilot/`：从两份原始 PDF 整理 3 个设计、6 个视图，含平面/立面/剖面配对、固定毫米坐标、来源 SHA256、尺度校准、参考轮廓和可视化。标注是 **assistant_draft，尚未独立人工审核**。
+- 新增 `framework/reprojection/`：三角网格正投影轮廓及真正的平面剖切；固定视图，不拟合候选的尺度或位置；按类别和有效区计算线长 precision/recall/F1、平均/P95距离。
+- 新增 `scripts/prepare_reprojection_pilot.py` 和 `scripts/evaluate_reprojection.py`：可复现参考资料与 synthetic controls，支持外部三维网格或 Revit 导出二维线稿，生成独立 HTML 叠加报告。
+- 控制实验 F1：标称尺寸代理网格 100.0%，高度 ×1.2 为 78.2%，宽度 ×1.1 为 65.4%，去窗为 66.7%，空模型 0%。**这是评测器验证，不是建模 agent 性能。**
+- 范围：当前只评包络和窗口组外轮廓；混凝土立面水平轴翻转；钢结构剖面只评剖切面后方窗口的投影。内部墙、门、材料、完整三维结构及 Revit 可编辑性未覆盖。25 mm 是试点描线容差，待人工复核，不代表工程验收标准。
+- 使用和数据协议见 [reprojection_evaluation.md](reprojection_evaluation.md)，结果见 [交互报告](results/reprojection_pilot/index.html)。已有 Text2MBL 评测和原始图纸未修改。
+
+---
+
 ## 2026-11-18 · 用户允许估算；新数据已交付
 
 - 最新要求改为“那就估算吧……需要完成”，覆盖下方较早的“不估算”约束。本次按这个要求补齐

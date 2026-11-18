@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "kind": "synthetic_control_not_agent_output",
+  "cases": {
+    "concrete0182025_A": {
+      "units": "mm",
+      "objects": []
+    },
+    "concrete0182025_B": {
+      "units": "mm",
+      "objects": []
+    },
+    "steel0142025_A": {
+      "units": "mm",
+      "objects": []
+    }
+  },
+  "control": "empty"
+}

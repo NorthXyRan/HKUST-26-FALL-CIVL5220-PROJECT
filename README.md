@@ -50,12 +50,14 @@ Key choices are explained in [docs/framework_design.md](docs/framework_design.md
 | `framework/agents/` | LLM layer (OpenAI/Anthropic, no SDK) and the Planner / Coder / Rewriter / Repairer agents, plus offline oracles | ✅ v1, not yet run with a real LLM |
 | `framework/core.py`, `repair.py`, `orchestrator.py` | Candidate state; scope / search / gate; one loop with every method as a `Strategy` preset | ✅ |
 | `framework/eval.py` | `python -m framework.eval`: runs a method on Text2MBL briefs and judges it against gold | ✅ |
+| `framework/reprojection/` | Fixed-frame 3D mesh outline/section projection and 2D line agreement | ✅ pilot; [scope and instructions](docs/reprojection_evaluation.md) |
+| `datasets/mic/reprojection_pilot/` | 3 designs / 6 paired views, fixed calibration and traced reference lines | 🟡 assistant drafts, pending independent human review |
 | `revit/` | Original Text2MBL C# library (2022); the Revit 2025 bridge goes here | 🟡 [README](revit/README.md) |
 | `pipeline/` | Part 1 scripts: download, split, extract and convert BD MiC drawings | ✅ Text2MBL conversion; reviewed source annotations with labelled estimates |
 | `datasets/text2mbl/` | Gold data (authors' permission; do not redistribute) | ✅ [README](datasets/text2mbl/README.md) lists known data errors |
 | `datasets/mic/` | Our drawings: `raw_pdfs/` → `panels/` → `extracted/` | ✅ 78 briefs / 39 deduplicated schematic layouts; [handoff](datasets/mic/README.md) |
 | `scripts/` | `validate_simulator.py` (simulator vs gold), `check_dataset.py` (dataset acceptance), `offline_repair_experiment.py` | ✅ |
-| `tests/` | Unit tests, including agents, source-to-Text2MBL conversion and offline curation | ✅ 106 passing with pipeline dependencies |
+| `tests/` | Unit tests, including agents, source-to-Text2MBL conversion, offline curation and reprojection failure cases | Run `python -m pytest` with pipeline dependencies |
 | `docs/` | Project log, design, data spec, results, literature notes, course brief, proposal | |
 | `_local/` | **Not in git.** Personal or large local files (coursework, Revit models) | |
 
@@ -72,6 +74,10 @@ Methods (`--method`): `one_shot`, `single_agent`, `unrestricted`, `ours`, `ours-
 API keys go in `.env` (`OPENAI_API_KEY=...` / `ANTHROPIC_API_KEY=...`); git ignores it.
 
 Results so far: [docs/results/offline_repair.md](docs/results/offline_repair.md).
+Reprojection pilot: [interactive source overlays and control results](docs/results/reprojection_pilot/index.html).
+Run `python scripts/evaluate_reprojection.py --out runs/reprojection_pilot` to reproduce
+the synthetic controls, or pass `--predictions path/to/model.json` for model outputs.
+These controls validate evaluation behavior; they are not PDF-to-3D agent results.
 All data must follow [docs/data_spec.md](docs/data_spec.md); check a dataset file with `python3 scripts/check_dataset.py <file>`.
 
 Part 1 pipeline (run from the repo root): `pip install -r pipeline/requirements.txt`, then
