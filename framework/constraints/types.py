@@ -228,6 +228,56 @@ def hole(w: World, module: str, side: str, alignment: str, offset: float, width:
     return Check(ok, "" if ok else f"no {width:g} mm passage in the {side} wall of {module!r} {offset:g} mm from the {alignment} end", best)
 
 
+# =========================================================================== relaxed (vague briefs)
+# Used when a brief names something without measuring it ("Bathroom is within Module 1",
+# "there is a door on the south wall"), e.g. the deliberately incomplete d2 descriptions.
+
+@constraint(entities=("room", "host"))
+def room_in(w: World, room: str, host: str = "") -> Check:
+    """Room `room` exists and lies inside module or unit `host` (any position or size); with no host,
+    the room only has to exist."""
+    r = w.room(room)
+    if r is None:
+        return missing("room", room)
+    if not host:
+        return Check(True)
+    h = w.module(host) or w.unit(host)
+    if h is None:
+        return missing("module or unit", host)
+    if r.kind != "rect":
+        # whole / remainder rooms are their host region (reported as a bounding box): check membership
+        own = {r.unit, r.module} - {None}
+        ok = h.var in own or (r.module is not None and h.var in {u.var for u in w.snap.units if r.module in u.modules})
+        return Check(ok, "" if ok else f"room {room!r} belongs to {sorted(w.name_of(v) for v in own)}, not {host!r}",
+                     0 if ok else math.inf)
+    regions = list(h.parts) if hasattr(h, "parts") else [h.rect]
+    outside = r.rect.area - sum(r.rect.overlap_area(p) for p in regions)
+    ok = outside <= TOL * 1000
+    return Check(ok, "" if ok else f"room {room!r} {fmt_rect(r.rect)} is not inside {host!r}", outside)
+
+
+@constraint(entities=("host",))
+def door_on(w: World, host: str, side: str) -> Check:
+    """Some door on the `side` wall of room or module `host` (any position)."""
+    obj = w.room(host) or w.module(host)
+    if obj is None:
+        return missing("room or module", host)
+    _, start, end = obj.rect.side(side)
+    ok = any(o.start >= start - DOOR_TOL and o.end <= end + DOOR_TOL for o, *_ in _openings_on(w, "door", obj.rect, side))
+    return Check(ok, "" if ok else f"no door on the {side} wall of {host!r}", 0 if ok else math.inf)
+
+
+@constraint(entities=("module",))
+def hole_on(w: World, module: str, side: str) -> Check:
+    """Some open passage in the `side` wall of module `module` (any position or width)."""
+    m = w.module(module)
+    if m is None:
+        return missing("module", module)
+    _, start, end = m.rect.side(side)
+    ok = any(o.start >= start - TOL and o.end <= end + TOL for o, *_ in _openings_on(w, "hole", m.rect, side))
+    return Check(ok, "" if ok else f"no passage in the {side} wall of {module!r}", 0 if ok else math.inf)
+
+
 # =========================================================================== well-formedness
 def _regions(w: World, r) -> list[Rect]:
     """Actual region of a room: a whole-unit room is the union of the unit's parts."""

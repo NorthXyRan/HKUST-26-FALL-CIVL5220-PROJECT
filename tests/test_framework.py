@@ -131,3 +131,42 @@ def test_unrestricted_keeps_a_regressing_patch():
     out = solve(BRIEF, team, PRESETS["unrestricted"])
     assert out.trace[1]["accepted"] and not out.final.solved
     assert len(out.final.failing) > len(evaluate(broken, CONS).failing)
+
+
+# --------------------------------------------------------------------------- incomplete briefs (d2)
+def test_relaxed_constraints_hold_on_gold_and_catch_missing_things():
+    from framework.constraints import apply_omissions
+    omitted = [c.to_dict() for c in CONS if c.type in ("room_strip", "door")]
+    relaxed = apply_omissions(CONS, omitted)
+    types = sorted(c.type for c in relaxed)
+    assert "room_strip" not in types and "door" not in types
+    assert {"room_in", "door_on"} <= set(types)
+    assert evaluate(GOLD, relaxed).solved
+    # A bathroom of another size elsewhere in Module 2 satisfies the relaxed brief, not the full one.
+    moved = bad("dimension: 1700", "dimension: 1200")
+    assert evaluate(moved, relaxed).solved and not evaluate(moved, CONS).solved
+    # ...but dropping the door, or putting the bathroom in the wrong module, still fails.
+    no_door = "\n".join(GOLD.splitlines()[:-1])
+    assert not evaluate(no_door, relaxed).solved
+    assert not evaluate(bad("module: module_2, unit: unit, direction", "module: module_1, unit: unit, direction"), relaxed).solved
+
+
+def test_eval_judges_d2_omission_aware():
+    from framework.agents import OracleCoder
+    from framework.eval import judge
+    from framework.orchestrator import PRESETS, Team, solve
+    omitted = [c.to_dict() for c in CONS if c.type == "room_strip"]
+    record = {"id": "x_d2", "description": BRIEF, "code": GOLD, "extras": {"omitted": omitted}}
+    moved = bad("dimension: 1700", "dimension: 1200")
+    out = solve(BRIEF, Team(coder=lambda brief, cons: moved), PRESETS["one_shot"])
+    row = judge(record, out)
+    assert row["variant"] == "d2" and row["success"] and not row["success_full"]
+
+
+def test_load_reports_available_splits(tmp_path):
+    import pytest
+    from framework.eval import load
+    (tmp_path / "unseen.json").write_text("[]")
+    assert load("unseen", tmp_path) == []
+    with pytest.raises(SystemExit, match="unseen"):
+        load("test", tmp_path)

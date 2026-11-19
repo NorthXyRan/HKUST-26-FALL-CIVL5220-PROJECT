@@ -16,7 +16,7 @@ import random
 import re
 from dataclasses import dataclass, field, replace
 
-from ..constraints import Constraint, derive, validate
+from ..constraints import Constraint, apply_omissions, derive, validate
 from ..core import Candidate, extract_code
 from ..dsl import parse_program, print_stmt
 from ..dsl.ast import Ref
@@ -92,12 +92,14 @@ class Repairer:
 # =========================================================================== oracles (no API)
 @dataclass
 class GoldPlanner:
-    """Returns the requirement graph derived from the gold program (upper bound for planning)."""
+    """Returns the requirement graph derived from the gold program (upper bound for planning).
+    For incomplete briefs, omitted details are relaxed, so the oracle knows only what the brief says."""
     gold: dict[str, str]                      # brief -> gold code
+    omitted: dict[str, list] = field(default_factory=dict)   # brief -> extras.omitted
 
     def __call__(self, brief: str) -> list[Constraint]:
         program, _ = parse_program(self.gold[brief])
-        return derive(program)
+        return apply_omissions(derive(program), self.omitted.get(brief))
 
 
 @dataclass
