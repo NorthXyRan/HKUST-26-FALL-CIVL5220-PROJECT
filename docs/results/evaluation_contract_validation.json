@@ -1,0 +1,370 @@
+{
+  "task_date": "2026-11-19",
+  "validation_kind": "offline_replay_not_new_llm_experiment",
+  "protocol_version": "mic-explicit-brief-v1",
+  "saved_outputs_checked": 24,
+  "all_scores_match_prior_pilot": true,
+  "new_llm_calls": 0,
+  "source_hashes_match_report": true,
+  "existing_agent_runtime_verifier_simulator_and_dataset_files_unchanged": true,
+  "groups": [
+    {
+      "method": "one_shot",
+      "variant": "d1",
+      "expected": 3,
+      "submitted": 3,
+      "status_counts": {
+        "passed": 0,
+        "failed_checks": 3,
+        "parse_error": 0,
+        "execution_error": 0,
+        "empty_prediction": 0,
+        "missing_prediction": 0
+      },
+      "explicit_successes": 0,
+      "explicit_success_rate": 0.0,
+      "explicit_passed": 32,
+      "explicit_total": 43,
+      "explicit_micro_satisfaction": 0.7441860465116279,
+      "explicit_macro_satisfaction": 0.7583333333333333,
+      "full_gold_successes": 0,
+      "full_gold_success_rate": 0.0,
+      "wellformed_failures": 3
+    },
+    {
+      "method": "one_shot",
+      "variant": "d2",
+      "expected": 3,
+      "submitted": 3,
+      "status_counts": {
+        "passed": 0,
+        "failed_checks": 2,
+        "parse_error": 0,
+        "execution_error": 1,
+        "empty_prediction": 0,
+        "missing_prediction": 0
+      },
+      "explicit_successes": 0,
+      "explicit_success_rate": 0.0,
+      "explicit_passed": 35,
+      "explicit_total": 38,
+      "explicit_micro_satisfaction": 0.9210526315789473,
+      "explicit_macro_satisfaction": 0.9545454545454546,
+      "full_gold_successes": 0,
+      "full_gold_success_rate": 0.0,
+      "wellformed_failures": 9
+    },
+    {
+      "method": "ours",
+      "variant": "d1",
+      "expected": 3,
+      "submitted": 3,
+      "status_counts": {
+        "passed": 0,
+        "failed_checks": 3,
+        "parse_error": 0,
+        "execution_error": 0,
+        "empty_prediction": 0,
+        "missing_prediction": 0
+      },
+      "explicit_successes": 0,
+      "explicit_success_rate": 0.0,
+      "explicit_passed": 33,
+      "explicit_total": 43,
+      "explicit_micro_satisfaction": 0.7674418604651163,
+      "explicit_macro_satisfaction": 0.7722222222222221,
+      "full_gold_successes": 0,
+      "full_gold_success_rate": 0.0,
+      "wellformed_failures": 0
+    },
+    {
+      "method": "ours",
+      "variant": "d2",
+      "expected": 3,
+      "submitted": 3,
+      "status_counts": {
+        "passed": 3,
+        "failed_checks": 0,
+        "parse_error": 0,
+        "execution_error": 0,
+        "empty_prediction": 0,
+        "missing_prediction": 0
+      },
+      "explicit_successes": 3,
+      "explicit_success_rate": 1.0,
+      "explicit_passed": 38,
+      "explicit_total": 38,
+      "explicit_micro_satisfaction": 1.0,
+      "explicit_macro_satisfaction": 1.0,
+      "full_gold_successes": 0,
+      "full_gold_success_rate": 0.0,
+      "wellformed_failures": 0
+    },
+    {
+      "method": "single_agent",
+      "variant": "d1",
+      "expected": 3,
+      "submitted": 3,
+      "status_counts": {
+        "passed": 0,
+        "failed_checks": 3,
+        "parse_error": 0,
+        "execution_error": 0,
+        "empty_prediction": 0,
+        "missing_prediction": 0
+      },
+      "explicit_successes": 0,
+      "explicit_success_rate": 0.0,
+      "explicit_passed": 32,
+      "explicit_total": 43,
+      "explicit_micro_satisfaction": 0.7441860465116279,
+      "explicit_macro_satisfaction": 0.7583333333333333,
+      "full_gold_successes": 0,
+      "full_gold_success_rate": 0.0,
+      "wellformed_failures": 3
+    },
+    {
+      "method": "single_agent",
+      "variant": "d2",
+      "expected": 3,
+      "submitted": 3,
+      "status_counts": {
+        "passed": 1,
+        "failed_checks": 1,
+        "parse_error": 1,
+        "execution_error": 0,
+        "empty_prediction": 0,
+        "missing_prediction": 0
+      },
+      "explicit_successes": 1,
+      "explicit_success_rate": 0.3333333333333333,
+      "explicit_passed": 22,
+      "explicit_total": 38,
+      "explicit_micro_satisfaction": 0.5789473684210527,
+      "explicit_macro_satisfaction": 0.7575757575757575,
+      "full_gold_successes": 0,
+      "full_gold_success_rate": 0.0,
+      "wellformed_failures": 20
+    },
+    {
+      "method": "unrestricted",
+      "variant": "d1",
+      "expected": 3,
+      "submitted": 3,
+      "status_counts": {
+        "passed": 0,
+        "failed_checks": 3,
+        "parse_error": 0,
+        "execution_error": 0,
+        "empty_prediction": 0,
+        "missing_prediction": 0
+      },
+      "explicit_successes": 0,
+      "explicit_success_rate": 0.0,
+      "explicit_passed": 33,
+      "explicit_total": 43,
+      "explicit_micro_satisfaction": 0.7674418604651163,
+      "explicit_macro_satisfaction": 0.7722222222222221,
+      "full_gold_successes": 0,
+      "full_gold_success_rate": 0.0,
+      "wellformed_failures": 0
+    },
+    {
+      "method": "unrestricted",
+      "variant": "d2",
+      "expected": 3,
+      "submitted": 3,
+      "status_counts": {
+        "passed": 1,
+        "failed_checks": 1,
+        "parse_error": 1,
+        "execution_error": 0,
+        "empty_prediction": 0,
+        "missing_prediction": 0
+      },
+      "explicit_successes": 1,
+      "explicit_success_rate": 0.3333333333333333,
+      "explicit_passed": 36,
+      "explicit_total": 38,
+      "explicit_micro_satisfaction": 0.9473684210526315,
+      "explicit_macro_satisfaction": 0.9696969696969697,
+      "full_gold_successes": 0,
+      "full_gold_success_rate": 0.0,
+      "wellformed_failures": 6
+    }
+  ],
+  "checks": [
+    {
+      "method": "one_shot",
+      "id": "mic_concrete_MIC0182025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "one_shot",
+      "id": "mic_concrete_MIC0182025_p001_l01_d2",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "one_shot",
+      "id": "mic_concrete_MIC0192025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "one_shot",
+      "id": "mic_concrete_MIC0192025_p001_l01_d2",
+      "status": "execution_error",
+      "matches_prior": true
+    },
+    {
+      "method": "one_shot",
+      "id": "mic_steel_MIC0012025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "one_shot",
+      "id": "mic_steel_MIC0012025_p001_l01_d2",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "ours",
+      "id": "mic_concrete_MIC0182025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "ours",
+      "id": "mic_concrete_MIC0182025_p001_l01_d2",
+      "status": "passed",
+      "matches_prior": true
+    },
+    {
+      "method": "ours",
+      "id": "mic_concrete_MIC0192025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "ours",
+      "id": "mic_concrete_MIC0192025_p001_l01_d2",
+      "status": "passed",
+      "matches_prior": true
+    },
+    {
+      "method": "ours",
+      "id": "mic_steel_MIC0012025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "ours",
+      "id": "mic_steel_MIC0012025_p001_l01_d2",
+      "status": "passed",
+      "matches_prior": true
+    },
+    {
+      "method": "single_agent",
+      "id": "mic_concrete_MIC0182025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "single_agent",
+      "id": "mic_concrete_MIC0182025_p001_l01_d2",
+      "status": "passed",
+      "matches_prior": true
+    },
+    {
+      "method": "single_agent",
+      "id": "mic_concrete_MIC0192025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "single_agent",
+      "id": "mic_concrete_MIC0192025_p001_l01_d2",
+      "status": "parse_error",
+      "matches_prior": true
+    },
+    {
+      "method": "single_agent",
+      "id": "mic_steel_MIC0012025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "single_agent",
+      "id": "mic_steel_MIC0012025_p001_l01_d2",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "unrestricted",
+      "id": "mic_concrete_MIC0182025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "unrestricted",
+      "id": "mic_concrete_MIC0182025_p001_l01_d2",
+      "status": "passed",
+      "matches_prior": true
+    },
+    {
+      "method": "unrestricted",
+      "id": "mic_concrete_MIC0192025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "unrestricted",
+      "id": "mic_concrete_MIC0192025_p001_l01_d2",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "unrestricted",
+      "id": "mic_steel_MIC0012025_p001_l01_d1",
+      "status": "failed_checks",
+      "matches_prior": true
+    },
+    {
+      "method": "unrestricted",
+      "id": "mic_steel_MIC0012025_p001_l01_d2",
+      "status": "parse_error",
+      "matches_prior": true
+    }
+  ],
+  "tests": {
+    "passed": 93,
+    "new_cases": 44,
+    "command": "python -m pytest tests/test_evaluation_contract.py tests/test_brief_eval.py tests/test_aligned_eval.py tests/test_framework.py tests/test_sim.py tests/test_dsl.py -q"
+  },
+  "evaluator_sources_sha256": {
+    "framework/brief_eval.py": "a10e0e0ec9ac31c20b625785e56b463c1bf83f73eb0ae7fb1f7b723710f3dec3",
+    "framework/constraints/__init__.py": "ce74c2c69028929af9a37e2d410e1e5b4162c166d9aeb2efabe7dab1debb51d2",
+    "framework/constraints/core.py": "3ccb9f20fc9ba98c01b72cfdd09b41af01b5102f1fa624ccdfc57b7313c165fb",
+    "framework/constraints/derive.py": "8e5f1449533b92c5829773f8dc26c29c27b45af9f7b1dfe2f0428cce628680d2",
+    "framework/constraints/types.py": "fd2cb5baa25357c7146fecdfed75f3eb4033758929e0f355d5e5cebb64a31560",
+    "framework/core.py": "51b6adc5aeded1403fc88b28acd82aa9dbbcc9d1b5e3ce95e0fa3dc0e936907a",
+    "framework/dsl/__init__.py": "cbb0a1ecb2479218ab949907b1ecb997244525c4aad636b9c52e004175932975",
+    "framework/dsl/ast.py": "2ef5cb6b65dc8105f1965b701d572078f0f5fa064fee47cb394b6c2e5f01add3",
+    "framework/dsl/graph.py": "d881ef046ed3e8b3eff15d57d00e5cfec05aceb421c5fde078eeb2f674801b97",
+    "framework/dsl/parser.py": "cc0d9b3cb3b34cec2ff9a5a5201734bc35b3751e7067a36a01f5b2f344e49a99",
+    "framework/dsl/printer.py": "3ffdda559432ca71cedb36108bde2ef91fbbb5e509f71acce39d68beaf4eeba0",
+    "framework/dsl/signatures.py": "9e228a83bc2ed2f89ad58fdcc23644234eec8bab98ac2cc5bc92437c5e421a46",
+    "framework/evaluation.py": "d9eac784e426a533a4c31c1e06f95748df743de1c6f2167f66cb67c4dc7394a8",
+    "framework/sim/__init__.py": "c3f64f5da5bdb0bb7050dd2f480c46e6ae04c37880a5667e20f66f0b28dd0e17",
+    "framework/sim/compat.py": "97e295fd583b7669fab408dc5044f833ab6cc7bc641203303039d19972bf383a",
+    "framework/sim/simulator.py": "a76163db63b274b798f1d78c6ff7e4de97deea2fd211c2cbe94b580bfffa91c5",
+    "framework/sim/snapshot.py": "4d85ea22a863f12badbeceade97535e6864736d13c53d0465f054b08e5e1c7ba",
+    "pipeline/text2mbl.py": "9ad749f885d3657992be8c69aef5e291eb59c350cc1199500a805018b135eb7b"
+  },
+  "dataset_content_sha256": "f5d54d700e84b4e1fdd2ba4939a9fd92e4e81dd4d7bc8dc841fe9ecaf77b22d1",
+  "submission_content_sha256": "7d9489cac324f64b5ec919a40eba1a2198cb08db14b0b223454dd48ac75a2cd3",
+  "json_schema_validation": "passed_using_existing_jsonschema"
+}

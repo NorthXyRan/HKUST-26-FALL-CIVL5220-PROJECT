@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Offline MiC code predictions v1",
+  "type": "object",
+  "required": ["schema_version", "methods"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": "mic-code-predictions-v1"},
+    "methods": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"type": "string", "pattern": "\\S"},
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {"type": "string"},
+        "description": "Map dataset record IDs to final Text2MBL C# code. Missing IDs count as missing predictions; runtime validation rejects unknown IDs."
+      }
+    }
+  }
+}

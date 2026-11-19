@@ -50,6 +50,7 @@ Key choices are explained in [docs/framework_design.md](docs/framework_design.md
 | `framework/agents/` | LLM layer (OpenAI/Anthropic/DeepSeek, no SDK) and Planner / Coder / Rewriter / Repairer, plus offline oracles | ✅ real DeepSeek pilot completed; Planner semantic failures remain |
 | `framework/core.py`, `repair.py`, `orchestrator.py` | Candidate state; scope / search / gate; one loop with every method as a `Strategy` preset | ✅ |
 | `framework/eval.py` | `python -m framework.eval`: runs a method on Text2MBL briefs and judges it against gold | ✅ |
+| `framework/evaluation.py` | Evaluation-only: accept final code from any method, validate the submission and score d1/d2 separately; no LLM calls | ✅ [interface and scoring rules](docs/evaluation_protocol.md) · [tests](docs/evaluation_test_cases.md) |
 | `framework/aligned_eval.py`, `budget.py` | Paired d1/d2 repair comparison with shared brief-only plan/initial code and explicit call/token/simulator limits | ✅ [real LLM pilot and limitations](docs/results/aligned_llm_pilot.md) |
 | `framework/reprojection/` | Fixed-frame 3D mesh outline/section projection and 2D line agreement | ✅ pilot; [scope and instructions](docs/reprojection_evaluation.md) |
 | `datasets/mic/reprojection_pilot/` | 3 designs / 6 paired views, fixed calibration and traced reference lines | 🟡 assistant drafts, pending independent human review |
@@ -93,6 +94,12 @@ the independent explicit-brief evaluator catches them. Full-reference reconstruc
 from d2 brief satisfaction. See [protocol, costs, failure analysis and scope](docs/results/aligned_llm_pilot.md).
 
 Results so far: [docs/results/offline_repair.md](docs/results/offline_repair.md).
+
+For **evaluation-only** work, submit saved final code through `python -m framework.evaluation`.
+See the [submission schema, scoring rules, thresholds and status definitions](docs/evaluation_protocol.md).
+The evaluator does not change Planner/Coder/repair behavior. Issues found in the real pilot are recorded separately
+in the [agent/framework handoff](docs/handoffs/agent_findings_20261119.md).
+
 Reprojection pilot: [interactive source overlays and control results](docs/results/reprojection_pilot/index.html).
 Run `python scripts/evaluate_reprojection.py --out runs/reprojection_pilot` to reproduce
 the synthetic controls, or pass `--predictions path/to/model.json` for model outputs.
