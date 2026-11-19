@@ -175,6 +175,9 @@ module 门采用 `centre_distance = offset + 580 mm`，room 门采用 `offset + 
 
 - Snapshot 覆盖 nominal module/unit/room/opening 几何。没有家具、净面积、可达性、门扇开启碰撞、法规或 Revit 评分。
 - well-formedness 的 overlap 检查排除 remainder rooms，按当前 simulator 的 region 语义处理，不等于全面面积可用性检验。
+  当前也未检查 remainder 的有效面积为正；MIC018 的已有 d2 输出中，Living Room 占整个模块、
+  另外两个房间为 remainder，仍能通过 v1。见 [完整演示与具体盲点](evaluation_walkthrough_MIC018.md)。
+  该 pass 不证明房间实际可用；补充规则时须升级协议、统一重评并保留历史结果。
 - d2 开口条件目前是存在性检查；同一 host/side/kind 的重复语句不做一对一数量匹配。
   d1 沿用共享 verifier 的物理墙面几何匹配，d2 沿用明确 host/side 匹配；复杂共墙归属另需专项验证。
 - 未实现对所有额外对象、重复实体名或不被 brief 约束的几何的全面惩罚；不能从 pass 推断“没有任何多余内容”。
