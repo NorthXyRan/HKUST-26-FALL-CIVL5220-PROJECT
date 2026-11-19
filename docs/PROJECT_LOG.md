@@ -1,7 +1,48 @@
 # 项目日志 · Group 9 · Reliable Text-to-Revit for Modular Housing
 
-> 这份日志记录**做到哪了、发现了什么、接下来谁做什么**。每次有进展就在最上面加一条。
+> 这份日志记录**做到哪了、发现了什么、接下来谁做什么**。
+> **总览表固定放在最上面并随时更新；新条目加在总览表下面**（最新的在前）。
 > 设计见 [framework_design.md](framework_design.md)，数据格式见 [data_spec.md](data_spec.md)，文献笔记见 [reference_notes.md](reference_notes.md)。
+
+---
+
+## 总览（截至 2026-11-19）
+
+| Proposal 部分 | 内容 | 状态 |
+|---|---|---|
+| Part 1 数据集 | 屋宇署 MiC 图纸爬取、切图 | ✅（CHIU） |
+| | 导入 Text2MBL 金标准（396 条） | ✅ `datasets/text2mbl/` |
+| | 需求图（结构化约束） | ✅ 从金标准程序自动推出（`framework/constraints/derive.py`） |
+| | `pdf2json` → Text2MBL 转换 | ✅（Tianyu）`pipeline/text2mbl.py` |
+| | 2025–26 新图纸测试集 | ✅（Tianyu）`datasets/mic/extracted/unseen.json`，39 个户型 × d1/d2 = 78 条，**全部带估算值**；和 Text2MBL 是否重叠待作者确认 |
+| | 部分描述版本（d2） | ✅ 新图纸集有 d2；评测已能按"放宽"计分 |
+| | Revit 执行验证 | ⬜ |
+| Part 2 多 agent 框架 | DSL 解析器、依赖图、模拟器 | ✅ |
+| | 约束检查器 | ✅ 14 种精确约束 + 3 种放宽约束 + 5 条良构性规则 |
+| | Planner / Coder / Rewriter / Repairer、搜索、Gate、编排器、评测 | ✅ v1；**真实 LLM 还没跑** |
+| | Revit 2025 端 | ⬜ |
+| Part 3 实验 | 离线修复实验（不需要 LLM） | ✅ [结果](results/offline_repair.md) |
+| | LLM 基线和消融 | ⬜ 代码已就绪，等 API |
+| | PDF ↔ 3D 回投评测（Codex 试点） | 🟡 只验证了评测器本身；标注未经人工审核；暂不在主实验内 |
+| 交付 | 11/24 进度汇报（5 页 slides / 2.5 分钟） | ⬜ |
+| | 12/15 展示 · 12/16 报告 | ⬜ |
+
+---
+
+## 2026-11-19 · 评测接上新数据集；d2 按"放宽"计分（LIN + Claude）
+
+- **依赖**：`pyproject.toml` 新增 `pipeline` 依赖组，并让 `dev` 组包含它。现在 `uv run --group dev pytest` 在干净环境里也能直接跑（之前会因为缺 Pillow 出现 2 个假失败）。**131 个测试全部通过。**
+- **评测能跑任意数据集**：`python -m framework.eval --data datasets/mic/extracted --split unseen ...`。split 名写错时会列出可用的 split。
+- **d2 按"放宽"计分**（`framework/constraints/relax.py`）：
+  - d2 的描述仍然提到这些房间、门和洞口，只是没给尺寸和位置，所以被省略的约束不能直接删掉，而是换成放宽版：
+    - 房间的精确位置和尺寸 → `room_in(房间, 宿主)`：房间存在，并且在指定的模块或户里
+    - 门的精确位置 → `door_on(宿主, 墙)`：这面墙上有门
+    - 洞口的精确位置和宽度 → `hole_on(模块, 墙)`：这面墙上有通道
+  - 现在同时报两个成功率：`success`（按放宽计分，主指标）和 `success_full`（按完整金标准，参考用）。另外按 d1/d2 分开统计。
+  - 在 Text2MBL 测试集和新图纸集上，完美 oracle 都是 100%，说明评测本身是对的。
+- **修了一个评测 bug**：新图纸集里有 **3 组共 6 条 d2 的描述一字不差，但对应不同的户型**（细节省略后就分不出来了）。原来 oracle 按描述去查金标准，会查错。现在每条记录只把自己的金标准交给 oracle。Text2MBL 没有重复描述，所以之前的离线实验结果不受影响。
+- **新图纸集上的离线实验**（注入 2 个错误，Planner 用放宽后的金标准）：不修复时成功率 11.5%，搜索修复后 67.9%，回退 0 次。
+- **总览表移回最上面**，内容更新到当前状态。
 
 ---
 
@@ -87,10 +128,7 @@
 
 ---
 
-## 总览（截至 2026-11-11）
-
-| Proposal 部分 | 内容 | 状态 |
-|---|---|---|
+---|---|
 | Part 1 数据集 | 屋宇署 MiC 图纸爬取、切图 | ✅ 完成（CHIU） |
 | | `pipeline/pdf2json.py` 视觉抽取 | 🟡 代码写好了但还没跑出数据；`make_record` 要按 [data_spec.md](data_spec.md) 改成输出 Text2MBL 调用 |
 | | 导入 Text2MBL 金标准（396 条） | ✅ `datasets/text2mbl/` |
@@ -238,8 +276,8 @@ python3 scripts/check_dataset.py datasets/mic/extracted/test.json      # 检查�
 | B1 | 用真实 LLM 调 Planner 和 Repairer 的 prompt；看 Planner 推出的需求图和金标准差多少 | LIN |
 | B2 | **Revit 2025 端**：把 `revit/text2mbl_csharp` 移植到 net8.0；写 AST 解释器；HTTP 监听接 `ExternalEvent`；`TransactionGroup` → 快照 → `RollBack`；用 `IFailuresPreprocessor` 处理警告。见 [revit/README.md](../revit/README.md) | 有 Windows 电脑的组员 |
 | B3 | 模拟器和 Revit 互相标定：396 条金标准两边各跑一遍，比较快照 | B2 的负责人 + 检查器角色 |
-| B4 | 按 [data_spec.md](data_spec.md) 改 `make_record`；跑 2025–26 年的 7 份图纸；人工核对；`check_dataset.py` 0 错误后 push | CHIU |
-| B5 | 生成部分描述版本（`d2`）的测试集 | 写作/评测角色 |
+| B4 | ~~按 data_spec.md 改 `make_record`；跑 2025–26 年的图纸~~ ✅ 11/18 由 Tianyu 完成（78 条，含估算） | Tianyu |
+| B5 | ~~生成部分描述版本（`d2`）~~ ✅ 新图纸集已有；评测按放宽计分 ✅ 11/19 | Tianyu / LIN |
 | B6 | 检查器扩展：房间连通性（入户门能走到每个房间）；给 Planner 的需求图打分（和金标准比） | 检查器角色 |
 
 ### 目标 C：12/7 前

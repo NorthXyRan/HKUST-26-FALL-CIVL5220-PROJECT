@@ -73,10 +73,16 @@ Interfaces drawn closed stay closed; no passage is added merely to force connect
 
 Before claiming source-design independence from Text2MBL, confirm overlap against the authors' MIC mapping;
 a 2025/2026 acceptance filename can contain an older design. Both descriptions and repeated/rotated views of
-one MIC belong together. For d2, `extras.omitted` lists omitted constraints; the existing full-gold evaluator
-does not automatically apply omission-aware scoring. The records follow the existing loader format, e.g.
-`framework.eval.load("unseen", Path("datasets/mic/extracted"))`; the evaluator CLI currently defaults to the
-original Text2MBL directory.
+one MIC belong together. For d2, `extras.omitted` lists omitted constraints; the evaluator scores d2
+omission-aware (omitted constraints become relaxed `room_in` / `door_on` / `hole_on`) and also reports
+full-gold `success_full`:
+
+```bash
+python -m framework.eval --data datasets/mic/extracted --split unseen --method ours --llm <model>
+```
+
+Note: 3 groups (6 records) of d2 briefs are word-for-word identical while their programs differ; the
+omission-aware score is the meaningful one for them.
 
 Details: [data spec](../../docs/data_spec.md). The panel manifest still contains CHIU's original absolute input
 path; its per-panel paths are relative and remain valid.

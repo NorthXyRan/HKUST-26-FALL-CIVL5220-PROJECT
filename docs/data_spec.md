@@ -71,8 +71,9 @@ module's dimensions instead. LLM paraphrases can be added later, after checking 
 
 Check both briefs against the drawing. This project's deliberately incomplete `d2` is an extension: Text2MBL's
 original two descriptions use different expressions and narrative orders, rather than this omission protocol.
-An incomplete-brief evaluation must distinguish omitted gold constraints from explicitly stated requirements;
-the existing full-gold evaluation does not do this automatically.
+An incomplete-brief evaluation must distinguish omitted gold constraints from explicitly stated requirements.
+`framework.eval` does this automatically: omitted constraints are replaced by relaxed ones (`room_in`, `door_on`,
+`hole_on`; see `framework/constraints/relax.py`), and `success_full` still reports the full-gold score.
 
 ## 4. Splits and leakage
 

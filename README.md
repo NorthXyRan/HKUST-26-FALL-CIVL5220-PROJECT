@@ -57,7 +57,7 @@ Key choices are explained in [docs/framework_design.md](docs/framework_design.md
 | `datasets/text2mbl/` | Gold data (authors' permission; do not redistribute) | ✅ [README](datasets/text2mbl/README.md) lists known data errors |
 | `datasets/mic/` | Our drawings: `raw_pdfs/` → `panels/` → `extracted/` | ✅ 78 briefs / 39 deduplicated schematic layouts; [handoff](datasets/mic/README.md) |
 | `scripts/` | `validate_simulator.py` (simulator vs gold), `check_dataset.py` (dataset acceptance), `offline_repair_experiment.py` | ✅ |
-| `tests/` | Unit tests, including agents, source-to-Text2MBL conversion, offline curation and reprojection failure cases | Run `python -m pytest` with pipeline dependencies |
+| `tests/` | Unit tests, including agents, source-to-Text2MBL conversion, offline curation and reprojection failure cases | ✅ 131 passing: `uv run --group dev pytest` (installs the pipeline deps too) |
 | `docs/` | Project log, design, data spec, results, literature notes, course brief, proposal | |
 | `_local/` | **Not in git.** Personal or large local files (coursework, Revit models) | |
 
@@ -68,6 +68,7 @@ uv run --group dev pytest                                   # replay tests also 
 python3 scripts/validate_simulator.py                       # simulator vs Text2MBL gold
 python3 scripts/offline_repair_experiment.py                # repair experiment, no LLM needed (~5 min)
 python3 -m framework.eval --method ours --llm openai:gpt-4.1 --limit 10 -v    # needs a key in .env
+python3 -m framework.eval --method ours --data datasets/mic/extracted --split unseen --llm <model>   # new-drawings set
 ```
 
 Methods (`--method`): `one_shot`, `single_agent`, `unrestricted`, `ours`, `ours-no_{gate,scope,search,plan}`, `search_only*`.
