@@ -3,11 +3,21 @@ name = "civl5220-text2revit"
 version = "0.1.0"
 description = "Group 9: reliable text-to-Revit generation for modular housing (multi-agent + dependency-aware repair)"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = []   # framework/ itself is standard-library only
 
 [dependency-groups]
-dev = ["pytest>=8"]
-# pdf2json.py / split_mic.py dependencies live in requirements.txt
+# Part 1 data pipeline (pipeline/, scripts/curate_mic.py); keep in sync with pipeline/requirements.txt
+pipeline = [
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "numpy>=1.24",
+    "Pillow>=10.1",
+    "pypdfium2>=4.30",
+    "pypdf>=5.0",
+    "pydantic>=2.7",
+]
+# Tests import the pipeline too, so `uv run --group dev pytest` needs both.
+dev = ["pytest>=8", { include-group = "pipeline" }]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

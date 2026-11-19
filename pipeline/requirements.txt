@@ -1,4 +1,4 @@
-# Part 1 data pipeline (get_mic.py, split_mic.py, pdf2json.py)
+# Part 1 data pipeline (get_mic.py, split_mic.py, pdf2json.py). Keep in sync with the "pipeline" group in pyproject.toml
 requests>=2.31          # get_mic.py
 beautifulsoup4>=4.12    # get_mic.py
 numpy>=1.24             # split_mic.py
