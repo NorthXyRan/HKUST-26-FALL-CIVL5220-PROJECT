@@ -63,8 +63,8 @@ def repairer_system() -> str:
     return REPAIRER_SYSTEM.format(api=api_reference())
 
 
-def repairer_user(brief: str, tagged_program: str, feedback: str) -> str:
-    return (f"# Description\n{brief}\n\n# Program\n{tagged_program}\n\n# Failed checks\n{feedback}\n\n"
+def repairer_user(brief: str, tagged_program: str, feedback: str, constraints: list[Constraint] = ()) -> str:
+    return (coder_user(brief, constraints) + f"\n\n# Program\n{tagged_program}\n\n# Failed checks\n{feedback}\n\n"
             "Reply with the patch only.")
 
 

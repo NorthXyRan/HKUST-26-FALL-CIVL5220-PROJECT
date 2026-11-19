@@ -26,11 +26,12 @@ class Reply:
     input_tokens: int = 0
     output_tokens: int = 0
     seconds: float = 0.0
+    finish_reason: str = ""
 
 
 @dataclass
 class Ledger:
-    """Every LLM call in a run, by agent role. Budgets are enforced against this."""
+    """Successful LLM replies by role; BoundedLLM separately accounts for all attempts."""
     calls: list[dict] = field(default_factory=list)
 
     def add(self, role: str, reply: Reply) -> None:
@@ -97,21 +98,26 @@ class OpenAIChat:
     max_tokens: int = 4096
     timeout: float = 180
     retries: int = 3
+    api_url: str = "https://api.openai.com/v1/chat/completions"
+    key_env: str = "OPENAI_API_KEY"
+    provider: str = "openai"
+    extra_body: dict = field(default_factory=dict)
 
     @property
     def name(self) -> str:
-        return f"openai:{self.model}"
+        return f"{self.provider}:{self.model}"
 
     def __call__(self, system: str, user: str) -> Reply:
-        key = os.environ.get("OPENAI_API_KEY") or _missing("OPENAI_API_KEY")
+        key = os.environ.get(self.key_env) or _missing(self.key_env)
         t = time.time()
-        out = _post("https://api.openai.com/v1/chat/completions", {"Authorization": f"Bearer {key}"},
+        out = _post(self.api_url, {"Authorization": f"Bearer {key}"},
                     {"model": self.model, "temperature": self.temperature, "max_tokens": self.max_tokens,
-                     "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
+                     "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}], **self.extra_body},
                     self.timeout, self.retries)
         usage = out.get("usage", {})
-        return Reply(out["choices"][0]["message"]["content"] or "", self.name,
-                     usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0), time.time() - t)
+        return Reply(out["choices"][0]["message"]["content"] or "", f"{self.provider}:{out.get('model', self.model)}",
+                     usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0), time.time() - t,
+                     out["choices"][0].get("finish_reason", ""))
 
 
 @dataclass
@@ -136,7 +142,8 @@ class AnthropicMessages:
                     self.timeout, self.retries)
         text = "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text")
         usage = out.get("usage", {})
-        return Reply(text, self.name, usage.get("input_tokens", 0), usage.get("output_tokens", 0), time.time() - t)
+        return Reply(text, self.name, usage.get("input_tokens", 0), usage.get("output_tokens", 0), time.time() - t,
+                     out.get("stop_reason", ""))
 
 
 def _missing(var: str):
@@ -148,9 +155,12 @@ def make_llm(spec: str) -> LLM:
     provider, _, model = spec.partition(":")
     if not model:
         provider, model = ("anthropic" if spec.startswith("claude") else "openai"), spec
-    if provider not in ("openai", "anthropic"):
+    if provider not in ("openai", "anthropic", "deepseek"):
         raise ValueError(f"unknown provider {provider!r}")
-    key = "OPENAI_API_KEY" if provider == "openai" else "ANTHROPIC_API_KEY"
+    key = {"openai":"OPENAI_API_KEY", "anthropic":"ANTHROPIC_API_KEY", "deepseek":"DEEPSEEK_API_KEY"}[provider]
     if not os.environ.get(key):
         _missing(key)                     # fail fast, before any record is processed
+    if provider == "deepseek":
+        return OpenAIChat(model, api_url="https://api.deepseek.com/chat/completions", key_env=key,
+                          provider=provider, extra_body={"thinking":{"type":"disabled"}})
     return OpenAIChat(model) if provider == "openai" else AnthropicMessages(model)

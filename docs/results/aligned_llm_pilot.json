@@ -1,0 +1,1278 @@
+{
+  "manifest": {
+    "protocol": "shared_brief_plan_and_initial_v1",
+    "model": "deepseek:deepseek-flash",
+    "model_settings": {
+      "temperature": 0.0,
+      "retries": 0,
+      "timeout": 180,
+      "extra_body": {
+        "thinking": {
+          "type": "disabled"
+        }
+      }
+    },
+    "limits": {
+      "calls": 5,
+      "tokens": 60000,
+      "output_tokens": 4096,
+      "simulator": 400,
+      "rounds": 3
+    },
+    "workers": 2,
+    "selected_ids": [
+      "mic_concrete_MIC0182025_p001_l01_d1",
+      "mic_concrete_MIC0182025_p001_l01_d2",
+      "mic_concrete_MIC0192025_p001_l01_d1",
+      "mic_concrete_MIC0192025_p001_l01_d2",
+      "mic_steel_MIC0012025_p001_l01_d1",
+      "mic_steel_MIC0012025_p001_l01_d2"
+    ],
+    "dataset_sha256": "42d9c50d588f7270bfbe1367b2c2f3295c1303a4abbd55ade9094750bc22818a",
+    "source_sha256": {
+      "framework/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "framework/agents/__init__.py": "9e84e117bb428430b0ec97e2043efdac68838bc684d5a98981886bd1aa1fa8b4",
+      "framework/agents/agents.py": "3a4d07480abc103a57c7489a9ad198eacf89cd0e0cdeff1c592bd1dfb3149d1b",
+      "framework/agents/llm.py": "962f7e865820f8595c4393f4d41250be0b2586a92174b28f3ed8f4de0bcc0235",
+      "framework/agents/prompts.py": "1408646bdac50009272e394f3f0ab7a7ab7c6fff9602ce888c0da2929ef30634",
+      "framework/aligned_eval.py": "d2a0f7e8112a7257602cabf508548036bd37584d2d82e5f6a9c5be2776284b5e",
+      "framework/brief_eval.py": "a10e0e0ec9ac31c20b625785e56b463c1bf83f73eb0ae7fb1f7b723710f3dec3",
+      "framework/brief_pilot.py": "4e9a6d1040b150609f4a61d4bb9cfe731deb78caf07e5bca03db90d530772124",
+      "framework/budget.py": "0b1e4bf65bfc893a9c23ee09432427390326977e31135483d6b3ba9ce7d1cf23",
+      "framework/constraints/__init__.py": "ce74c2c69028929af9a37e2d410e1e5b4162c166d9aeb2efabe7dab1debb51d2",
+      "framework/constraints/core.py": "3ccb9f20fc9ba98c01b72cfdd09b41af01b5102f1fa624ccdfc57b7313c165fb",
+      "framework/constraints/derive.py": "8e5f1449533b92c5829773f8dc26c29c27b45af9f7b1dfe2f0428cce628680d2",
+      "framework/constraints/types.py": "fd2cb5baa25357c7146fecdfed75f3eb4033758929e0f355d5e5cebb64a31560",
+      "framework/core.py": "51b6adc5aeded1403fc88b28acd82aa9dbbcc9d1b5e3ce95e0fa3dc0e936907a",
+      "framework/dsl/__init__.py": "cbb0a1ecb2479218ab949907b1ecb997244525c4aad636b9c52e004175932975",
+      "framework/dsl/ast.py": "2ef5cb6b65dc8105f1965b701d572078f0f5fa064fee47cb394b6c2e5f01add3",
+      "framework/dsl/graph.py": "d881ef046ed3e8b3eff15d57d00e5cfec05aceb421c5fde078eeb2f674801b97",
+      "framework/dsl/parser.py": "cc0d9b3cb3b34cec2ff9a5a5201734bc35b3751e7067a36a01f5b2f344e49a99",
+      "framework/dsl/printer.py": "3ffdda559432ca71cedb36108bde2ef91fbbb5e509f71acce39d68beaf4eeba0",
+      "framework/dsl/signatures.py": "9e228a83bc2ed2f89ad58fdcc23644234eec8bab98ac2cc5bc92437c5e421a46",
+      "framework/eval.py": "7af1ed6d31956fdf643d9421f7da988359a01a6089d71114f7972797599adc78",
+      "framework/orchestrator.py": "76689dc0af9fa1fdf920181387dfac56f291d5b2958271bf1eeccbf5ec92faf7",
+      "framework/repair.py": "f13b37320c47db495695b5c8446601fbc8806bdb7291d3fbd52c8782a115bb8b",
+      "framework/reprojection/__init__.py": "9195795eab4bfe884bcce347dffaa4d24bcd1f06b04e6ee93e653c6e96ba40ec",
+      "framework/reprojection/geometry.py": "ef9520f9b8ac1ad16d8a6cec32ffb2afdffc950818817c978fdcdd4f3bd8c8ab",
+      "framework/reprojection/metrics.py": "e73a58aa7f6c52a4bfaf61329943e7469dd0c58f50fd42e410270d7aa7fa2af2",
+      "framework/sim/__init__.py": "c3f64f5da5bdb0bb7050dd2f480c46e6ae04c37880a5667e20f66f0b28dd0e17",
+      "framework/sim/compat.py": "97e295fd583b7669fab408dc5044f833ab6cc7bc641203303039d19972bf383a",
+      "framework/sim/simulator.py": "a76163db63b274b798f1d78c6ff7e4de97deea2fd211c2cbe94b580bfffa91c5",
+      "framework/sim/snapshot.py": "4d85ea22a863f12badbeceade97535e6864736d13c53d0465f054b08e5e1c7ba",
+      "pipeline/text2mbl.py": "9ad749f885d3657992be8c69aef5e291eb59c350cc1199500a805018b135eb7b",
+      "framework/agents/prompts/text2mbl_coder.txt": "75567dcade0e8755cfffc394ef20368f54364f5ae097d8c246841b376e30a1a5"
+    },
+    "base_commit": "6e6a845f897ad5b1539ebd3aa975484a76af7b6e",
+    "strategies": {
+      "one_shot": {
+        "name": "one_shot",
+        "plan": false,
+        "repair": "none",
+        "scope": "dependency",
+        "gate": "strict",
+        "search": false,
+        "rounds": 3
+      },
+      "single_agent": {
+        "name": "single_agent",
+        "plan": true,
+        "repair": "rewrite",
+        "scope": "all",
+        "gate": "none",
+        "search": false,
+        "rounds": 3
+      },
+      "unrestricted": {
+        "name": "unrestricted",
+        "plan": true,
+        "repair": "patch",
+        "scope": "all",
+        "gate": "none",
+        "search": false,
+        "rounds": 3
+      },
+      "ours": {
+        "name": "ours",
+        "plan": true,
+        "repair": "patch",
+        "scope": "dependency",
+        "gate": "strict",
+        "search": true,
+        "rounds": 3
+      }
+    },
+    "selection": "same preselected 3 MIC layouts, paired d1/d2; used previously for evaluator controls; not fresh holdout",
+    "token_policy": "UTF-8 bytes + 256 reserved for input; actual usage replaces reservation; failures retain reservation; provider overrun invalidates arm",
+    "reference_access": "final evaluator only; no reference code, coordinates or omitted metadata in agent prompts",
+    "shared_cost": "charged to each arm; physical costs reported separately; equal ceilings, not forced equal spend"
+  },
+  "groups": [
+    {
+      "variant": "d1",
+      "method": "one_shot",
+      "n": 3,
+      "completed": 3,
+      "explicit_success": 0,
+      "explicit_passed": 32,
+      "explicit_total": 43,
+      "explicit_macro_sat": 0.7583333333333333,
+      "full_gold_success": 0,
+      "false_runtime_success": 0,
+      "wellformed_failures": 3,
+      "regressions": 0,
+      "attempts": 6,
+      "tokens": 23598,
+      "sim_evals": 3
+    },
+    {
+      "variant": "d1",
+      "method": "single_agent",
+      "n": 3,
+      "completed": 3,
+      "explicit_success": 0,
+      "explicit_passed": 32,
+      "explicit_total": 43,
+      "explicit_macro_sat": 0.7583333333333333,
+      "full_gold_success": 0,
+      "false_runtime_success": 1,
+      "wellformed_failures": 3,
+      "regressions": 0,
+      "attempts": 13,
+      "tokens": 68618,
+      "sim_evals": 10
+    },
+    {
+      "variant": "d1",
+      "method": "unrestricted",
+      "n": 3,
+      "completed": 3,
+      "explicit_success": 0,
+      "explicit_passed": 33,
+      "explicit_total": 43,
+      "explicit_macro_sat": 0.7722222222222221,
+      "full_gold_success": 0,
+      "false_runtime_success": 2,
+      "wellformed_failures": 0,
+      "regressions": 0,
+      "attempts": 12,
+      "tokens": 43805,
+      "sim_evals": 9
+    },
+    {
+      "variant": "d1",
+      "method": "ours",
+      "n": 3,
+      "completed": 3,
+      "explicit_success": 0,
+      "explicit_passed": 33,
+      "explicit_total": 43,
+      "explicit_macro_sat": 0.7722222222222221,
+      "full_gold_success": 0,
+      "false_runtime_success": 2,
+      "wellformed_failures": 0,
+      "regressions": 0,
+      "attempts": 11,
+      "tokens": 41141,
+      "sim_evals": 734
+    },
+    {
+      "variant": "d2",
+      "method": "one_shot",
+      "n": 3,
+      "completed": 3,
+      "explicit_success": 0,
+      "explicit_passed": 35,
+      "explicit_total": 38,
+      "explicit_macro_sat": 0.9545454545454546,
+      "full_gold_success": 0,
+      "false_runtime_success": 0,
+      "wellformed_failures": 9,
+      "regressions": 0,
+      "attempts": 6,
+      "tokens": 21674,
+      "sim_evals": 3
+    },
+    {
+      "variant": "d2",
+      "method": "single_agent",
+      "n": 3,
+      "completed": 3,
+      "explicit_success": 1,
+      "explicit_passed": 22,
+      "explicit_total": 38,
+      "explicit_macro_sat": 0.7575757575757575,
+      "full_gold_success": 0,
+      "false_runtime_success": 0,
+      "wellformed_failures": 20,
+      "regressions": 16,
+      "attempts": 14,
+      "tokens": 72419,
+      "sim_evals": 11
+    },
+    {
+      "variant": "d2",
+      "method": "unrestricted",
+      "n": 3,
+      "completed": 3,
+      "explicit_success": 1,
+      "explicit_passed": 36,
+      "explicit_total": 38,
+      "explicit_macro_sat": 0.9696969696969697,
+      "full_gold_success": 0,
+      "false_runtime_success": 0,
+      "wellformed_failures": 6,
+      "regressions": 7,
+      "attempts": 14,
+      "tokens": 47163,
+      "sim_evals": 11
+    },
+    {
+      "variant": "d2",
+      "method": "ours",
+      "n": 3,
+      "completed": 3,
+      "explicit_success": 3,
+      "explicit_passed": 38,
+      "explicit_total": 38,
+      "explicit_macro_sat": 1.0,
+      "full_gold_success": 0,
+      "false_runtime_success": 0,
+      "wellformed_failures": 0,
+      "regressions": 0,
+      "attempts": 9,
+      "tokens": 32990,
+      "sim_evals": 482
+    }
+  ],
+  "physical_api_usage": {
+    "attempts": 49,
+    "successful_calls": 49,
+    "input_tokens": 198348,
+    "output_tokens": 17244,
+    "charged_tokens": 215592,
+    "llm_seconds": 98.817
+  },
+  "rows": [
+    {
+      "id": "mic_concrete_MIC0182025_p001_l01_d1",
+      "variant": "d1",
+      "method": "one_shot",
+      "status": "completed",
+      "stop_reason": "no_llm_repair",
+      "runtime_solved": false,
+      "initial_sha256": "1c1ed3c7298023a3cf9263a441d2b851cca1d0883daded65d5443f8028e569c0",
+      "usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 6338,
+        "output_tokens": 1186,
+        "charged_tokens": 7524,
+        "llm_seconds": 6.344
+      },
+      "repair_usage": {
+        "attempts": 0,
+        "successful_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "charged_tokens": 0,
+        "llm_seconds": 0
+      },
+      "sim_evals": 1,
+      "regressions": 0,
+      "explicit_passed": 9,
+      "explicit_total": 10,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "door"
+      ],
+      "wf_types": []
+    },
+    {
+      "id": "mic_concrete_MIC0182025_p001_l01_d1",
+      "variant": "d1",
+      "method": "single_agent",
+      "status": "completed",
+      "stop_reason": "runtime_solved",
+      "runtime_solved": true,
+      "initial_sha256": "1c1ed3c7298023a3cf9263a441d2b851cca1d0883daded65d5443f8028e569c0",
+      "usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 11886,
+        "output_tokens": 1466,
+        "charged_tokens": 13352,
+        "llm_seconds": 8.266
+      },
+      "repair_usage": {
+        "attempts": 1,
+        "successful_calls": 1,
+        "input_tokens": 5548,
+        "output_tokens": 280,
+        "charged_tokens": 5828,
+        "llm_seconds": 1.922
+      },
+      "sim_evals": 2,
+      "regressions": 0,
+      "explicit_passed": 9,
+      "explicit_total": 10,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "door"
+      ],
+      "wf_types": []
+    },
+    {
+      "id": "mic_concrete_MIC0182025_p001_l01_d1",
+      "variant": "d1",
+      "method": "unrestricted",
+      "status": "completed",
+      "stop_reason": "runtime_solved",
+      "runtime_solved": true,
+      "initial_sha256": "1c1ed3c7298023a3cf9263a441d2b851cca1d0883daded65d5443f8028e569c0",
+      "usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 9272,
+        "output_tokens": 1235,
+        "charged_tokens": 10507,
+        "llm_seconds": 7.36
+      },
+      "repair_usage": {
+        "attempts": 1,
+        "successful_calls": 1,
+        "input_tokens": 2934,
+        "output_tokens": 49,
+        "charged_tokens": 2983,
+        "llm_seconds": 1.016
+      },
+      "sim_evals": 2,
+      "regressions": 0,
+      "explicit_passed": 9,
+      "explicit_total": 10,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "door"
+      ],
+      "wf_types": []
+    },
+    {
+      "id": "mic_concrete_MIC0182025_p001_l01_d1",
+      "variant": "d1",
+      "method": "ours",
+      "status": "completed",
+      "stop_reason": "runtime_solved",
+      "runtime_solved": true,
+      "initial_sha256": "1c1ed3c7298023a3cf9263a441d2b851cca1d0883daded65d5443f8028e569c0",
+      "usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 6338,
+        "output_tokens": 1186,
+        "charged_tokens": 7524,
+        "llm_seconds": 6.344
+      },
+      "repair_usage": {
+        "attempts": 0,
+        "successful_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "charged_tokens": 0,
+        "llm_seconds": 0
+      },
+      "sim_evals": 58,
+      "regressions": 0,
+      "explicit_passed": 9,
+      "explicit_total": 10,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "door"
+      ],
+      "wf_types": []
+    },
+    {
+      "id": "mic_concrete_MIC0182025_p001_l01_d2",
+      "variant": "d2",
+      "method": "single_agent",
+      "status": "completed",
+      "stop_reason": "runtime_solved",
+      "runtime_solved": true,
+      "initial_sha256": "e2b1dfecb580a588314fcc83e31162456eed5597083268b34226fa663e47cc48",
+      "usage": {
+        "attempts": 4,
+        "successful_calls": 4,
+        "input_tokens": 16469,
+        "output_tokens": 1179,
+        "charged_tokens": 17648,
+        "llm_seconds": 8.28
+      },
+      "repair_usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 10527,
+        "output_tokens": 550,
+        "charged_tokens": 11077,
+        "llm_seconds": 4.03
+      },
+      "sim_evals": 3,
+      "regressions": 3,
+      "explicit_passed": 8,
+      "explicit_total": 8,
+      "explicit_success": true,
+      "full_gold_success": false,
+      "failed_types": [],
+      "wf_types": []
+    },
+    {
+      "id": "mic_concrete_MIC0182025_p001_l01_d2",
+      "variant": "d2",
+      "method": "unrestricted",
+      "status": "completed",
+      "stop_reason": "runtime_solved",
+      "runtime_solved": true,
+      "initial_sha256": "e2b1dfecb580a588314fcc83e31162456eed5597083268b34226fa663e47cc48",
+      "usage": {
+        "attempts": 4,
+        "successful_calls": 4,
+        "input_tokens": 11276,
+        "output_tokens": 993,
+        "charged_tokens": 12269,
+        "llm_seconds": 7.125
+      },
+      "repair_usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 5334,
+        "output_tokens": 364,
+        "charged_tokens": 5698,
+        "llm_seconds": 2.875
+      },
+      "sim_evals": 3,
+      "regressions": 3,
+      "explicit_passed": 8,
+      "explicit_total": 8,
+      "explicit_success": true,
+      "full_gold_success": false,
+      "failed_types": [],
+      "wf_types": []
+    },
+    {
+      "id": "mic_concrete_MIC0182025_p001_l01_d2",
+      "variant": "d2",
+      "method": "ours",
+      "status": "completed",
+      "stop_reason": "runtime_solved",
+      "runtime_solved": true,
+      "initial_sha256": "e2b1dfecb580a588314fcc83e31162456eed5597083268b34226fa663e47cc48",
+      "usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 5942,
+        "output_tokens": 629,
+        "charged_tokens": 6571,
+        "llm_seconds": 4.25
+      },
+      "repair_usage": {
+        "attempts": 0,
+        "successful_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "charged_tokens": 0,
+        "llm_seconds": 0
+      },
+      "sim_evals": 41,
+      "regressions": 0,
+      "explicit_passed": 8,
+      "explicit_total": 8,
+      "explicit_success": true,
+      "full_gold_success": false,
+      "failed_types": [],
+      "wf_types": []
+    },
+    {
+      "id": "mic_concrete_MIC0182025_p001_l01_d2",
+      "variant": "d2",
+      "method": "one_shot",
+      "status": "completed",
+      "stop_reason": "no_llm_repair",
+      "runtime_solved": false,
+      "initial_sha256": "e2b1dfecb580a588314fcc83e31162456eed5597083268b34226fa663e47cc48",
+      "usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 5942,
+        "output_tokens": 629,
+        "charged_tokens": 6571,
+        "llm_seconds": 4.25
+      },
+      "repair_usage": {
+        "attempts": 0,
+        "successful_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "charged_tokens": 0,
+        "llm_seconds": 0
+      },
+      "sim_evals": 1,
+      "regressions": 0,
+      "explicit_passed": 8,
+      "explicit_total": 8,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [],
+      "wf_types": [
+        "rooms_disjoint",
+        "rooms_disjoint",
+        "rooms_disjoint"
+      ]
+    },
+    {
+      "id": "mic_concrete_MIC0192025_p001_l01_d1",
+      "variant": "d1",
+      "method": "unrestricted",
+      "status": "completed",
+      "stop_reason": "runtime_solved",
+      "runtime_solved": true,
+      "initial_sha256": "9c9022d7f6662ccee1affe2fda7cb18c7279deefc163c0ca0a85c0626dc7d80b",
+      "usage": {
+        "attempts": 4,
+        "successful_calls": 4,
+        "input_tokens": 15188,
+        "output_tokens": 2316,
+        "charged_tokens": 17504,
+        "llm_seconds": 10.345
+      },
+      "repair_usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 8096,
+        "output_tokens": 398,
+        "charged_tokens": 8494,
+        "llm_seconds": 3.657
+      },
+      "sim_evals": 3,
+      "regressions": 0,
+      "explicit_passed": 18,
+      "explicit_total": 24,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "door",
+        "door",
+        "door",
+        "door",
+        "door",
+        "door"
+      ],
+      "wf_types": []
+    },
+    {
+      "id": "mic_concrete_MIC0192025_p001_l01_d1",
+      "variant": "d1",
+      "method": "ours",
+      "status": "completed",
+      "stop_reason": "runtime_solved",
+      "runtime_solved": true,
+      "initial_sha256": "9c9022d7f6662ccee1affe2fda7cb18c7279deefc163c0ca0a85c0626dc7d80b",
+      "usage": {
+        "attempts": 4,
+        "successful_calls": 4,
+        "input_tokens": 15324,
+        "output_tokens": 2528,
+        "charged_tokens": 17852,
+        "llm_seconds": 10.923
+      },
+      "repair_usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 8232,
+        "output_tokens": 610,
+        "charged_tokens": 8842,
+        "llm_seconds": 4.235
+      },
+      "sim_evals": 399,
+      "regressions": 0,
+      "explicit_passed": 18,
+      "explicit_total": 24,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "door",
+        "door",
+        "door",
+        "door",
+        "door",
+        "door"
+      ],
+      "wf_types": []
+    },
+    {
+      "id": "mic_concrete_MIC0192025_p001_l01_d1",
+      "variant": "d1",
+      "method": "one_shot",
+      "status": "completed",
+      "stop_reason": "no_llm_repair",
+      "runtime_solved": false,
+      "initial_sha256": "9c9022d7f6662ccee1affe2fda7cb18c7279deefc163c0ca0a85c0626dc7d80b",
+      "usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 7092,
+        "output_tokens": 1918,
+        "charged_tokens": 9010,
+        "llm_seconds": 6.688
+      },
+      "repair_usage": {
+        "attempts": 0,
+        "successful_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "charged_tokens": 0,
+        "llm_seconds": 0
+      },
+      "sim_evals": 1,
+      "regressions": 0,
+      "explicit_passed": 17,
+      "explicit_total": 24,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "unit_strip",
+        "door",
+        "door",
+        "door",
+        "door",
+        "door",
+        "door"
+      ],
+      "wf_types": [
+        "openings_on_wall",
+        "openings_on_wall",
+        "openings_on_wall"
+      ]
+    },
+    {
+      "id": "mic_concrete_MIC0192025_p001_l01_d1",
+      "variant": "d1",
+      "method": "single_agent",
+      "status": "completed",
+      "stop_reason": "round_limit",
+      "runtime_solved": false,
+      "initial_sha256": "9c9022d7f6662ccee1affe2fda7cb18c7279deefc163c0ca0a85c0626dc7d80b",
+      "usage": {
+        "attempts": 5,
+        "successful_calls": 5,
+        "input_tokens": 27447,
+        "output_tokens": 3730,
+        "charged_tokens": 31177,
+        "llm_seconds": 15.032
+      },
+      "repair_usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 20355,
+        "output_tokens": 1812,
+        "charged_tokens": 22167,
+        "llm_seconds": 8.344
+      },
+      "sim_evals": 4,
+      "regressions": 0,
+      "explicit_passed": 17,
+      "explicit_total": 24,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "unit_strip",
+        "door",
+        "door",
+        "door",
+        "door",
+        "door",
+        "door"
+      ],
+      "wf_types": [
+        "openings_on_wall",
+        "openings_on_wall",
+        "openings_on_wall"
+      ]
+    },
+    {
+      "id": "mic_concrete_MIC0192025_p001_l01_d2",
+      "variant": "d2",
+      "method": "ours",
+      "status": "completed",
+      "stop_reason": "round_limit",
+      "runtime_solved": false,
+      "initial_sha256": "e1069bc377ea78208a3bf0fcf082865a63d73c2a50a5115b0f505acd98df8105",
+      "usage": {
+        "attempts": 5,
+        "successful_calls": 5,
+        "input_tokens": 17730,
+        "output_tokens": 2109,
+        "charged_tokens": 19839,
+        "llm_seconds": 10.609
+      },
+      "repair_usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 11023,
+        "output_tokens": 293,
+        "charged_tokens": 11316,
+        "llm_seconds": 3.734
+      },
+      "sim_evals": 400,
+      "regressions": 0,
+      "explicit_passed": 22,
+      "explicit_total": 22,
+      "explicit_success": true,
+      "full_gold_success": false,
+      "failed_types": [],
+      "wf_types": []
+    },
+    {
+      "id": "mic_concrete_MIC0192025_p001_l01_d2",
+      "variant": "d2",
+      "method": "one_shot",
+      "status": "completed",
+      "stop_reason": "no_llm_repair",
+      "runtime_solved": false,
+      "initial_sha256": "e1069bc377ea78208a3bf0fcf082865a63d73c2a50a5115b0f505acd98df8105",
+      "usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 6707,
+        "output_tokens": 1816,
+        "charged_tokens": 8523,
+        "llm_seconds": 6.875
+      },
+      "repair_usage": {
+        "attempts": 0,
+        "successful_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "charged_tokens": 0,
+        "llm_seconds": 0
+      },
+      "sim_evals": 1,
+      "regressions": 0,
+      "explicit_passed": 19,
+      "explicit_total": 22,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "unit_strip",
+        "brief_opening",
+        "brief_opening"
+      ],
+      "wf_types": [
+        "executes",
+        "executes",
+        "rooms_disjoint"
+      ]
+    },
+    {
+      "id": "mic_concrete_MIC0192025_p001_l01_d2",
+      "variant": "d2",
+      "method": "single_agent",
+      "status": "completed",
+      "stop_reason": "round_limit",
+      "runtime_solved": false,
+      "initial_sha256": "e1069bc377ea78208a3bf0fcf082865a63d73c2a50a5115b0f505acd98df8105",
+      "usage": {
+        "attempts": 5,
+        "successful_calls": 5,
+        "input_tokens": 27324,
+        "output_tokens": 4356,
+        "charged_tokens": 31680,
+        "llm_seconds": 17.939
+      },
+      "repair_usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 20617,
+        "output_tokens": 2540,
+        "charged_tokens": 23157,
+        "llm_seconds": 11.064
+      },
+      "sim_evals": 4,
+      "regressions": 13,
+      "explicit_passed": 6,
+      "explicit_total": 22,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "unit_modules",
+        "unit_strip",
+        "unit_strip",
+        "unit_strip",
+        "brief_room_host",
+        "brief_room_host",
+        "brief_room_host",
+        "brief_room_host",
+        "brief_opening",
+        "brief_opening",
+        "brief_opening",
+        "brief_opening",
+        "brief_opening",
+        "brief_opening",
+        "brief_opening",
+        "brief_opening"
+      ],
+      "wf_types": [
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "parses",
+        "executes",
+        "executes",
+        "executes",
+        "executes"
+      ]
+    },
+    {
+      "id": "mic_concrete_MIC0192025_p001_l01_d2",
+      "variant": "d2",
+      "method": "unrestricted",
+      "status": "completed",
+      "stop_reason": "round_limit",
+      "runtime_solved": false,
+      "initial_sha256": "e1069bc377ea78208a3bf0fcf082865a63d73c2a50a5115b0f505acd98df8105",
+      "usage": {
+        "attempts": 5,
+        "successful_calls": 5,
+        "input_tokens": 17703,
+        "output_tokens": 2296,
+        "charged_tokens": 19999,
+        "llm_seconds": 10.75
+      },
+      "repair_usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 10996,
+        "output_tokens": 480,
+        "charged_tokens": 11476,
+        "llm_seconds": 3.875
+      },
+      "sim_evals": 4,
+      "regressions": 2,
+      "explicit_passed": 20,
+      "explicit_total": 22,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "brief_room_host",
+        "brief_room_host"
+      ],
+      "wf_types": [
+        "rooms_disjoint",
+        "rooms_inside",
+        "rooms_inside"
+      ]
+    },
+    {
+      "id": "mic_steel_MIC0012025_p001_l01_d1",
+      "variant": "d1",
+      "method": "one_shot",
+      "status": "completed",
+      "stop_reason": "no_llm_repair",
+      "runtime_solved": false,
+      "initial_sha256": "61ac0bf469e739fc9380fa1f5431a0ef9cd34d2cef7651ac2ab8f21aca8d07ef",
+      "usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 6152,
+        "output_tokens": 912,
+        "charged_tokens": 7064,
+        "llm_seconds": 4.641
+      },
+      "repair_usage": {
+        "attempts": 0,
+        "successful_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "charged_tokens": 0,
+        "llm_seconds": 0
+      },
+      "sim_evals": 1,
+      "regressions": 0,
+      "explicit_passed": 6,
+      "explicit_total": 9,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "room_center",
+        "door",
+        "door"
+      ],
+      "wf_types": []
+    },
+    {
+      "id": "mic_steel_MIC0012025_p001_l01_d1",
+      "variant": "d1",
+      "method": "single_agent",
+      "status": "completed",
+      "stop_reason": "round_limit",
+      "runtime_solved": false,
+      "initial_sha256": "61ac0bf469e739fc9380fa1f5431a0ef9cd34d2cef7651ac2ab8f21aca8d07ef",
+      "usage": {
+        "attempts": 5,
+        "successful_calls": 5,
+        "input_tokens": 22334,
+        "output_tokens": 1755,
+        "charged_tokens": 24089,
+        "llm_seconds": 9.578
+      },
+      "repair_usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 16182,
+        "output_tokens": 843,
+        "charged_tokens": 17025,
+        "llm_seconds": 4.937
+      },
+      "sim_evals": 4,
+      "regressions": 0,
+      "explicit_passed": 6,
+      "explicit_total": 9,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "room_center",
+        "door",
+        "door"
+      ],
+      "wf_types": []
+    },
+    {
+      "id": "mic_steel_MIC0012025_p001_l01_d1",
+      "variant": "d1",
+      "method": "unrestricted",
+      "status": "completed",
+      "stop_reason": "round_limit",
+      "runtime_solved": false,
+      "initial_sha256": "61ac0bf469e739fc9380fa1f5431a0ef9cd34d2cef7651ac2ab8f21aca8d07ef",
+      "usage": {
+        "attempts": 5,
+        "successful_calls": 5,
+        "input_tokens": 14490,
+        "output_tokens": 1304,
+        "charged_tokens": 15794,
+        "llm_seconds": 8.298
+      },
+      "repair_usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 8338,
+        "output_tokens": 392,
+        "charged_tokens": 8730,
+        "llm_seconds": 3.657
+      },
+      "sim_evals": 4,
+      "regressions": 0,
+      "explicit_passed": 6,
+      "explicit_total": 9,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "room_center",
+        "door",
+        "door"
+      ],
+      "wf_types": []
+    },
+    {
+      "id": "mic_steel_MIC0012025_p001_l01_d1",
+      "variant": "d1",
+      "method": "ours",
+      "status": "completed",
+      "stop_reason": "round_limit",
+      "runtime_solved": false,
+      "initial_sha256": "61ac0bf469e739fc9380fa1f5431a0ef9cd34d2cef7651ac2ab8f21aca8d07ef",
+      "usage": {
+        "attempts": 5,
+        "successful_calls": 5,
+        "input_tokens": 14552,
+        "output_tokens": 1213,
+        "charged_tokens": 15765,
+        "llm_seconds": 7.766
+      },
+      "repair_usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 8400,
+        "output_tokens": 301,
+        "charged_tokens": 8701,
+        "llm_seconds": 3.125
+      },
+      "sim_evals": 277,
+      "regressions": 0,
+      "explicit_passed": 6,
+      "explicit_total": 9,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [
+        "room_center",
+        "door",
+        "door"
+      ],
+      "wf_types": []
+    },
+    {
+      "id": "mic_steel_MIC0012025_p001_l01_d2",
+      "variant": "d2",
+      "method": "single_agent",
+      "status": "completed",
+      "stop_reason": "round_limit",
+      "runtime_solved": false,
+      "initial_sha256": "24a268bf14dc6ff9eaf7214e1d9da3b6eee016fbf32ef6147329668d9faf5972",
+      "usage": {
+        "attempts": 5,
+        "successful_calls": 5,
+        "input_tokens": 21648,
+        "output_tokens": 1443,
+        "charged_tokens": 23091,
+        "llm_seconds": 9.876
+      },
+      "repair_usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 15701,
+        "output_tokens": 810,
+        "charged_tokens": 16511,
+        "llm_seconds": 5.969
+      },
+      "sim_evals": 4,
+      "regressions": 0,
+      "explicit_passed": 8,
+      "explicit_total": 8,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [],
+      "wf_types": [
+        "rooms_disjoint"
+      ]
+    },
+    {
+      "id": "mic_steel_MIC0012025_p001_l01_d2",
+      "variant": "d2",
+      "method": "unrestricted",
+      "status": "completed",
+      "stop_reason": "round_limit",
+      "runtime_solved": false,
+      "initial_sha256": "24a268bf14dc6ff9eaf7214e1d9da3b6eee016fbf32ef6147329668d9faf5972",
+      "usage": {
+        "attempts": 5,
+        "successful_calls": 5,
+        "input_tokens": 13834,
+        "output_tokens": 1061,
+        "charged_tokens": 14895,
+        "llm_seconds": 7.579
+      },
+      "repair_usage": {
+        "attempts": 3,
+        "successful_calls": 3,
+        "input_tokens": 7887,
+        "output_tokens": 428,
+        "charged_tokens": 8315,
+        "llm_seconds": 3.672
+      },
+      "sim_evals": 4,
+      "regressions": 2,
+      "explicit_passed": 8,
+      "explicit_total": 8,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [],
+      "wf_types": [
+        "parses",
+        "parses",
+        "rooms_disjoint"
+      ]
+    },
+    {
+      "id": "mic_steel_MIC0012025_p001_l01_d2",
+      "variant": "d2",
+      "method": "ours",
+      "status": "completed",
+      "stop_reason": "runtime_solved",
+      "runtime_solved": true,
+      "initial_sha256": "24a268bf14dc6ff9eaf7214e1d9da3b6eee016fbf32ef6147329668d9faf5972",
+      "usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 5947,
+        "output_tokens": 633,
+        "charged_tokens": 6580,
+        "llm_seconds": 3.907
+      },
+      "repair_usage": {
+        "attempts": 0,
+        "successful_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "charged_tokens": 0,
+        "llm_seconds": 0
+      },
+      "sim_evals": 41,
+      "regressions": 0,
+      "explicit_passed": 8,
+      "explicit_total": 8,
+      "explicit_success": true,
+      "full_gold_success": false,
+      "failed_types": [],
+      "wf_types": []
+    },
+    {
+      "id": "mic_steel_MIC0012025_p001_l01_d2",
+      "variant": "d2",
+      "method": "one_shot",
+      "status": "completed",
+      "stop_reason": "no_llm_repair",
+      "runtime_solved": false,
+      "initial_sha256": "24a268bf14dc6ff9eaf7214e1d9da3b6eee016fbf32ef6147329668d9faf5972",
+      "usage": {
+        "attempts": 2,
+        "successful_calls": 2,
+        "input_tokens": 5947,
+        "output_tokens": 633,
+        "charged_tokens": 6580,
+        "llm_seconds": 3.907
+      },
+      "repair_usage": {
+        "attempts": 0,
+        "successful_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "charged_tokens": 0,
+        "llm_seconds": 0
+      },
+      "sim_evals": 1,
+      "regressions": 0,
+      "explicit_passed": 8,
+      "explicit_total": 8,
+      "explicit_success": false,
+      "full_gold_success": false,
+      "failed_types": [],
+      "wf_types": [
+        "rooms_disjoint",
+        "rooms_disjoint",
+        "rooms_disjoint"
+      ]
+    }
+  ],
+  "scope": "paired repair pilot with common brief-only planner and initial code; not independent end-to-end runs; no Revit/furniture evaluation",
+  "audit": {
+    "shared_inputs_match": true,
+    "all_budget_checks_pass": true,
+    "all_source_hashes_match": true,
+    "journal_calls": 49,
+    "truncated_responses": 0,
+    "planner_reference_checks": [
+      {
+        "id": "mic_concrete_MIC0182025_p001_l01_d1",
+        "predicted_constraints": 14,
+        "reference_conflicts": [
+          {
+            "cid": "r11",
+            "type": "door",
+            "message": "door(host='Module 1', side='south', alignment='none', offset=1350): no door on the south wall of 'Module 1' centred (nearest is 142 mm away)"
+          }
+        ],
+        "assumed_dropped": 0
+      },
+      {
+        "id": "mic_concrete_MIC0182025_p001_l01_d2",
+        "predicted_constraints": 8,
+        "reference_conflicts": [
+          {
+            "cid": "r7",
+            "type": "door",
+            "message": "door(host='Module 1', side='south'): no door on the south wall of 'Module 1' centred (nearest is 142 mm away)"
+          }
+        ],
+        "assumed_dropped": 0
+      },
+      {
+        "id": "mic_concrete_MIC0192025_p001_l01_d1",
+        "predicted_constraints": 21,
+        "reference_conflicts": [
+          {
+            "cid": "r14",
+            "type": "door",
+            "message": "door(host='Module Type 3', side='south', alignment='none', offset=2100): no door on the south wall of 'Module Type 3' centred (nearest is 680 mm away)"
+          },
+          {
+            "cid": "r15",
+            "type": "door",
+            "message": "door(host='Kitchen', side='north', alignment='none', offset=750): no door on the north wall of 'Kitchen' centred (nearest is 1332 mm away)"
+          },
+          {
+            "cid": "r16",
+            "type": "door",
+            "message": "door(host='Bathroom', side='east', alignment='none', offset=700): no door on the east wall of 'Bathroom' centred (nearest is 150 mm away)"
+          },
+          {
+            "cid": "r17",
+            "type": "door",
+            "message": "door(host='Unlabelled Room 1', side='north', alignment='none', offset=2100): no door on the north wall of 'Unlabelled Room 1' centred (nearest is 665 mm away)"
+          },
+          {
+            "cid": "r18",
+            "type": "door",
+            "message": "door(host='Unlabelled Main Room', side='north', alignment='none', offset=1600): no door on the north wall of 'Unlabelled Main Room' centred (nearest is 180 mm away)"
+          },
+          {
+            "cid": "r19",
+            "type": "door",
+            "message": "door(host='Kitchen', side='east', alignment='none', offset=1900): no door on the east wall of 'Kitchen' centred (nearest is 702 mm away)"
+          }
+        ],
+        "assumed_dropped": 0
+      },
+      {
+        "id": "mic_concrete_MIC0192025_p001_l01_d2",
+        "predicted_constraints": 21,
+        "reference_conflicts": [
+          {
+            "cid": "r20",
+            "type": "brief_opening",
+            "message": "brief_opening(host='Module Type 3', side='west', kind='passage'): no passage hosted on Module Type 3.west"
+          },
+          {
+            "cid": "r21",
+            "type": "brief_opening",
+            "message": "brief_opening(host='Module Type 3', side='west', kind='passage'): no passage hosted on Module Type 3.west"
+          }
+        ],
+        "assumed_dropped": 0
+      },
+      {
+        "id": "mic_steel_MIC0012025_p001_l01_d1",
+        "predicted_constraints": 7,
+        "reference_conflicts": [],
+        "assumed_dropped": 2
+      },
+      {
+        "id": "mic_steel_MIC0012025_p001_l01_d2",
+        "predicted_constraints": 8,
+        "reference_conflicts": [],
+        "assumed_dropped": 0
+      }
+    ]
+  }
+}

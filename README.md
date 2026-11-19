@@ -47,9 +47,10 @@ Key choices are explained in [docs/framework_design.md](docs/framework_design.md
 | `framework/dsl/` | Signature table, parser (named and positional), printer, statement dependency graph | ✅ |
 | `framework/sim/` | Geometric simulator (modules, units, rooms, doors, holes, split/merge) and the snapshot format | ✅ reproduces 394/396 gold coordinates (the other 2 are wrong in the gold data) |
 | `framework/constraints/` | Verifier: 14 constraint types + 5 well-formedness rules; `derive` builds the requirement graph from a gold program | ✅ |
-| `framework/agents/` | LLM layer (OpenAI/Anthropic, no SDK) and the Planner / Coder / Rewriter / Repairer agents, plus offline oracles | ✅ v1, not yet run with a real LLM |
+| `framework/agents/` | LLM layer (OpenAI/Anthropic/DeepSeek, no SDK) and Planner / Coder / Rewriter / Repairer, plus offline oracles | ✅ real DeepSeek pilot completed; Planner semantic failures remain |
 | `framework/core.py`, `repair.py`, `orchestrator.py` | Candidate state; scope / search / gate; one loop with every method as a `Strategy` preset | ✅ |
 | `framework/eval.py` | `python -m framework.eval`: runs a method on Text2MBL briefs and judges it against gold | ✅ |
+| `framework/aligned_eval.py`, `budget.py` | Paired d1/d2 repair comparison with shared brief-only plan/initial code and explicit call/token/simulator limits | ✅ [real LLM pilot and limitations](docs/results/aligned_llm_pilot.md) |
 | `framework/reprojection/` | Fixed-frame 3D mesh outline/section projection and 2D line agreement | ✅ pilot; [scope and instructions](docs/reprojection_evaluation.md) |
 | `datasets/mic/reprojection_pilot/` | 3 designs / 6 paired views, fixed calibration and traced reference lines | 🟡 assistant drafts, pending independent human review |
 | `revit/` | Original Text2MBL C# library (2022); the Revit 2025 bridge goes here | 🟡 [README](revit/README.md) |
@@ -72,6 +73,24 @@ python3 -m framework.eval --method ours --llm openai:gpt-4.1 --limit 10 -v    # 
 
 Methods (`--method`): `one_shot`, `single_agent`, `unrestricted`, `ours`, `ours-no_{gate,scope,search,plan}`, `search_only*`.
 API keys go in `.env` (`OPENAI_API_KEY=...` / `ANTHROPIC_API_KEY=...`); git ignores it.
+
+For the controlled baseline comparison on the six preselected MiC d1/d2 records:
+
+```bash
+python -m framework.aligned_eval --llm deepseek:deepseek-flash --out runs/aligned_pilot_new --workers 2
+```
+
+This uses `DEEPSEEK_API_KEY` and a **new** output directory. Every method receives the same brief-only
+Planner requirements and initial generated code; single-agent rewrites from requirement and well-formedness feedback.
+Each method is allowed 5 LLM attempts / 60k total tokens / 4096 output tokens per call / 400 simulator executions,
+including the shared generation cost; actual usage is reported separately. This isolates repair behavior,
+not end-to-end architectural differences. `framework.eval` remains the legacy per-method entry point and does
+not provide these aligned budget controls. The six records have already been used in evaluator development.
+
+The real pilot has d2 success 0/3 (one-shot), 1/3 (single-agent), 1/3 (unrestricted), 3/3 (ours),
+but d1 success is 0/3 for every method. Runtime Planner errors explain several false success reports;
+the independent explicit-brief evaluator catches them. Full-reference reconstruction is reported separately
+from d2 brief satisfaction. See [protocol, costs, failure analysis and scope](docs/results/aligned_llm_pilot.md).
 
 Results so far: [docs/results/offline_repair.md](docs/results/offline_repair.md).
 Reprojection pilot: [interactive source overlays and control results](docs/results/reprojection_pilot/index.html).

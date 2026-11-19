@@ -43,7 +43,12 @@ class Planner:
             self.rejected = ["planner reply is not valid JSON"]
             return []
         out, self.rejected = [], []
+        if not isinstance(items, list):
+            self.rejected.append("planner reply must be a list")
         for item in items if isinstance(items, list) else []:
+            if not isinstance(item, dict) or not isinstance(item.get("args"), dict):
+                self.rejected.append("planner requirement must be an object with args object")
+                continue
             c = Constraint(str(item.get("type")), dict(item.get("args") or {}), cid=f"r{len(out) + 1}",
                            hard=not item.get("assumed", False), source=str(item.get("source", "")))
             if err := validate(c):
@@ -81,10 +86,11 @@ class Rewriter:
 class Repairer:
     llm: LLM
     ledger: Ledger
+    constraints: list[Constraint] = field(default_factory=list)
 
     def __call__(self, brief: str, cand: Candidate, editable: set[int] | None) -> str:
         reply = self.llm(prompts.repairer_system(),
-                         prompts.repairer_user(brief, cand.tagged(editable), cand.report.feedback()))
+                         prompts.repairer_user(brief, cand.tagged(editable), cand.report.feedback(), self.constraints))
         self.ledger.add("repairer", reply)
         return extract_code(reply.text)
 
