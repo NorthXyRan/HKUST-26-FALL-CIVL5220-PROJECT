@@ -97,7 +97,7 @@ def judge(record: dict, outcome) -> dict:
                       for a, b in zip(states, states[1:]))
     first = states[0]
     inter, union = box_iou_terms(final, gold)
-    return {
+    result = {
         "id": record["id"],
         "success": not final.issues and final.snapshot.ok and passed == cons_ids and not new_wf,
         "parse_ok": not final.issues, "exec_ok": final.snapshot.ok,
@@ -108,6 +108,10 @@ def judge(record: dict, outcome) -> dict:
         "iou_inter": inter, "iou_union": union,
         "final_code": final.code, "runtime_constraints": len(outcome.constraints),
     }
+    if record.get('extras', {}).get('description_variant') in ('d1', 'd2'):
+        from .brief_eval import score_record
+        result['brief_evaluation'] = score_record(record, final.code)
+    return result
 
 
 def summarize(rows: list[dict]) -> dict:
@@ -132,7 +136,7 @@ def summarize(rows: list[dict]) -> dict:
 # --------------------------------------------------------------------------- main
 def run(args) -> dict:
     load_dotenv()
-    records = load(args.split)[: args.limit or None]
+    records = (json.loads(args.dataset.read_text(encoding='utf-8')) if args.dataset else load(args.split))[: args.limit or None]
     gold = {r["description"]: r["code"] for r in records}
     out_dir = Path(args.out) / f"{time.strftime('%Y%m%d-%H%M%S')}_{args.method}_{(args.coder or args.llm).replace(':', '-')}"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -160,6 +164,13 @@ def run(args) -> dict:
                       + (f" ERROR {row['error']}" if "error" in row else ""), flush=True)
     summary = {"method": args.method, "coder": args.coder or args.llm, "planner": args.planner or args.llm,
                "split": args.split, "strategy": asdict(PRESETS[args.method]), **summarize(rows)}
+    summary['dataset'] = str(args.dataset) if args.dataset else str(DATA / f'{args.split}.json')
+    summary['brief_by_variant'] = {}
+    for variant in ('d1', 'd2'):
+        expected_ids = {r['id'] for r in records if r.get('extras', {}).get('description_variant') == variant}
+        group = [r['brief_evaluation'] for r in rows if r.get('brief_evaluation', {}).get('variant') == variant]
+        if expected_ids:
+            summary['brief_by_variant'][variant] = {'expected':len(expected_ids), 'scored':len(group), 'unscored_errors':len(expected_ids)-len(group), 'explicit_success':sum(r['explicit']['success'] for r in group)/len(expected_ids), 'full_gold_success':sum(r['full_gold']['success'] for r in group)/len(expected_ids)}
     (out_dir / "summary.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary))
     return summary
@@ -174,6 +185,7 @@ def parser() -> argparse.ArgumentParser:
     ap.add_argument("--repairer", help="model spec for Rewriter/Repairer")
     ap.add_argument("--split", default="test", choices=["train", "dev", "test"])
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--dataset", type=Path, help="Explicit record-list JSON, e.g. datasets/mic/extracted/unseen.json; overrides --split input")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--out", default="runs")
     ap.add_argument("-v", "--verbose", action="store_true")
