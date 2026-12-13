@@ -1,0 +1,98 @@
+{
+  "id": "MBL128_floor06",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 3644.44 mm east-west by 32800 mm north-south with its southwest corner at (1600, 900) mm. Block 2 measures 3717.78 mm east-west by 32800 mm north-south with its southwest corner at (14682.22, 900) mm. Block 3 measures 8687.5 mm east-west by 1200 mm north-south with its southwest corner at (5712.5, 1167) mm. Block 4 measures 3247.5 mm east-west by 1158 mm north-south with its southwest corner at (11152.5, 2367) mm. Block 5 measures 2240 mm east-west by 1158 mm north-south with its southwest corner at (5712.5, 2367) mm. Block 6 measures 8700 mm east-west by 1520 mm north-south with its southwest corner at (5650, 30950) mm. Block 7 measures 3200 mm east-west by 1120 mm north-south with its southwest corner at (5650, 32470) mm. Block 8 measures 2540 mm east-west by 1120 mm north-south with its southwest corner at (11810, 32470) mm. Planning Unit 1 groups Block 1. Planning Unit 2 groups Block 2. Planning Unit 3 groups Block 3, Block 4, Block 5. Planning Unit 4 groups Block 6, Block 7, Block 8. Indoor Terrace belongs to Planning Unit 4. It measures 8400 mm east-west by 2426 mm north-south with its centre at (10010, 32300) mm. Indoor Terace belongs to Planning Unit 3. It measures 8400 mm east-west by 2346 mm north-south with its centre at (10010, 2340) mm. Outdoor Terace belongs to Planning Unit 2. It measures 3352.71 mm east-west by 26661.38 mm north-south with its centre at (16536.64, 17300) mm. Outdoor Terace 2 belongs to Planning Unit 1. It measures 3422.74 mm east-west by 26661.38 mm north-south with its centre at (3498.37, 17300) mm. Place an 810 mm door on the east wall of Indoor Terrace with its centre 1219.51 mm from the south end. Place an 810 mm door on the east wall of Block 1 with its centre 31381.5 mm from the south end. Place an 810 mm door on the west wall of Block 2 with its centre 1418.51 mm from the south end. Place an 810 mm door on the east wall of Block 1 with its centre 1393.5 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(1600, 900), length: 3644.44, width: 32800);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(14682.22, 900), length: 3717.78, width: 32800);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(5712.5, 1167), length: 8687.5, width: 1200);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(11152.5, 2367), length: 3247.5, width: 1158);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(5712.5, 2367), length: 2240, width: 1158);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(5650, 30950), length: 8700, width: 1520);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(5650, 32470), length: 3200, width: 1120);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(11810, 32470), length: 2540, width: 1120);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1 });\nUnit unit_2 = new Unit(name: \"Planning Unit 2\", modules: new List<Module> { module_2 });\nUnit unit_3 = new Unit(name: \"Planning Unit 3\", modules: new List<Module> { module_3, module_4, module_5 });\nUnit unit_4 = new Unit(name: \"Planning Unit 4\", modules: new List<Module> { module_6, module_7, module_8 });\nRoom room_1 = new Room(name: \"Indoor Terrace\", unit: unit_4, central_point: new UV(10010, 32300), length: 8400, width: 2426);\nRoom room_2 = new Room(name: \"Indoor Terace\", unit: unit_3, central_point: new UV(10010, 2340), length: 8400, width: 2346);\nRoom room_3 = new Room(name: \"Outdoor Terace\", unit: unit_2, central_point: new UV(16536.64, 17300), length: 3352.71, width: 26661.38);\nRoom room_4 = new Room(name: \"Outdoor Terace 2\", unit: unit_1, central_point: new UV(3498.37, 17300), length: 3422.74, width: 26661.38);\nUtils.CreateDoorForRoom(room: room_1, direction: \"east\", alignment: \"south\", offset: 643.31, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"east\", alignment: \"south\", offset: 30801.5, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_2, direction: \"west\", alignment: \"south\", offset: 838.51, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"east\", alignment: \"south\", offset: 813.5, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=1600.0|y coordinate=900.0|length=3644.44|width=32800.0]\n[Block 2|x coordinate=14682.22|y coordinate=900.0|length=3717.78|width=32800.0]\n[Block 3|x coordinate=5712.5|y coordinate=1167.0|length=8687.5|width=1200.0]\n[Block 4|x coordinate=11152.5|y coordinate=2367.0|length=3247.5|width=1158.0]\n[Block 5|x coordinate=5712.5|y coordinate=2367.0|length=2240.0|width=1158.0]\n[Block 6|x coordinate=5650.0|y coordinate=30950.0|length=8700.0|width=1520.0]\n[Block 7|x coordinate=5650.0|y coordinate=32470.0|length=3200.0|width=1120.0]\n[Block 8|x coordinate=11810.0|y coordinate=32470.0|length=2540.0|width=1120.0]\nUNIT:\n[Planning Unit 1|x coordinate=1600.0|y coordinate=900.0|length=3644.4400000000005|width=32800.0]\n[Planning Unit 2|x coordinate=14682.22|y coordinate=900.0|length=3717.7800000000007|width=32800.0]\n[Planning Unit 3|x coordinate=5712.5|y coordinate=1167.0|length=8687.5|width=2358.0]\n[Planning Unit 4|x coordinate=5650.0|y coordinate=30950.0|length=8700.0|width=2640.0]\nROOM:\n[Indoor Terrace|x coordinate=5810.0|y coordinate=31087.0|length=8400.0|width=2426.0]\n[Indoor Terace|x coordinate=5810.0|y coordinate=1167.0|length=8400.0|width=2346.0]\n[Outdoor Terace|x coordinate=14860.285|y coordinate=3969.3099999999995|length=3352.71|width=26661.38]\n[Outdoor Terace 2|x coordinate=1787.0|y coordinate=3969.3099999999995|length=3422.74|width=26661.38]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL128_floor06.pdf",
+    "source_description": "MBL128, source 2025_BIMfundamentals/model_119.ifc. Level 5. Geschoss, source elevation 24 metres. The corresponding figure-only PDF is MBL128_floor06.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 5.08294e-05 degrees and then subtracts rotated origin (0.349926, -0.440568) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 8 inferred rectangular block envelopes, 4 planning units and 4 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 4 source doors are represented by 4 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "01PnxqYJaCH9RtGZrpWcFn",
+        "host": "Indoor Terrace",
+        "host_variable": "room_1",
+        "side": "east",
+        "source_anchor_mm": [
+          14213.04,
+          32306.51
+        ],
+        "source_width_mm": 1500,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 32306.51,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "39Yh3wyP3jGBav3$XRDirK",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "east",
+        "source_anchor_mm": [
+          5500.11,
+          32281.5
+        ],
+        "source_width_mm": 1500,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 32281.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "3p__w4M74JIQAtURWhg8n1",
+        "host": "Block 2",
+        "host_variable": "module_2",
+        "side": "west",
+        "source_anchor_mm": [
+          14499.97,
+          2318.51
+        ],
+        "source_width_mm": 1500,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 2318.51,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "0lrYQIVgwZGvDPsQqYYZJo",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "east",
+        "source_anchor_mm": [
+          5500.07,
+          2293.5
+        ],
+        "source_width_mm": 1500,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 2293.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [],
+    "name_changes": [
+      {
+        "variable": "room_4",
+        "source_name": "Outdoor Terace",
+        "text2mbl_name": "Outdoor Terace 2"
+      }
+    ],
+    "previous_coordinate_discrepancy": {
+      "UNIT": {
+        "max_listed_difference_mm": 255.56
+      }
+    },
+    "source_unit_coordinates": "[Planning Unit 1|x coordinate=1600|y coordinate=900|length=3900|width=32800]\n[Planning Unit 2|x coordinate=14500|y coordinate=900|length=3900|width=32800]\n[Planning Unit 3|x coordinate=5712.5|y coordinate=1087|length=8687.5|width=2438]\n[Planning Unit 4|x coordinate=5650|y coordinate=30950|length=8700|width=2750]"
+  }
+}

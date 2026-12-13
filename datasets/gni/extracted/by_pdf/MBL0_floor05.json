@@ -1,0 +1,133 @@
+{
+  "id": "MBL0_floor05",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. South Block measures 15096 mm east-west by 4500 mm north-south with its southwest corner at (0, 0) mm. Main Block measures 15096 mm east-west by 8000 mm north-south with its southwest corner at (0, 6500) mm. Rear Core measures 7136 mm east-west by 2000 mm north-south with its southwest corner at (3980, 14500) mm. Connecting Block measures 11096 mm east-west by 2000 mm north-south with its southwest corner at (4000, 4500) mm. Level 05 Planning Unit 1 groups South Block, Main Block, Rear Core, Connecting Block. South Block Space 1 belongs to Level 05 Planning Unit 1. It measures 14616 mm east-west by 4020 mm north-south with its centre at (7548, 2250) mm. Main Block Space 1 belongs to Level 05 Planning Unit 1. It measures 3440 mm east-west by 7520 mm north-south with its centre at (13136, 10500) mm. Main Block Space 2 belongs to Level 05 Planning Unit 1. It measures 1570 mm east-west by 2653 mm north-south with its centre at (4985, 10749.5) mm. Main Block Space 3 belongs to Level 05 Planning Unit 1. It measures 960 mm east-west by 2653 mm north-south with its centre at (6350, 10749.5) mm. Main Block Space 4 belongs to Level 05 Planning Unit 1. It measures 3720 mm east-west by 7520 mm north-south with its centre at (2100, 10500) mm. Main Block Space 5 belongs to Level 05 Planning Unit 1. It measures 2630 mm east-west by 2583 mm north-south with its centre at (5515, 8031.5) mm. Main Block Space 6 belongs to Level 05 Planning Unit 1. It measures 4246 mm east-west by 2513 mm north-south with its centre at (9053, 7996.5) mm. Rear Core Space 1 belongs to Level 05 Planning Unit 1. It measures 6656 mm east-west by 1520 mm north-south with its centre at (7548, 15500) mm. Connecting Block Space 1 belongs to Level 05 Planning Unit 1. It measures 6936 mm east-west by 1520 mm north-south with its centre at (7708, 5500) mm. Connecting Block Space 2 belongs to Level 05 Planning Unit 1. It measures 3440 mm east-west by 1520 mm north-south with its centre at (13136, 5500) mm. Place an 810 mm door on the east wall of Main Block Space 4 with its centre 6086 mm from the south end. Place an 810 mm door on the west wall of Connecting Block Space 2 with its centre 760 mm from the south end. Place an 810 mm door on the north wall of Main Block Space 3 with its centre 480 mm from the west end. Place an 810 mm door on the east wall of Main Block Space 2 with its centre 2216.8 mm from the south end. Place an 810 mm door on the north wall of Main Block Space 6 with its centre 650 mm from the west end. Place an 810 mm door on the north wall of South Block with its centre 13136 mm from the west end. Place an 810 mm door on the north wall of Main Block Space 5 with its centre 2193.8 mm from the west end.",
+  "code": "Module module_south = new Module(name: \"South Block\", point: new UV(0, 0), length: 15096, width: 4500);\nModule module_main = new Module(name: \"Main Block\", point: new UV(0, 6500), length: 15096, width: 8000);\nModule module_rear = new Module(name: \"Rear Core\", point: new UV(3980, 14500), length: 7136, width: 2000);\nModule module_link = new Module(name: \"Connecting Block\", point: new UV(4000, 4500), length: 11096, width: 2000);\nUnit unit_1 = new Unit(name: \"Level 05 Planning Unit 1\", modules: new List<Module> { module_south, module_main, module_rear, module_link });\nRoom room_1 = new Room(name: \"South Block Space 1\", unit: unit_1, central_point: new UV(7548, 2250), length: 14616, width: 4020);\nRoom room_2 = new Room(name: \"Main Block Space 1\", unit: unit_1, central_point: new UV(13136, 10500), length: 3440, width: 7520);\nRoom room_3 = new Room(name: \"Main Block Space 2\", unit: unit_1, central_point: new UV(4985, 10749.5), length: 1570, width: 2653);\nRoom room_4 = new Room(name: \"Main Block Space 3\", unit: unit_1, central_point: new UV(6350, 10749.5), length: 960, width: 2653);\nRoom room_5 = new Room(name: \"Main Block Space 4\", unit: unit_1, central_point: new UV(2100, 10500), length: 3720, width: 7520);\nRoom room_6 = new Room(name: \"Main Block Space 5\", unit: unit_1, central_point: new UV(5515, 8031.5), length: 2630, width: 2583);\nRoom room_7 = new Room(name: \"Main Block Space 6\", unit: unit_1, central_point: new UV(9053, 7996.5), length: 4246, width: 2513);\nRoom room_8 = new Room(name: \"Rear Core Space 1\", unit: unit_1, central_point: new UV(7548, 15500), length: 6656, width: 1520);\nRoom room_9 = new Room(name: \"Connecting Block Space 1\", unit: unit_1, central_point: new UV(7708, 5500), length: 6936, width: 1520);\nRoom room_10 = new Room(name: \"Connecting Block Space 2\", unit: unit_1, central_point: new UV(13136, 5500), length: 3440, width: 1520);\nUtils.CreateDoorForRoom(room: room_5, direction: \"east\", alignment: \"south\", offset: 5509.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_10, direction: \"west\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_4, direction: \"north\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_3, direction: \"east\", alignment: \"south\", offset: 1640.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_7, direction: \"north\", alignment: \"west\", offset: 73.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_south, direction: \"north\", alignment: \"west\", offset: 12556, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_6, direction: \"north\", alignment: \"west\", offset: 1617.6, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[South Block|x coordinate=0.0|y coordinate=0.0|length=15096.0|width=4500.0]\n[Main Block|x coordinate=0.0|y coordinate=6500.0|length=15096.0|width=8000.0]\n[Rear Core|x coordinate=3980.0|y coordinate=14500.0|length=7136.0|width=2000.0]\n[Connecting Block|x coordinate=4000.0|y coordinate=4500.0|length=11096.0|width=2000.0]\nUNIT:\n[Level 05 Planning Unit 1|x coordinate=0.0|y coordinate=0.0|length=15096.0|width=16500.0]\nROOM:\n[South Block Space 1|x coordinate=240.0|y coordinate=240.0|length=14616.0|width=4020.0]\n[Main Block Space 1|x coordinate=11416.0|y coordinate=6740.0|length=3440.0|width=7520.0]\n[Main Block Space 2|x coordinate=4200.0|y coordinate=9423.0|length=1570.0|width=2653.0]\n[Main Block Space 3|x coordinate=5870.0|y coordinate=9423.0|length=960.0|width=2653.0]\n[Main Block Space 4|x coordinate=240.0|y coordinate=6740.0|length=3720.0|width=7520.0]\n[Main Block Space 5|x coordinate=4200.0|y coordinate=6740.0|length=2630.0|width=2583.0]\n[Main Block Space 6|x coordinate=6930.0|y coordinate=6740.0|length=4246.0|width=2513.0]\n[Rear Core Space 1|x coordinate=4220.0|y coordinate=14740.0|length=6656.0|width=1520.0]\n[Connecting Block Space 1|x coordinate=4240.0|y coordinate=4740.0|length=6936.0|width=1520.0]\n[Connecting Block Space 2|x coordinate=11416.0|y coordinate=4740.0|length=3440.0|width=1520.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL0_floor05.pdf",
+    "source_description": "MBL0. Source: 2026_BIMprojects/model_0_arc.ifc, paired source 2026_BIMprojects/model_0_structure.ifc. Schematic MBL for GNI model_0_arc.ifc, Ebene 5, original level elevation 9.2 metres. The common plan origin is source IFC (3.216951, -4.501331) metres. All listed coordinates and dimensions are in millimetres, with X right and Y drawing-up. Each record builds independently at Level 0 at zero elevation. The records are not a script for stacking the building. This record uses 4 analytical module envelopes, 1 planning units and 10 schematic room zones. The IFC has no IfcSpace records and these are not verified prefabricated modules or dwelling units. The south block, main block, rear core and connecting block follow this level's plan. Generic room rectangles are derived separately for this level from wall-bounded open regions. They represent the largest rectangular portion of each region within its block, with remaining circulation unassigned. A room rectangle is an inferred planning zone and may introduce simplified boundaries. Source door centres and nominal sizes are retained where a nearby schematic host can be assigned. There are 7 source doors and 7 instantiated schematic door anchors. Walls are assumed to be 3000 mm high. The figure-only PDF retains the geometry-derived source view with visible annotations removed. The MBL is a schematic interpretation and omits or simplifies curtain-wall glazing and mullions, detailed stairs, lift equipment, structural details, varying wall thicknesses and door swings. The code uses the published NL2CMBL constructors with a Document argument and needs that library and its template types. Local door helpers are included when used. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: derived annotated-free plan and schematic MBL. Corresponding figure-only file: MBL0_floor05.pdf. GNI BIM Dataset, Wang et al. (2026), https://zenodo.org/records/19722012, CC BY 4.0. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "3H8hnazQP03ef7yLXerKjl",
+        "host": "Main Block Space 4",
+        "host_variable": "room_5",
+        "side": "east",
+        "source_anchor_mm": [
+          4130.5,
+          12826.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 12826.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "3H8hnazQP03ef7yLXerKiV",
+        "host": "Connecting Block Space 2",
+        "host_variable": "room_10",
+        "side": "west",
+        "source_anchor_mm": [
+          11346.5,
+          5500.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 5500.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "2cOzR8t8n0tvaLWn51f89J",
+        "host": "Main Block Space 3",
+        "host_variable": "room_4",
+        "side": "north",
+        "source_anchor_mm": [
+          6350.0,
+          12145.5
+        ],
+        "source_width_mm": 700,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 6350.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "2cOzR8t8n0tvaLWn51f89j",
+        "host": "Main Block Space 2",
+        "host_variable": "room_3",
+        "side": "east",
+        "source_anchor_mm": [
+          5800.5,
+          11686.0
+        ],
+        "source_width_mm": 700,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 11639.8,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "2usmb1PQv66e94v5aAeaCi",
+        "host": "Main Block Space 6",
+        "host_variable": "room_7",
+        "side": "north",
+        "source_anchor_mm": [
+          7580.0,
+          9423.5
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 7580.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 6",
+        "source_ifc_guid": "2J3ol7zZH9bfJgRfdMNF2C",
+        "host": "South Block",
+        "host_variable": "module_south",
+        "side": "north",
+        "source_anchor_mm": [
+          13136.0,
+          4430.5
+        ],
+        "source_width_mm": 1510,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 13136.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 7",
+        "source_ifc_guid": "2J3ol7zZH9bfJgRfdMNErE",
+        "host": "Main Block Space 5",
+        "host_variable": "room_6",
+        "side": "north",
+        "source_anchor_mm": [
+          6480.0,
+          9353.5
+        ],
+        "source_width_mm": 700,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 6393.8,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": []
+  }
+}

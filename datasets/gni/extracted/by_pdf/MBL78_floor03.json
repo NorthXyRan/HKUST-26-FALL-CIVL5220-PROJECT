@@ -1,0 +1,117 @@
+{
+  "id": "MBL78_floor03",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 2800 mm east-west by 36000 mm north-south with its southwest corner at (182, 40) mm. Block 2 measures 14200 mm east-west by 2600 mm north-south with its southwest corner at (2982, 1440) mm. Block 3 measures 14200 mm east-west by 2600 mm north-south with its southwest corner at (2982, 17440) mm. Block 4 measures 14200 mm east-west by 2600 mm north-south with its southwest corner at (2982, 33440) mm. Block 5 measures 8600 mm east-west by 1400 mm north-south with its southwest corner at (8582, 40) mm. Block 6 measures 8600 mm east-west by 1400 mm north-south with its southwest corner at (8582, 16040) mm. Block 7 measures 8600 mm east-west by 1400 mm north-south with its southwest corner at (8582, 32040) mm. Block 8 measures 1400 mm east-west by 1400 mm north-south with its southwest corner at (2982, 40) mm. Block 9 measures 1400 mm east-west by 1400 mm north-south with its southwest corner at (2982, 16040) mm. Block 10 measures 1400 mm east-west by 1400 mm north-south with its southwest corner at (2982, 32040) mm. Planning Unit 1 groups Block 1, Block 2, Block 3, Block 4, Block 5, Block 6, Block 7, Block 8, Block 9, Block 10. Stairwell 1 third floor belongs to Planning Unit 1. It measures 6000 mm east-west by 3500 mm north-south with its centre at (6432, 2040) mm. Apartment 2 belongs to Planning Unit 1. It measures 7300 mm east-west by 3500 mm north-south with its centre at (13282, 2040) mm. Apartment 5 belongs to Planning Unit 1. It measures 7300 mm east-west by 3500 mm north-south with its centre at (13282, 18040) mm. Stairwell 2 third floor belongs to Planning Unit 1. It measures 6000 mm east-west by 3500 mm north-south with its centre at (6432, 18040) mm. Apartment 7 belongs to Planning Unit 1. It measures 7300 mm east-west by 3500 mm north-south with its centre at (13282, 34040) mm. Stairwell 3 third floor belongs to Planning Unit 1. It measures 6000 mm east-west by 3500 mm north-south with its centre at (6432, 34040) mm. Place an 810 mm door on the west wall of Stairwell 1 third floor with its centre 1750 mm from the south end. Place an 810 mm door on the west wall of Stairwell 2 third floor with its centre 1750 mm from the south end. Place an 810 mm door on the west wall of Stairwell 3 third floor with its centre 1750 mm from the south end. Place an 810 mm door on the east wall of Stairwell 1 third floor with its centre 1750 mm from the south end. Place an 810 mm door on the east wall of Stairwell 2 third floor with its centre 1750 mm from the south end. Place an 810 mm door on the east wall of Stairwell 3 third floor with its centre 1750 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(182, 40), length: 2800, width: 36000);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(2982, 1440), length: 14200, width: 2600);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(2982, 17440), length: 14200, width: 2600);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(2982, 33440), length: 14200, width: 2600);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(8582, 40), length: 8600, width: 1400);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(8582, 16040), length: 8600, width: 1400);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(8582, 32040), length: 8600, width: 1400);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(2982, 40), length: 1400, width: 1400);\nModule module_9 = new Module(name: \"Block 9\", point: new UV(2982, 16040), length: 1400, width: 1400);\nModule module_10 = new Module(name: \"Block 10\", point: new UV(2982, 32040), length: 1400, width: 1400);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1, module_2, module_3, module_4, module_5, module_6, module_7, module_8, module_9, module_10 });\nRoom room_1 = new Room(name: \"Stairwell 1 third floor\", unit: unit_1, central_point: new UV(6432, 2040), length: 6000, width: 3500);\nRoom room_2 = new Room(name: \"Apartment 2\", unit: unit_1, central_point: new UV(13282, 2040), length: 7300, width: 3500);\nRoom room_3 = new Room(name: \"Apartment 5\", unit: unit_1, central_point: new UV(13282, 18040), length: 7300, width: 3500);\nRoom room_4 = new Room(name: \"Stairwell 2 third floor\", unit: unit_1, central_point: new UV(6432, 18040), length: 6000, width: 3500);\nRoom room_5 = new Room(name: \"Apartment 7\", unit: unit_1, central_point: new UV(13282, 34040), length: 7300, width: 3500);\nRoom room_6 = new Room(name: \"Stairwell 3 third floor\", unit: unit_1, central_point: new UV(6432, 34040), length: 6000, width: 3500);\nUtils.CreateDoorOnMidpointForRoom(room: room_1, direction: \"west\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_4, direction: \"west\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_6, direction: \"west\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_1, direction: \"east\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_4, direction: \"east\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_6, direction: \"east\", set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=182.0|y coordinate=40.0|length=2800.0|width=36000.0]\n[Block 2|x coordinate=2982.0|y coordinate=1440.0|length=14200.0|width=2600.0]\n[Block 3|x coordinate=2982.0|y coordinate=17440.0|length=14200.0|width=2600.0]\n[Block 4|x coordinate=2982.0|y coordinate=33440.0|length=14200.0|width=2600.0]\n[Block 5|x coordinate=8582.0|y coordinate=40.0|length=8600.0|width=1400.0]\n[Block 6|x coordinate=8582.0|y coordinate=16040.0|length=8600.0|width=1400.0]\n[Block 7|x coordinate=8582.0|y coordinate=32040.0|length=8600.0|width=1400.0]\n[Block 8|x coordinate=2982.0|y coordinate=40.0|length=1400.0|width=1400.0]\n[Block 9|x coordinate=2982.0|y coordinate=16040.0|length=1400.0|width=1400.0]\n[Block 10|x coordinate=2982.0|y coordinate=32040.0|length=1400.0|width=1400.0]\nUNIT:\n[Planning Unit 1|x coordinate=182.0|y coordinate=40.0|length=17000.0|width=36000.0]\nROOM:\n[Stairwell 1 third floor|x coordinate=3432.0|y coordinate=290.0|length=6000.0|width=3500.0]\n[Apartment 2|x coordinate=9632.0|y coordinate=290.0|length=7300.0|width=3500.0]\n[Apartment 5|x coordinate=9632.0|y coordinate=16290.0|length=7300.0|width=3500.0]\n[Stairwell 2 third floor|x coordinate=3432.0|y coordinate=16290.0|length=6000.0|width=3500.0]\n[Apartment 7|x coordinate=9632.0|y coordinate=32290.0|length=7300.0|width=3500.0]\n[Stairwell 3 third floor|x coordinate=3432.0|y coordinate=32290.0|length=6000.0|width=3500.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL78_floor03.pdf",
+    "source_description": "MBL78, source 2025_BIMfundamentals/model_69.ifc. Level Third floor, source elevation 7.8 metres. The corresponding figure-only PDF is MBL78_floor03.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 1.15742e-14 degrees and then subtracts rotated origin (10.679477, 3.775508) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 10 inferred rectangular block envelopes, 1 planning units and 6 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 6 source doors are represented by 6 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "37uVX96sjA49$dJZ9SAOUY",
+        "host": "Stairwell 1 third floor",
+        "host_variable": "room_1",
+        "side": "west",
+        "source_anchor_mm": [
+          3277.0,
+          2040.0
+        ],
+        "source_width_mm": 890,
+        "source_height_mm": 2225,
+        "intended_centre_along_wall_mm": 2040.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "37uVX96sjA49$dJZ9SAOSt",
+        "host": "Stairwell 2 third floor",
+        "host_variable": "room_4",
+        "side": "west",
+        "source_anchor_mm": [
+          3277.0,
+          18040.0
+        ],
+        "source_width_mm": 890,
+        "source_height_mm": 2225,
+        "intended_centre_along_wall_mm": 18040.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "37uVX96sjA49$dJZ9SAORH",
+        "host": "Stairwell 3 third floor",
+        "host_variable": "room_6",
+        "side": "west",
+        "source_anchor_mm": [
+          3277.0,
+          34040.0
+        ],
+        "source_width_mm": 890,
+        "source_height_mm": 2225,
+        "intended_centre_along_wall_mm": 34040.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "18HJnarQn6ru$tGmC2YIEP",
+        "host": "Stairwell 1 third floor",
+        "host_variable": "room_1",
+        "side": "east",
+        "source_anchor_mm": [
+          9477.0,
+          2040.0
+        ],
+        "source_width_mm": 1050,
+        "source_height_mm": 2430,
+        "intended_centre_along_wall_mm": 2040.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "18HJnarQn6ru$tGmC2YIG_",
+        "host": "Stairwell 2 third floor",
+        "host_variable": "room_4",
+        "side": "east",
+        "source_anchor_mm": [
+          9477.0,
+          18040.0
+        ],
+        "source_width_mm": 1050,
+        "source_height_mm": 2430,
+        "intended_centre_along_wall_mm": 18040.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 6",
+        "source_ifc_guid": "18HJnarQn6ru$tGmC2YIJV",
+        "host": "Stairwell 3 third floor",
+        "host_variable": "room_6",
+        "side": "east",
+        "source_anchor_mm": [
+          9477.0,
+          34040.0
+        ],
+        "source_width_mm": 1050,
+        "source_height_mm": 2430,
+        "intended_centre_along_wall_mm": 34040.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": []
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "id": "MBL205_floor01",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 24000 mm east-west by 39000 mm north-south with its southwest corner at (5543.7, 5421.9) mm. Planning Unit 1 groups Block 1. Admin Department belongs to Planning Unit 1. It measures 8400 mm east-west by 3700 mm north-south with its centre at (10619.6, 41802) mm. StairRoom belongs to Planning Unit 1. It measures 4320 mm east-west by 3745 mm north-south with its centre at (17534.6, 41779.5) mm. HR Department belongs to Planning Unit 1. It measures 8320 mm east-west by 3700 mm north-south with its centre at (24454.6, 41802) mm. Reciption belongs to Planning Unit 1. It measures 4700 mm east-west by 5520 mm north-south with its centre at (17529.6, 36827) mm. Toilet belongs to Planning Unit 1. It measures 4700 mm east-west by 2080 mm north-south with its centre at (17529.6, 8512) mm. Design Room belongs to Planning Unit 1. It measures 1982.5 mm east-west by 23790 mm north-south with its centre at (16435.18, 21802) mm. Place an 810 mm door on the south wall of Design Room with its centre 586.2 mm from the west end. Place an 810 mm door on the south wall of StairRoom with its centre 2154.98 mm from the west end. Place an 810 mm door on the west wall of Reciption with its centre 1465 mm from the south end. Place an 810 mm door on the east wall of Reciption with its centre 1460 mm from the south end. Place an 810 mm door on the east wall of Admin Department with its centre 700 mm from the south end. Place an 810 mm door on the west wall of HR Department with its centre 700 mm from the south end. Place an 810 mm door on the north wall of Toilet with its centre 3949.98 mm from the west end. Place an 810 mm door on the south wall of Toilet with its centre 1719.98 mm from the west end. Place an 810 mm door on the south wall of Toilet with its centre 2984.98 mm from the west end. Place an 810 mm door on the south wall of Reciption with its centre 2349.98 mm from the west end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(5543.7, 5421.9), length: 24000, width: 39000);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1 });\nRoom room_1 = new Room(name: \"Admin Department\", unit: unit_1, central_point: new UV(10619.6, 41802), length: 8400, width: 3700);\nRoom room_2 = new Room(name: \"StairRoom\", unit: unit_1, central_point: new UV(17534.6, 41779.5), length: 4320, width: 3745);\nRoom room_3 = new Room(name: \"HR Department\", unit: unit_1, central_point: new UV(24454.6, 41802), length: 8320, width: 3700);\nRoom room_4 = new Room(name: \"Reciption\", unit: unit_1, central_point: new UV(17529.6, 36827), length: 4700, width: 5520);\nRoom room_5 = new Room(name: \"Toilet\", unit: unit_1, central_point: new UV(17529.6, 8512), length: 4700, width: 2080);\nRoom room_6 = new Room(name: \"Design Room\", unit: unit_1, central_point: new UV(16435.18, 21802), length: 1982.5, width: 23790);\nUtils.CreateDoorForRoom(room: room_6, direction: \"south\", alignment: \"west\", offset: 10, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"south\", alignment: \"west\", offset: 1578.78, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_4, direction: \"west\", alignment: \"south\", offset: 888.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_4, direction: \"east\", alignment: \"south\", offset: 883.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"east\", alignment: \"south\", offset: 123.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_3, direction: \"west\", alignment: \"south\", offset: 123.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"north\", alignment: \"west\", offset: 3373.78, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"south\", alignment: \"west\", offset: 1143.78, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"south\", alignment: \"west\", offset: 2408.78, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_4, direction: \"south\", alignment: \"west\", offset: 1773.78, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=5543.7|y coordinate=5421.9|length=24000.0|width=39000.0]\nUNIT:\n[Planning Unit 1|x coordinate=5543.7|y coordinate=5421.9|length=24000.0|width=39000.0]\nROOM:\n[Admin Department|x coordinate=6419.6|y coordinate=39952.0|length=8400.0|width=3700.0]\n[StairRoom|x coordinate=15374.599999999999|y coordinate=39907.0|length=4320.0|width=3745.0]\n[HR Department|x coordinate=20294.6|y coordinate=39952.0|length=8320.0|width=3700.0]\n[Reciption|x coordinate=15179.599999999999|y coordinate=34067.0|length=4700.0|width=5520.0]\n[Toilet|x coordinate=15179.599999999999|y coordinate=7472.0|length=4700.0|width=2080.0]\n[Design Room|x coordinate=15443.93|y coordinate=9907.0|length=1982.5|width=23790.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL205_floor01.pdf",
+    "source_description": "MBL205, source 2025_BIMfundamentals/model_196.ifc. Level EG, source elevation 0 metres. The corresponding figure-only PDF is MBL205_floor01.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 4.38598e-14 degrees and then subtracts rotated origin (-19.043636, -33.048847) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 1 inferred rectangular block envelopes, 1 planning units and 6 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 10 source doors are represented by 10 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 10 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "3zYCwP1Gv3mvmIwjFQgSg5",
+        "host": "Design Room",
+        "host_variable": "room_6",
+        "side": "south",
+        "source_anchor_mm": [
+          15879.58,
+          9823.5
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 16030.130000000001,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "3zYCwP1Gv3mvmIwjFQgJsF",
+        "host": "StairRoom",
+        "host_variable": "room_2",
+        "side": "south",
+        "source_anchor_mm": [
+          17529.58,
+          39823.5
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 17529.58,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "3EEXJMtH10TAxgGRRZ_neS",
+        "host": "Reciption",
+        "host_variable": "room_4",
+        "side": "west",
+        "source_anchor_mm": [
+          14949.08,
+          35532.0
+        ],
+        "source_width_mm": 1800,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 35532.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "3EEXJMtH10TAxgGRRZ_nnJ",
+        "host": "Reciption",
+        "host_variable": "room_4",
+        "side": "east",
+        "source_anchor_mm": [
+          20110.08,
+          35527.0
+        ],
+        "source_width_mm": 1800,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 35527.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "0Wehjnf5DCbh6F5XL5ofdM",
+        "host": "Admin Department",
+        "host_variable": "room_1",
+        "side": "east",
+        "source_anchor_mm": [
+          15008.08,
+          40652.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 40652.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 6",
+        "source_ifc_guid": "0Wehjnf5DCbh6F5XL5ofbe",
+        "host": "HR Department",
+        "host_variable": "room_3",
+        "side": "west",
+        "source_anchor_mm": [
+          20051.08,
+          40652.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 40652.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 7",
+        "source_ifc_guid": "1bz_gEN9f2uf4jvNKEt6sS",
+        "host": "Toilet",
+        "host_variable": "room_5",
+        "side": "north",
+        "source_anchor_mm": [
+          19129.58,
+          9823.5
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 19129.58,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 8",
+        "source_ifc_guid": "2EruoNRZH9NePkTeNREu2L",
+        "host": "Toilet",
+        "host_variable": "room_5",
+        "side": "south",
+        "source_anchor_mm": [
+          16899.58,
+          7468.5
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 16899.58,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 9",
+        "source_ifc_guid": "2EruoNRZH9NePkTeNREuE7",
+        "host": "Toilet",
+        "host_variable": "room_5",
+        "side": "south",
+        "source_anchor_mm": [
+          18164.58,
+          7468.5
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 18164.58,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 10",
+        "source_ifc_guid": "1pkn8NzdbDHABE85IhDU4I",
+        "host": "Reciption",
+        "host_variable": "room_4",
+        "side": "south",
+        "source_anchor_mm": [
+          17529.58,
+          33780.5
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 17529.58,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": []
+  }
+}

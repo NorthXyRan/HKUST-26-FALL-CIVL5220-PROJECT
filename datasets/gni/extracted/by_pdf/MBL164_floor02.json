@@ -1,0 +1,225 @@
+{
+  "id": "MBL164_floor02",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 3777.78 mm east-west by 29655.56 mm north-south with its southwest corner at (19389.03, 4544.44) mm. Block 2 measures 17944.44 mm east-west by 3966.67 mm north-south with its southwest corner at (1444.58, 30233.33) mm. Block 3 measures 16811.11 mm east-west by 3777.78 mm north-south with its southwest corner at (2577.92, 15311.11) mm. Block 4 measures 1888.89 mm east-west by 11144.44 mm north-south with its southwest corner at (2200.14, 19088.89) mm. Block 5 measures 1322.22 mm east-west by 4155.56 mm north-south with its southwest corner at (21844.58, 388.89) mm. Block 6 measures 1322.22 mm east-west by 3777.78 mm north-south with its southwest corner at (2766.81, 11533.33) mm. Block 7 measures 566.67 mm east-west by 3777.78 mm north-south with its southwest corner at (1633.47, 26455.56) mm. Planning Unit 1 groups Block 1, Block 2, Block 3, Block 4, Block 5, Block 6, Block 7. Chefbüro belongs to Planning Unit 1. It measures 9520 mm east-west by 3400 mm north-south with its centre at (14662.5, 32200) mm. Lager belongs to Planning Unit 1. It measures 5670 mm east-west by 3400 mm north-south with its centre at (6817.5, 32200) mm. Gang belongs to Planning Unit 1. It measures 15440 mm east-west by 1200 mm north-south with its centre at (11702.5, 16100) mm. Priv. Büro belongs to Planning Unit 1. It measures 2920 mm east-west by 2120 mm north-south with its centre at (11442.5, 17840) mm. Priv. Büro 2 belongs to Planning Unit 1. It measures 2920 mm east-west by 2120 mm north-south with its centre at (14442.5, 17840) mm. Priv. Büro 3 belongs to Planning Unit 1. It measures 3440 mm east-west by 2120 mm north-south with its centre at (17702.5, 17840) mm. Grossraumbüro belongs to Planning Unit 1. It measures 3400 mm east-west by 28220 mm north-south with its centre at (21202.5, 19790) mm. Priv. Büro 4 belongs to Planning Unit 1. It measures 2920 mm east-west by 2120 mm north-south with its centre at (8442.5, 17840) mm. Priv. Büro 5 belongs to Planning Unit 1. It measures 2920 mm east-west by 2120 mm north-south with its centre at (5442.5, 17840) mm. Treppenhaus belongs to Planning Unit 1. It measures 960 mm east-west by 4930 mm north-south with its centre at (19982.5, 2965) mm. WC belongs to Planning Unit 1. It measures 1000 mm east-west by 3780 mm north-south with its centre at (22402.5, 2390) mm. Lounge belongs to Planning Unit 1. It measures 1444.62 mm east-west by 18336.9 mm north-south with its centre at (3180.19, 24731.55) mm. Place an 810 mm door on the north wall of Block 5 with its centre 557.92 mm from the west end. Place an 810 mm door on the south wall of Grossraumbüro with its centre 1700 mm from the west end. Place an 810 mm door on the south wall of Priv. Büro 4 with its centre 2377.5 mm from the west end. Place an 810 mm door on the south wall of Priv. Büro 5 with its centre 2377.5 mm from the west end. Place an 810 mm door on the south wall of Priv. Büro with its centre 2377.5 mm from the west end. Place an 810 mm door on the south wall of Priv. Büro 2 with its centre 2377.5 mm from the west end. Place an 810 mm door on the south wall of Priv. Büro 3 with its centre 2897.5 mm from the west end. Place an 810 mm door on the west wall of Lager with its centre 842.5 mm from the south end. Place an 810 mm door on the west wall of Gang with its centre 600 mm from the south end. Place an 810 mm door on the west wall of Block 1 with its centre 28713.06 mm from the south end. Place an 810 mm door on the west wall of Block 1 with its centre 11555.56 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(19389.03, 4544.44), length: 3777.78, width: 29655.56);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(1444.58, 30233.33), length: 17944.44, width: 3966.67);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(2577.92, 15311.11), length: 16811.11, width: 3777.78);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(2200.14, 19088.89), length: 1888.89, width: 11144.44);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(21844.58, 388.89), length: 1322.22, width: 4155.56);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(2766.81, 11533.33), length: 1322.22, width: 3777.78);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(1633.47, 26455.56), length: 566.67, width: 3777.78);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1, module_2, module_3, module_4, module_5, module_6, module_7 });\nRoom room_1 = new Room(name: \"Chefb\\u00fcro\", unit: unit_1, central_point: new UV(14662.5, 32200), length: 9520, width: 3400);\nRoom room_2 = new Room(name: \"Lager\", unit: unit_1, central_point: new UV(6817.5, 32200), length: 5670, width: 3400);\nRoom room_3 = new Room(name: \"Gang\", unit: unit_1, central_point: new UV(11702.5, 16100), length: 15440, width: 1200);\nRoom room_4 = new Room(name: \"Priv. B\\u00fcro\", unit: unit_1, central_point: new UV(11442.5, 17840), length: 2920, width: 2120);\nRoom room_5 = new Room(name: \"Priv. B\\u00fcro 2\", unit: unit_1, central_point: new UV(14442.5, 17840), length: 2920, width: 2120);\nRoom room_6 = new Room(name: \"Priv. B\\u00fcro 3\", unit: unit_1, central_point: new UV(17702.5, 17840), length: 3440, width: 2120);\nRoom room_7 = new Room(name: \"Grossraumb\\u00fcro\", unit: unit_1, central_point: new UV(21202.5, 19790), length: 3400, width: 28220);\nRoom room_8 = new Room(name: \"Priv. B\\u00fcro 4\", unit: unit_1, central_point: new UV(8442.5, 17840), length: 2920, width: 2120);\nRoom room_9 = new Room(name: \"Priv. B\\u00fcro 5\", unit: unit_1, central_point: new UV(5442.5, 17840), length: 2920, width: 2120);\nRoom room_10 = new Room(name: \"Treppenhaus\", unit: unit_1, central_point: new UV(19982.5, 2965), length: 960, width: 4930);\nRoom room_11 = new Room(name: \"WC\", unit: unit_1, central_point: new UV(22402.5, 2390), length: 1000, width: 3780);\nRoom room_12 = new Room(name: \"Lounge\", unit: unit_1, central_point: new UV(3180.19, 24731.55), length: 1444.62, width: 18336.9);\nUtils.CreateDoorForModule(module: module_5, direction: \"north\", alignment: \"east\", offset: 184.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_7, direction: \"south\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_8, direction: \"south\", alignment: \"west\", offset: 1801.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_9, direction: \"south\", alignment: \"west\", offset: 1801.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_4, direction: \"south\", alignment: \"west\", offset: 1801.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"south\", alignment: \"west\", offset: 1801.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_6, direction: \"south\", alignment: \"west\", offset: 2321.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"west\", alignment: \"south\", offset: 266.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_3, direction: \"west\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"west\", alignment: \"south\", offset: 28133.06, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"west\", alignment: \"south\", offset: 10975.56, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=19389.03|y coordinate=4544.44|length=3777.78|width=29655.56]\n[Block 2|x coordinate=1444.58|y coordinate=30233.33|length=17944.44|width=3966.67]\n[Block 3|x coordinate=2577.92|y coordinate=15311.11|length=16811.11|width=3777.78]\n[Block 4|x coordinate=2200.14|y coordinate=19088.89|length=1888.89|width=11144.44]\n[Block 5|x coordinate=21844.58|y coordinate=388.89|length=1322.22|width=4155.56]\n[Block 6|x coordinate=2766.81|y coordinate=11533.33|length=1322.22|width=3777.78]\n[Block 7|x coordinate=1633.47|y coordinate=26455.56|length=566.67|width=3777.78]\nUNIT:\n[Planning Unit 1|x coordinate=1444.58|y coordinate=388.89|length=21722.229999999996|width=33811.11]\nROOM:\n[Chefbüro|x coordinate=9902.5|y coordinate=30500.0|length=9520.0|width=3400.0]\n[Lager|x coordinate=3982.5|y coordinate=30500.0|length=5670.0|width=3400.0]\n[Gang|x coordinate=3982.5|y coordinate=15500.0|length=15440.0|width=1200.0]\n[Priv. Büro|x coordinate=9982.5|y coordinate=16780.0|length=2920.0|width=2120.0]\n[Priv. Büro 2|x coordinate=12982.5|y coordinate=16780.0|length=2920.0|width=2120.0]\n[Priv. Büro 3|x coordinate=15982.5|y coordinate=16780.0|length=3440.0|width=2120.0]\n[Grossraumbüro|x coordinate=19502.5|y coordinate=5680.0|length=3400.0|width=28220.0]\n[Priv. Büro 4|x coordinate=6982.5|y coordinate=16780.0|length=2920.0|width=2120.0]\n[Priv. Büro 5|x coordinate=3982.5|y coordinate=16780.0|length=2920.0|width=2120.0]\n[Treppenhaus|x coordinate=19502.5|y coordinate=500.0|length=960.0|width=4930.0]\n[WC|x coordinate=21902.5|y coordinate=500.0|length=1000.0|width=3780.0]\n[Lounge|x coordinate=2457.88|y coordinate=15563.099999999999|length=1444.62|width=18336.9]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL164_floor02.pdf",
+    "source_description": "MBL164, source 2025_BIMfundamentals/model_155.ifc. Level Ebene 1, source elevation 4.8 metres. The corresponding figure-only PDF is MBL164_floor02.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 1.07781e-14 degrees and then subtracts rotated origin (22.176093, 9.123028) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 7 inferred rectangular block envelopes, 1 planning units and 12 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 11 source doors are represented by 11 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "1kPdn8KCDFzAegLiKyZX4e",
+        "host": "Block 5",
+        "host_variable": "module_5",
+        "side": "north",
+        "source_anchor_mm": [
+          22402.5,
+          4350.0
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 22402.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "1kPdn8KCDFzAegLiKyZX4f",
+        "host": "Grossraumbüro",
+        "host_variable": "room_7",
+        "side": "south",
+        "source_anchor_mm": [
+          21202.5,
+          5635.12
+        ],
+        "source_width_mm": 1050,
+        "source_height_mm": 2430,
+        "intended_centre_along_wall_mm": 21202.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "2SZd74_KvCmBr0EPewilgb",
+        "host": "Priv. Büro 4",
+        "host_variable": "room_8",
+        "side": "south",
+        "source_anchor_mm": [
+          9360.0,
+          16757.5
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 9360.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "2SZd74_KvCmBr0EPewilgc",
+        "host": "Priv. Büro 5",
+        "host_variable": "room_9",
+        "side": "south",
+        "source_anchor_mm": [
+          6360.0,
+          16757.5
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 6360.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "2SZd74_KvCmBr0EPewilga",
+        "host": "Priv. Büro",
+        "host_variable": "room_4",
+        "side": "south",
+        "source_anchor_mm": [
+          12360.0,
+          16757.5
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 12360.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 6",
+        "source_ifc_guid": "2SZd74_KvCmBr0EPewilgZ",
+        "host": "Priv. Büro 2",
+        "host_variable": "room_5",
+        "side": "south",
+        "source_anchor_mm": [
+          15360.0,
+          16757.5
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 15360.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 7",
+        "source_ifc_guid": "2SZd74_KvCmBr0EPewilgY",
+        "host": "Priv. Büro 3",
+        "host_variable": "room_6",
+        "side": "south",
+        "source_anchor_mm": [
+          18880.0,
+          16757.5
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 18880.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 8",
+        "source_ifc_guid": "2SZd74_KvCmBr0EPewilgX",
+        "host": "Lager",
+        "host_variable": "room_2",
+        "side": "west",
+        "source_anchor_mm": [
+          3960.0,
+          31342.5
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 31342.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 9",
+        "source_ifc_guid": "2SZd74_KvCmBr0EPewilgl",
+        "host": "Gang",
+        "host_variable": "room_3",
+        "side": "west",
+        "source_anchor_mm": [
+          3960.0,
+          16100.0
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 16100.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 10",
+        "source_ifc_guid": "2SZd74_KvCmBr0EPewilgW",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "west",
+        "source_anchor_mm": [
+          19445.0,
+          33257.5
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 33257.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 11",
+        "source_ifc_guid": "2SZd74_KvCmBr0EPewilgk",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "west",
+        "source_anchor_mm": [
+          19445.0,
+          16100.0
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 16100.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [],
+    "name_changes": [
+      {
+        "variable": "room_5",
+        "source_name": "Priv. Büro",
+        "text2mbl_name": "Priv. Büro 2"
+      },
+      {
+        "variable": "room_6",
+        "source_name": "Priv. Büro",
+        "text2mbl_name": "Priv. Büro 3"
+      },
+      {
+        "variable": "room_8",
+        "source_name": "Priv. Büro",
+        "text2mbl_name": "Priv. Büro 4"
+      },
+      {
+        "variable": "room_9",
+        "source_name": "Priv. Büro",
+        "text2mbl_name": "Priv. Büro 5"
+      }
+    ],
+    "previous_coordinate_discrepancy": {
+      "UNIT": {
+        "max_listed_difference_mm": 413.46
+      }
+    },
+    "source_unit_coordinates": "[Planning Unit 1|x coordinate=1066.81|y coordinate=200|length=22135.69|width=34000]"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "MBL22_floor05",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 8300.25 mm east-west by 5065 mm north-south with its southwest corner at (10917.85, 178.1) mm. Block 2 measures 7764.75 mm east-west by 2409.75 mm north-south with its southwest corner at (3153.1, 178.1) mm. Block 3 measures 7764.75 mm east-west by 1405.75 mm north-south with its southwest corner at (3153.1, 3837.35) mm. Block 4 measures 1517.25 mm east-west by 1249.5 mm north-south with its southwest corner at (3153.1, 2587.85) mm. Block 5 measures 8211 mm east-west by 5065 mm north-south with its southwest corner at (11007.1, 29178.1) mm. Block 6 measures 7854 mm east-west by 1963.5 mm north-south with its southwest corner at (3153.1, 29178.1) mm. Block 7 measures 7854 mm east-west by 1941.25 mm north-south with its southwest corner at (3153.1, 32301.85) mm. Block 8 measures 1517.25 mm east-west by 1160.25 mm north-south with its southwest corner at (3153.1, 31141.6) mm. Planning Unit 1 groups Block 1, Block 2, Block 3, Block 4. Planning Unit 2 groups Block 5, Block 6, Block 7, Block 8. Office 4 belongs to Planning Unit 2. It measures 6000 mm east-west by 4710 mm north-south with its centre at (16040.6, 31710.6) mm. Office 5 belongs to Planning Unit 1. It measures 6000 mm east-west by 4710 mm north-south with its centre at (16040.6, 2710.6) mm. Place an 810 mm door on the west wall of Office 4 with its centre 3205.01 mm from the south end. Place an 810 mm door on the west wall of Office 5 with its centre 1355.01 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(10917.85, 178.1), length: 8300.25, width: 5065);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(3153.1, 178.1), length: 7764.75, width: 2409.75);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(3153.1, 3837.35), length: 7764.75, width: 1405.75);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(3153.1, 2587.85), length: 1517.25, width: 1249.5);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(11007.1, 29178.1), length: 8211, width: 5065);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(3153.1, 29178.1), length: 7854, width: 1963.5);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(3153.1, 32301.85), length: 7854, width: 1941.25);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(3153.1, 31141.6), length: 1517.25, width: 1160.25);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1, module_2, module_3, module_4 });\nUnit unit_2 = new Unit(name: \"Planning Unit 2\", modules: new List<Module> { module_5, module_6, module_7, module_8 });\nRoom room_1 = new Room(name: \"Office 4\", unit: unit_2, central_point: new UV(16040.6, 31710.6), length: 6000, width: 4710);\nRoom room_2 = new Room(name: \"Office 5\", unit: unit_1, central_point: new UV(16040.6, 2710.6), length: 6000, width: 4710);\nUtils.CreateDoorForRoom(room: room_1, direction: \"west\", alignment: \"south\", offset: 2628.81, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"west\", alignment: \"south\", offset: 778.81, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=10917.85|y coordinate=178.1|length=8300.25|width=5065.0]\n[Block 2|x coordinate=3153.1|y coordinate=178.1|length=7764.75|width=2409.75]\n[Block 3|x coordinate=3153.1|y coordinate=3837.35|length=7764.75|width=1405.75]\n[Block 4|x coordinate=3153.1|y coordinate=2587.85|length=1517.25|width=1249.5]\n[Block 5|x coordinate=11007.1|y coordinate=29178.1|length=8211.0|width=5065.0]\n[Block 6|x coordinate=3153.1|y coordinate=29178.1|length=7854.0|width=1963.5]\n[Block 7|x coordinate=3153.1|y coordinate=32301.85|length=7854.0|width=1941.25]\n[Block 8|x coordinate=3153.1|y coordinate=31141.6|length=1517.25|width=1160.25]\nUNIT:\n[Planning Unit 1|x coordinate=3153.1|y coordinate=178.1|length=16064.999999999998|width=5065.0]\n[Planning Unit 2|x coordinate=3153.1|y coordinate=29178.1|length=16064.999999999998|width=5065.0]\nROOM:\n[Office 4|x coordinate=13040.6|y coordinate=29355.6|length=6000.0|width=4710.0]\n[Office 5|x coordinate=13040.6|y coordinate=355.5999999999999|length=6000.0|width=4710.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL22_floor05.pdf",
+    "source_description": "MBL22, source 2025_BIMfundamentals/model_13.ifc. Level Level 4, source elevation 17.2 metres. The corresponding figure-only PDF is MBL22_floor05.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by -1.07965e-15 degrees and then subtracts rotated origin (-9.089696, -6.426426) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 8 inferred rectangular block envelopes, 2 planning units and 2 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 2 source doors are represented by 2 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "2ounyE9HfBUwQx51r3JHPt",
+        "host": "Office 4",
+        "host_variable": "room_1",
+        "side": "west",
+        "source_anchor_mm": [
+          12956.61,
+          32560.61
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 32560.61,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "2ounyE9HfBUwQx51r3JHTN",
+        "host": "Office 5",
+        "host_variable": "room_2",
+        "side": "west",
+        "source_anchor_mm": [
+          12956.61,
+          1710.61
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 1710.61,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": []
+  }
+}

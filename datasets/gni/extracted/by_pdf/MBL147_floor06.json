@@ -1,0 +1,71 @@
+{
+  "id": "MBL147_floor06",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 14820.97 mm east-west by 2914.24 mm north-south with its southwest corner at (5595.76, 1583.26) mm. Block 2 measures 3695 mm east-west by 14985.28 mm north-south with its southwest corner at (1730.28, 1525) mm. Block 3 measures 3695 mm east-west by 14985.28 mm north-south with its southwest corner at (1730.28, 23489.72) mm. Block 4 measures 1026.39 mm east-west by 6979.44 mm north-south with its southwest corner at (4398.89, 16510.28) mm. Block 5 measures 615.83 mm east-west by 1847.5 mm north-south with its southwest corner at (3783.06, 16510.28) mm. Block 6 measures 615.83 mm east-west by 1847.5 mm north-south with its southwest corner at (3783.06, 21642.22) mm. Block 7 measures 14904.24 mm east-west by 2914.24 mm north-south with its southwest corner at (5595.76, 35583.26) mm. Planning Unit 1 groups Block 1. Planning Unit 2 groups Block 2, Block 3, Block 4, Block 5, Block 6. Planning Unit 3 groups Block 7. Restaurant's Kitchen belongs to Planning Unit 2. It measures 1595 mm east-west by 6000 mm north-south with its centre at (3052.5, 26500) mm. WC Men belongs to Planning Unit 2. It measures 2075 mm east-west by 2640 mm north-south with its centre at (2812.5, 14980) mm. WC Women belongs to Planning Unit 2. It measures 2075 mm east-west by 2640 mm north-south with its centre at (2812.5, 11980) mm. Restaurant's Indoor Seating Area belongs to Planning Unit 2. It measures 2640 mm east-west by 8725 mm north-south with its centre at (3575, 33862.5) mm. Restaurant's Indoor Seating Area 2 belongs to Planning Unit 2. It measures 2640 mm east-west by 8725 mm north-south with its centre at (3575, 6137.5) mm. Restaurant's Outdoor Seating Area belongs to Planning Unit 1. It measures 14775 mm east-west by 3000 mm north-south with its centre at (13112.5, 3000) mm. Restaurant's Outdoor Seating Area 2 belongs to Planning Unit 3. It measures 14775 mm east-west by 3000 mm north-south with its centre at (13112.5, 37000) mm. Place an 810 mm door on the east wall of Block 2 with its centre 1475 mm from the south end. Place an 810 mm door on the east wall of Block 3 with its centre 13510.28 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(5595.76, 1583.26), length: 14820.97, width: 2914.24);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(1730.28, 1525), length: 3695, width: 14985.28);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(1730.28, 23489.72), length: 3695, width: 14985.28);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(4398.89, 16510.28), length: 1026.39, width: 6979.44);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(3783.06, 16510.28), length: 615.83, width: 1847.5);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(3783.06, 21642.22), length: 615.83, width: 1847.5);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(5595.76, 35583.26), length: 14904.24, width: 2914.24);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1 });\nUnit unit_2 = new Unit(name: \"Planning Unit 2\", modules: new List<Module> { module_2, module_3, module_4, module_5, module_6 });\nUnit unit_3 = new Unit(name: \"Planning Unit 3\", modules: new List<Module> { module_7 });\nRoom room_1 = new Room(name: \"Restaurant's Kitchen\", unit: unit_2, central_point: new UV(3052.5, 26500), length: 1595, width: 6000);\nRoom room_2 = new Room(name: \"WC Men\", unit: unit_2, central_point: new UV(2812.5, 14980), length: 2075, width: 2640);\nRoom room_3 = new Room(name: \"WC Women\", unit: unit_2, central_point: new UV(2812.5, 11980), length: 2075, width: 2640);\nRoom room_4 = new Room(name: \"Restaurant's Indoor Seating Area\", unit: unit_2, central_point: new UV(3575, 33862.5), length: 2640, width: 8725);\nRoom room_5 = new Room(name: \"Restaurant's Indoor Seating Area 2\", unit: unit_2, central_point: new UV(3575, 6137.5), length: 2640, width: 8725);\nRoom room_6 = new Room(name: \"Restaurant's Outdoor Seating Area\", unit: unit_1, central_point: new UV(13112.5, 3000), length: 14775, width: 3000);\nRoom room_7 = new Room(name: \"Restaurant's Outdoor Seating Area 2\", unit: unit_3, central_point: new UV(13112.5, 37000), length: 14775, width: 3000);\nUtils.CreateDoorForModule(module: module_2, direction: \"east\", alignment: \"south\", offset: 895, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_3, direction: \"east\", alignment: \"south\", offset: 12930.28, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=5595.76|y coordinate=1583.26|length=14820.97|width=2914.24]\n[Block 2|x coordinate=1730.28|y coordinate=1525.0|length=3695.0|width=14985.28]\n[Block 3|x coordinate=1730.28|y coordinate=23489.72|length=3695.0|width=14985.28]\n[Block 4|x coordinate=4398.89|y coordinate=16510.28|length=1026.39|width=6979.44]\n[Block 5|x coordinate=3783.06|y coordinate=16510.28|length=615.83|width=1847.5]\n[Block 6|x coordinate=3783.06|y coordinate=21642.22|length=615.83|width=1847.5]\n[Block 7|x coordinate=5595.76|y coordinate=35583.26|length=14904.24|width=2914.24]\nUNIT:\n[Planning Unit 1|x coordinate=5595.76|y coordinate=1583.26|length=14820.97|width=2914.24]\n[Planning Unit 2|x coordinate=1730.28|y coordinate=1525.0|length=3695.000000000001|width=36950.0]\n[Planning Unit 3|x coordinate=5595.76|y coordinate=35583.26|length=14904.24|width=2914.239999999998]\nROOM:\n[Restaurant's Kitchen|x coordinate=2255.0|y coordinate=23500.0|length=1595.0|width=6000.0]\n[WC Men|x coordinate=1775.0|y coordinate=13660.0|length=2075.0|width=2640.0]\n[WC Women|x coordinate=1775.0|y coordinate=10660.0|length=2075.0|width=2640.0]\n[Restaurant's Indoor Seating Area|x coordinate=2255.0|y coordinate=29500.0|length=2640.0|width=8725.0]\n[Restaurant's Indoor Seating Area 2|x coordinate=2255.0|y coordinate=1775.0|length=2640.0|width=8725.0]\n[Restaurant's Outdoor Seating Area|x coordinate=5725.0|y coordinate=1500.0|length=14775.0|width=3000.0]\n[Restaurant's Outdoor Seating Area 2|x coordinate=5725.0|y coordinate=35500.0|length=14775.0|width=3000.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL147_floor06.pdf",
+    "source_description": "MBL147, source 2025_BIMfundamentals/model_138.ifc. Level 05 Fourth Floor Cafe & Restaurant, source elevation 16.4 metres. The corresponding figure-only PDF is MBL147_floor06.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by -1.60687e-14 degrees and then subtracts rotated origin (-12.982864, -18.044244) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 7 inferred rectangular block envelopes, 3 planning units and 7 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 2 source doors are represented by 2 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with very detailed surface projections simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "1XHMPQfCT40R5Tv_9qbUUx",
+        "host": "Block 2",
+        "host_variable": "module_2",
+        "side": "east",
+        "source_anchor_mm": [
+          5405.0,
+          3000.0
+        ],
+        "source_width_mm": 1650,
+        "source_height_mm": 2425,
+        "intended_centre_along_wall_mm": 3000.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "1XHMPQfCT40R5Tv_9qbUKn",
+        "host": "Block 3",
+        "host_variable": "module_3",
+        "side": "east",
+        "source_anchor_mm": [
+          5405.0,
+          37000.0
+        ],
+        "source_width_mm": 1650,
+        "source_height_mm": 2425,
+        "intended_centre_along_wall_mm": 37000.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [],
+    "name_changes": [
+      {
+        "variable": "room_5",
+        "source_name": "Restaurant's Indoor Seating Area",
+        "text2mbl_name": "Restaurant's Indoor Seating Area 2"
+      },
+      {
+        "variable": "room_7",
+        "source_name": "Restaurant's Outdoor Seating Area",
+        "text2mbl_name": "Restaurant's Outdoor Seating Area 2"
+      }
+    ],
+    "previous_coordinate_discrepancy": {
+      "UNIT": {
+        "max_listed_difference_mm": 280.0
+      }
+    },
+    "source_unit_coordinates": "[Planning Unit 1|x coordinate=5512.5|y coordinate=1500|length=14987.5|width=3000]\n[Planning Unit 2|x coordinate=1525|y coordinate=1525|length=3975|width=36950]\n[Planning Unit 3|x coordinate=5512.5|y coordinate=35500|length=14987.5|width=3000]"
+  }
+}

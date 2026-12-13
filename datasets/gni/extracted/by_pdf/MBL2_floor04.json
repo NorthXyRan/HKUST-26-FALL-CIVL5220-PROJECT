@@ -1,0 +1,145 @@
+{
+  "id": "MBL2_floor04",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 5258.37 mm east-west by 16714.1 mm north-south with its southwest corner at (6007.5, 793) mm. Block 2 measures 4976.67 mm east-west by 16714.1 mm north-south with its southwest corner at (15397.44, 793) mm. Block 3 measures 2347.49 mm east-west by 9765.54 mm north-south with its southwest corner at (13049.96, 793) mm. Block 4 measures 4131.58 mm east-west by 5352.27 mm north-south with its southwest corner at (11265.87, 12154.83) mm. Block 5 measures 1784.09 mm east-west by 5352.27 mm north-south with its southwest corner at (11265.87, 793) mm. Planning Unit 1 groups Block 1, Block 2, Block 3, Block 4, Block 5. QUIET ROOMS belongs to Planning Unit 1. It measures 2160 mm east-west by 3440 mm north-south with its centre at (7073.6, 15813.3) mm. TOILETS belongs to Planning Unit 1. It measures 2000 mm east-west by 1040 mm north-south with its centre at (14299.4, 9858.6) mm. TOILETS 2 belongs to Planning Unit 1. It measures 2000 mm east-west by 1600 mm north-south with its centre at (14299.6, 8135.7) mm. STAIRS belongs to Planning Unit 1. It measures 1360 mm east-west by 5760 mm north-south with its centre at (12302.4, 9170.4) mm. QUIET ROOMS 2 belongs to Planning Unit 1. It measures 4640 mm east-west by 3440 mm north-south with its centre at (10766.1, 15815) mm. QUIET ROOMS 3 belongs to Planning Unit 1. It measures 2080 mm east-west by 3440 mm north-south with its centre at (19302.3, 15821.9) mm. QUIET ROOMS 4 belongs to Planning Unit 1. It measures 4640 mm east-west by 3440 mm north-south with its centre at (15668.3, 15818.5) mm. HALLWAY belongs to Planning Unit 1. It measures 4160 mm east-west by 1680 mm north-south with its centre at (13451.2, 13006.9) mm. LEARNING HALL belongs to Planning Unit 1. It measures 14347.99 mm east-west by 5400.65 mm north-south with its centre at (13170.8, 3480.03) mm. Place an 810 mm door on the south wall of QUIET ROOMS 3 with its centre 612.63 mm from the west end. Place an 810 mm door on the south wall of QUIET ROOMS 4 with its centre 3778.57 mm from the west end. Place an 810 mm door on the south wall of QUIET ROOMS with its centre 1559.17 mm from the west end. Place an 810 mm door on the south wall of QUIET ROOMS 2 with its centre 766.67 mm from the west end. Place an 810 mm door on the west wall of Block 2 with its centre 9057.15 mm from the south end. Place an 810 mm door on the west wall of Block 2 with its centre 7420.31 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(6007.5, 793), length: 5258.37, width: 16714.1);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(15397.44, 793), length: 4976.67, width: 16714.1);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(13049.96, 793), length: 2347.49, width: 9765.54);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(11265.87, 12154.83), length: 4131.58, width: 5352.27);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(11265.87, 793), length: 1784.09, width: 5352.27);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1, module_2, module_3, module_4, module_5 });\nRoom room_1 = new Room(name: \"QUIET ROOMS\", unit: unit_1, central_point: new UV(7073.6, 15813.3), length: 2160, width: 3440);\nRoom room_2 = new Room(name: \"TOILETS\", unit: unit_1, central_point: new UV(14299.4, 9858.6), length: 2000, width: 1040);\nRoom room_3 = new Room(name: \"TOILETS 2\", unit: unit_1, central_point: new UV(14299.6, 8135.7), length: 2000, width: 1600);\nRoom room_4 = new Room(name: \"STAIRS\", unit: unit_1, central_point: new UV(12302.4, 9170.4), length: 1360, width: 5760);\nRoom room_5 = new Room(name: \"QUIET ROOMS 2\", unit: unit_1, central_point: new UV(10766.1, 15815), length: 4640, width: 3440);\nRoom room_6 = new Room(name: \"QUIET ROOMS 3\", unit: unit_1, central_point: new UV(19302.3, 15821.9), length: 2080, width: 3440);\nRoom room_7 = new Room(name: \"QUIET ROOMS 4\", unit: unit_1, central_point: new UV(15668.3, 15818.5), length: 4640, width: 3440);\nRoom room_8 = new Room(name: \"HALLWAY\", unit: unit_1, central_point: new UV(13451.2, 13006.9), length: 4160, width: 1680);\nRoom room_9 = new Room(name: \"LEARNING HALL\", unit: unit_1, central_point: new UV(13170.8, 3480.03), length: 14347.99, width: 5400.65);\nUtils.CreateDoorForRoom(room: room_6, direction: \"south\", alignment: \"west\", offset: 36.43, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_7, direction: \"south\", alignment: \"west\", offset: 3202.37, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"south\", alignment: \"west\", offset: 982.97, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"south\", alignment: \"west\", offset: 190.47, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_2, direction: \"west\", alignment: \"south\", offset: 8477.15, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_2, direction: \"west\", alignment: \"south\", offset: 6840.31, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=6007.5|y coordinate=793.0|length=5258.37|width=16714.1]\n[Block 2|x coordinate=15397.44|y coordinate=793.0|length=4976.67|width=16714.1]\n[Block 3|x coordinate=13049.96|y coordinate=793.0|length=2347.49|width=9765.54]\n[Block 4|x coordinate=11265.87|y coordinate=12154.83|length=4131.58|width=5352.27]\n[Block 5|x coordinate=11265.87|y coordinate=793.0|length=1784.09|width=5352.27]\nUNIT:\n[Planning Unit 1|x coordinate=6007.5|y coordinate=793.0|length=14366.61|width=16714.1]\nROOM:\n[QUIET ROOMS|x coordinate=5993.6|y coordinate=14093.3|length=2160.0|width=3440.0]\n[TOILETS|x coordinate=13299.4|y coordinate=9338.6|length=2000.0|width=1040.0]\n[TOILETS 2|x coordinate=13299.6|y coordinate=7335.7|length=2000.0|width=1600.0]\n[STAIRS|x coordinate=11622.4|y coordinate=6290.4|length=1360.0|width=5760.0]\n[QUIET ROOMS 2|x coordinate=8446.1|y coordinate=14095.0|length=4640.0|width=3440.0]\n[QUIET ROOMS 3|x coordinate=18262.3|y coordinate=14101.9|length=2080.0|width=3440.0]\n[QUIET ROOMS 4|x coordinate=13348.3|y coordinate=14098.5|length=4640.0|width=3440.0]\n[HALLWAY|x coordinate=11371.2|y coordinate=12166.9|length=4160.0|width=1680.0]\n[LEARNING HALL|x coordinate=5996.804999999999|y coordinate=779.7050000000004|length=14347.99|width=5400.65]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL2_floor04.pdf",
+    "source_description": "MBL2, source 2026_BIMprojects/model_2_arc.ifc. Level 2. Geschoss, source elevation 6 metres. The corresponding figure-only PDF is MBL2_floor04.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 22.6451 degrees and then subtracts rotated origin (64.755355, -7.779909) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 5 inferred rectangular block envelopes, 1 planning units and 9 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 6 source doors are represented by 6 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "0Wx7MwPO0FJekAxpqYAS0x",
+        "host": "QUIET ROOMS 3",
+        "host_variable": "room_6",
+        "side": "south",
+        "source_anchor_mm": [
+          18874.93,
+          14007.38
+        ],
+        "source_width_mm": 1010,
+        "source_height_mm": 2010,
+        "intended_centre_along_wall_mm": 18874.93,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "29M3qYomVmIedzXlbpS$MH",
+        "host": "QUIET ROOMS 4",
+        "host_variable": "room_7",
+        "side": "south",
+        "source_anchor_mm": [
+          17126.87,
+          14006.15
+        ],
+        "source_width_mm": 1010,
+        "source_height_mm": 2010,
+        "intended_centre_along_wall_mm": 17126.87,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "1yCzK39BZpHO$ytYqA0_vW",
+        "host": "QUIET ROOMS",
+        "host_variable": "room_1",
+        "side": "south",
+        "source_anchor_mm": [
+          7552.77,
+          13999.42
+        ],
+        "source_width_mm": 1010,
+        "source_height_mm": 2010,
+        "intended_centre_along_wall_mm": 7552.77,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "3fkhEtFX2ZIQ_Rc47l9fp5",
+        "host": "QUIET ROOMS 2",
+        "host_variable": "room_5",
+        "side": "south",
+        "source_anchor_mm": [
+          9212.77,
+          14000.59
+        ],
+        "source_width_mm": 1010,
+        "source_height_mm": 2010,
+        "intended_centre_along_wall_mm": 9212.77,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "1bFWhysKJTIu62i6YZC3Ke",
+        "host": "Block 2",
+        "host_variable": "module_2",
+        "side": "west",
+        "source_anchor_mm": [
+          15499.04,
+          9850.15
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2010,
+        "intended_centre_along_wall_mm": 9850.15,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 6",
+        "source_ifc_guid": "2cH85yFdLIIfldb8GwFTuP",
+        "host": "Block 2",
+        "host_variable": "module_2",
+        "side": "west",
+        "source_anchor_mm": [
+          15500.2,
+          8213.31
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2010,
+        "intended_centre_along_wall_mm": 8213.31,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [],
+    "name_changes": [
+      {
+        "variable": "room_3",
+        "source_name": "TOILETS",
+        "text2mbl_name": "TOILETS 2"
+      },
+      {
+        "variable": "room_5",
+        "source_name": "QUIET ROOMS",
+        "text2mbl_name": "QUIET ROOMS 2"
+      },
+      {
+        "variable": "room_6",
+        "source_name": "QUIET ROOMS",
+        "text2mbl_name": "QUIET ROOMS 3"
+      },
+      {
+        "variable": "room_7",
+        "source_name": "QUIET ROOMS",
+        "text2mbl_name": "QUIET ROOMS 4"
+      }
+    ],
+    "previous_coordinate_discrepancy": {
+      "UNIT": {
+        "max_listed_difference_mm": 187.8
+      }
+    },
+    "source_unit_coordinates": "[Planning Unit 1|x coordinate=5913.6|y coordinate=699.1|length=14511.8|width=16901.9]"
+  }
+}
