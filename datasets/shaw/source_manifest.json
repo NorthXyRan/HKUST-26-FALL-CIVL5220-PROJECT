@@ -1,0 +1,57 @@
+{
+  "dataset": "shaw",
+  "title": "HKUST Shaw BIM models",
+  "origin": "Native project files supplied by the user",
+  "sources": [
+    {
+      "file": "raw_models/HKUST-SHAW-BKC-AR.rvt",
+      "format": "RVT",
+      "bytes": 174653440,
+      "sha256": "bce44c9a31b46bea8562d63d90daabc32b61631bcb839e8d63fa250ddd3596f8",
+      "revit_version_in_file": 2020,
+      "role": "architectural floor-plan source"
+    },
+    {
+      "file": "raw_models/HKUST-SHAW-BKC-HA.rvt",
+      "format": "RVT",
+      "bytes": 157749248,
+      "sha256": "cb13f5df77d7fe38f0277a7ce4dc8a78aef93f598b68f9921602bd636a5274b6",
+      "revit_version_in_file": 2020
+    },
+    {
+      "file": "raw_models/HKUST-SHAW-BKC-IN.rvt",
+      "format": "RVT",
+      "bytes": 166379520,
+      "sha256": "503a1d56a37713e0cb5a732e6c4ec7db70d4bcc32fbcbcd4035c24872e7a4fb9",
+      "revit_version_in_file": 2020
+    },
+    {
+      "file": "raw_models/HKUST-SHAW-BKC-LS.rvt",
+      "format": "RVT",
+      "bytes": 30281728,
+      "sha256": "d88913cbd04e53aaff812df07b7fae17ecffed9de4a7e97b214c7168946d4ab6",
+      "revit_version_in_file": 2020
+    },
+    {
+      "file": "raw_models/HKUST-SHAW-BKC-MASTER.nwd",
+      "format": "NWD",
+      "bytes": 134148316,
+      "sha256": "130cba12249690110f284f2e2469f09e538d42f73035d0373eb0f1514e4ac2d9",
+      "role": "master coordination model"
+    },
+    {
+      "file": "raw_models/HKUST-SHAW-BKC-ME.rvt",
+      "format": "RVT",
+      "bytes": 336572416,
+      "sha256": "868f1ca007595fccaef099f13d089c03fdd15a1bae93d17889e4d917856676b3",
+      "revit_version_in_file": 2020
+    },
+    {
+      "file": "raw_models/HKUST-SHAW-BKC-ST.rvt",
+      "format": "RVT",
+      "bytes": 38129664,
+      "sha256": "0164c3ecdd1a2b3aeb3f73f70b92699cff56d5a4437b1949ed437526e1bdfebe",
+      "revit_version_in_file": 2020
+    }
+  ]
+}

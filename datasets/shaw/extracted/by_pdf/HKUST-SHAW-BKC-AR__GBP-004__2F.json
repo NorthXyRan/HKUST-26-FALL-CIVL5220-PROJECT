@@ -1,0 +1,1108 @@
+{
+  "id": "HKUST-SHAW-BKC-AR__GBP-004__2F",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 14750 mm east-west by 1250 mm north-south with its southwest corner at (34000, 0) mm. Block 2 measures 14500 mm east-west by 3500 mm north-south with its southwest corner at (25000, 1250) mm. Block 3 measures 1500 mm east-west by 4500 mm north-south with its southwest corner at (23500, 1750) mm. Block 4 measures 15500 mm east-west by 7000 mm north-south with its southwest corner at (39500, 1750) mm. Block 5 measures 3500 mm east-west by 1500 mm north-south with its southwest corner at (55000, 2500) mm. Block 6 measures 1000 mm east-west by 13250 mm north-south with its southwest corner at (22500, 2750) mm. Block 7 measures 1500 mm east-west by 40750 mm north-south with its southwest corner at (21000, 3250) mm. Block 8 measures 2250 mm east-west by 15500 mm north-south with its southwest corner at (18750, 4000) mm. Block 9 measures 4250 mm east-west by 4750 mm north-south with its southwest corner at (14500, 6000) mm. Block 10 measures 5500 mm east-west by 4750 mm north-south with its southwest corner at (33750, 6250) mm. Block 11 measures 10750 mm east-west by 1250 mm north-south with its southwest corner at (39250, 8750) mm. Block 12 measures 7750 mm east-west by 750 mm north-south with its southwest corner at (62000, 8750) mm. Block 13 measures 4750 mm east-west by 3000 mm north-south with its southwest corner at (9250, 9000) mm. Block 14 measures 3250 mm east-west by 2750 mm north-south with its southwest corner at (30000, 9000) mm. Block 15 measures 8750 mm east-west by 7750 mm north-south with its southwest corner at (62250, 9500) mm. Block 16 measures 9000 mm east-west by 3250 mm north-south with its southwest corner at (53250, 10250) mm. Block 17 measures 6000 mm east-west by 1500 mm north-south with its southwest corner at (6000, 12000) mm. Block 18 measures 3250 mm east-west by 3500 mm north-south with its southwest corner at (71000, 12250) mm. Block 19 measures 5000 mm east-west by 5000 mm north-south with its southwest corner at (4500, 13500) mm. Block 20 measures 2000 mm east-west by 3750 mm north-south with its southwest corner at (16750, 15000) mm. Block 21 measures 6000 mm east-west by 22250 mm north-south with its southwest corner at (71000, 15750) mm. Block 22 measures 5250 mm east-west by 1500 mm north-south with its southwest corner at (56500, 18000) mm. Block 23 measures 5000 mm east-west by 1750 mm north-south with its southwest corner at (11750, 18250) mm. Block 24 measures 1000 mm east-west by 15750 mm north-south with its southwest corner at (54000, 18250) mm. Block 25 measures 5000 mm east-west by 19750 mm north-south with its southwest corner at (1500, 18500) mm. Block 26 measures 5500 mm east-west by 11250 mm north-south with its southwest corner at (58000, 20500) mm. Block 27 measures 2250 mm east-west by 12250 mm north-south with its southwest corner at (77000, 20750) mm. Block 28 measures 5250 mm east-west by 9500 mm north-south with its southwest corner at (13750, 21250) mm. Block 29 measures 750 mm east-west by 7000 mm north-south with its southwest corner at (63500, 22500) mm. Block 30 measures 1500 mm east-west by 11250 mm north-south with its southwest corner at (0, 22750) mm. Block 31 measures 1500 mm east-west by 4000 mm north-south with its southwest corner at (56500, 24000) mm. Block 32 measures 2250 mm east-west by 4000 mm north-south with its southwest corner at (14500, 30750) mm. Block 33 measures 3000 mm east-west by 2250 mm north-south with its southwest corner at (56500, 31750) mm. Block 34 measures 1750 mm east-west by 6750 mm north-south with its southwest corner at (60250, 33250) mm. Block 35 measures 9000 mm east-west by 8500 mm north-south with its southwest corner at (6500, 34750) mm. Block 36 measures 9000 mm east-west by 8500 mm north-south with its southwest corner at (62000, 34750) mm. Block 37 measures 5500 mm east-west by 4750 mm north-south with its southwest corner at (15500, 37000) mm. Block 38 measures 3500 mm east-west by 3250 mm north-south with its southwest corner at (71000, 38000) mm. Block 39 measures 2750 mm east-west by 4000 mm north-south with its southwest corner at (3750, 38250) mm. Block 40 measures 5250 mm east-west by 1500 mm north-south with its southwest corner at (48750, 38500) mm. Block 41 measures 7500 mm east-west by 7250 mm north-south with its southwest corner at (25750, 39750) mm. Block 42 measures 3000 mm east-west by 6000 mm north-south with its southwest corner at (36250, 41000) mm. Block 43 measures 2750 mm east-west by 5750 mm north-south with its southwest corner at (22500, 41250) mm. Block 44 measures 7750 mm east-west by 1250 mm north-south with its southwest corner at (39750, 42000) mm. Block 45 measures 5750 mm east-west by 2000 mm north-south with its southwest corner at (6500, 43250) mm. Block 46 measures 10750 mm east-west by 3750 mm north-south with its southwest corner at (39750, 43250) mm. Block 47 measures 4000 mm east-west by 1500 mm north-south with its southwest corner at (59000, 43250) mm. Block 48 measures 5000 mm east-west by 1500 mm north-south with its southwest corner at (65250, 43250) mm. Block 49 measures 10000 mm east-west by 3250 mm north-south with its southwest corner at (56500, 44750) mm. Block 50 measures 5750 mm east-west by 2750 mm north-south with its southwest corner at (9750, 45250) mm. Block 51 measures 6000 mm east-west by 1250 mm north-south with its southwest corner at (50500, 45750) mm. Block 52 measures 34500 mm east-west by 5750 mm north-south with its southwest corner at (22000, 47000) mm. Block 53 measures 7250 mm east-west by 2750 mm north-south with its southwest corner at (14750, 48000) mm. Block 54 measures 4750 mm east-west by 2250 mm north-south with its southwest corner at (56500, 48000) mm. Block 55 measures 4250 mm east-west by 1250 mm north-south with its southwest corner at (17750, 50750) mm. Block 56 measures 5000 mm east-west by 1250 mm north-south with its southwest corner at (24250, 52750) mm. Block 57 measures 19500 mm east-west by 2250 mm north-south with its southwest corner at (29250, 52750) mm. Block 58 measures 5500 mm east-west by 1000 mm north-south with its southwest corner at (33250, 55000) mm. Shaw 2F Planning Unit groups Block 1, Block 2, Block 3, Block 4, Block 5, Block 6, Block 7, Block 8, Block 9, Block 10, Block 11, Block 12, Block 13, Block 14, Block 15, Block 16, Block 17, Block 18, Block 19, Block 20, Block 21, Block 22, Block 23, Block 24, Block 25, Block 26, Block 27, Block 28, Block 29, Block 30, Block 31, Block 32, Block 33, Block 34, Block 35, Block 36, Block 37, Block 38, Block 39, Block 40, Block 41, Block 42, Block 43, Block 44, Block 45, Block 46, Block 47, Block 48, Block 49, Block 50, Block 51, Block 52, Block 53, Block 54, Block 55, Block 56, Block 57, Block 58. (R2-XX) Lecture Room 21A belongs to Shaw 2F Planning Unit. It measures 3430 mm east-west by 4305 mm north-south with its centre at (41465, 44152.5) mm. (R2-XX) Lecture Room 21B belongs to Shaw 2F Planning Unit. It measures 4024 mm east-west by 4410 mm north-south with its centre at (45455, 44205) mm. (R2-30) E.L.C. Room belongs to Shaw 2F Planning Unit. It measures 1892 mm east-west by 1225 mm north-south with its centre at (24304, 41862.5) mm. (R2-02) Male Lav. belongs to Shaw 2F Planning Unit. It measures 3000 mm east-west by 3552 mm north-south with its centre at (37750, 42776) mm. (R2-21) Lecture Room 27 belongs to Shaw 2F Planning Unit. It measures 7500 mm east-west by 6468 mm north-south with its centre at (29500, 42984) mm. (R2-04) Fireman Lift Lobby belongs to Shaw 2F Planning Unit. It measures 5210 mm east-west by 1470 mm north-south with its centre at (51355, 39265) mm. (R2-27) I.C.T. Room belongs to Shaw 2F Planning Unit. It measures 1749 mm east-west by 1750 mm north-south with its centre at (19255.5, 37875) mm. (R2-28) Fireman Lift Lobby belongs to Shaw 2F Planning Unit. It measures 1461 mm east-west by 7964 mm north-south with its centre at (21733.5, 37990) mm. (R2-26) E.L.V. Room belongs to Shaw 2F Planning Unit. It measures 1602 mm east-west by 1049 mm north-south with its centre at (15949, 34212.5) mm. (R2-05) Protected Lobby belongs to Shaw 2F Planning Unit. It measures 2975 mm east-west by 1819 mm north-south with its centre at (57987.5, 32692.5) mm. (R2-06) Projector Room belongs to Shaw 2F Planning Unit. It measures 1225 mm east-west by 4000 mm north-south with its centre at (57112.5, 26000) mm. (R2-XX) Lecture Room 25 belongs to Shaw 2F Planning Unit. It measures 5072 mm east-west by 9462 mm north-south with its centre at (16374, 25984) mm. (R2-07) Corridor belongs to Shaw 2F Planning Unit. It measures 1530 mm east-west by 9677 mm north-south with its centre at (58816, 26047.5) mm. (R2-08) Lecture Room 22 belongs to Shaw 2F Planning Unit. It measures 3551 mm east-west by 11208 mm north-south with its centre at (61682.5, 26146) mm. (R2-09) Protected Lobby belongs to Shaw 2F Planning Unit. It measures 3640 mm east-west by 980 mm north-south with its centre at (58320, 18980) mm. (R2-01) Auditorium Balcony belongs to Shaw 2F Planning Unit. It measures 1000 mm east-west by 15750 mm north-south with its centre at (54500, 26125) mm. (R2-XX) Lecture Room 24A belongs to Shaw 2F Planning Unit. It measures 3899 mm east-west by 1967 mm north-south with its centre at (18711.5, 17754.5) mm. (R2-18) Store Room belongs to Shaw 2F Planning Unit. It measures 697 mm east-west by 2057 mm north-south with its centre at (23151.5, 14971.5) mm. (R2-25) Protected Lobby belongs to Shaw 2F Planning Unit. It measures 1377 mm east-west by 19799 mm north-south with its centre at (21716.5, 23832.5) mm. (R2-XX) ST-3 belongs to Shaw 2F Planning Unit. It measures 1243 mm east-west by 640 mm north-south with its centre at (53871.5, 13163) mm. (R2-XX) Lecture Room 24B belongs to Shaw 2F Planning Unit. It measures 1890 mm east-west by 4199 mm north-south with its centre at (19725, 14634.5) mm. (R2-11) I.C.T. Room 2 belongs to Shaw 2F Planning Unit. It measures 1855 mm east-west by 1890 mm north-south with its centre at (54177.5, 11195) mm. (R2-14) Female Lav. belongs to Shaw 2F Planning Unit. It measures 5455 mm east-west by 3017 mm north-south with its centre at (36501.5, 9442.5) mm. (R2-XX) Lecture Room 23B belongs to Shaw 2F Planning Unit. It measures 3394 mm east-west by 2834 mm north-south with its centre at (47740, 8583) mm. (R2-13) Jan. belongs to Shaw 2F Planning Unit. It measures 1049 mm east-west by 1645 mm north-south with its centre at (35447.5, 7072.5) mm. (R2-15) A.T. belongs to Shaw 2F Planning Unit. It measures 1727 mm east-west by 1645 mm north-south with its centre at (38386.5, 7072.5) mm. (R2-XX) Lecture Room 23A belongs to Shaw 2F Planning Unit. It measures 2799 mm east-west by 4321 mm north-south with its centre at (40922.5, 7839.5) mm. (R2-XX) Lecture Room 23C belongs to Shaw 2F Planning Unit. It measures 3219 mm east-west by 4433 mm north-south with its centre at (44182.5, 7783.5) mm. Place an 810 mm door on the north wall of (R2-21) Lecture Room 27 with its centre 6889.37 mm from the west end. Place an 810 mm door on the west wall of (R2-25) Protected Lobby with its centre 5282.82 mm from the south end. Place an 810 mm door on the east wall of (R2-28) Fireman Lift Lobby with its centre 3326.23 mm from the south end. Place an 810 mm door on the east wall of (R2-25) Protected Lobby with its centre 1839.27 mm from the south end. Place an 810 mm door on the west wall of (R2-XX) Lecture Room 23C with its centre 742.65 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(34000, 0), length: 14750, width: 1250);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(25000, 1250), length: 14500, width: 3500);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(23500, 1750), length: 1500, width: 4500);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(39500, 1750), length: 15500, width: 7000);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(55000, 2500), length: 3500, width: 1500);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(22500, 2750), length: 1000, width: 13250);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(21000, 3250), length: 1500, width: 40750);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(18750, 4000), length: 2250, width: 15500);\nModule module_9 = new Module(name: \"Block 9\", point: new UV(14500, 6000), length: 4250, width: 4750);\nModule module_10 = new Module(name: \"Block 10\", point: new UV(33750, 6250), length: 5500, width: 4750);\nModule module_11 = new Module(name: \"Block 11\", point: new UV(39250, 8750), length: 10750, width: 1250);\nModule module_12 = new Module(name: \"Block 12\", point: new UV(62000, 8750), length: 7750, width: 750);\nModule module_13 = new Module(name: \"Block 13\", point: new UV(9250, 9000), length: 4750, width: 3000);\nModule module_14 = new Module(name: \"Block 14\", point: new UV(30000, 9000), length: 3250, width: 2750);\nModule module_15 = new Module(name: \"Block 15\", point: new UV(62250, 9500), length: 8750, width: 7750);\nModule module_16 = new Module(name: \"Block 16\", point: new UV(53250, 10250), length: 9000, width: 3250);\nModule module_17 = new Module(name: \"Block 17\", point: new UV(6000, 12000), length: 6000, width: 1500);\nModule module_18 = new Module(name: \"Block 18\", point: new UV(71000, 12250), length: 3250, width: 3500);\nModule module_19 = new Module(name: \"Block 19\", point: new UV(4500, 13500), length: 5000, width: 5000);\nModule module_20 = new Module(name: \"Block 20\", point: new UV(16750, 15000), length: 2000, width: 3750);\nModule module_21 = new Module(name: \"Block 21\", point: new UV(71000, 15750), length: 6000, width: 22250);\nModule module_22 = new Module(name: \"Block 22\", point: new UV(56500, 18000), length: 5250, width: 1500);\nModule module_23 = new Module(name: \"Block 23\", point: new UV(11750, 18250), length: 5000, width: 1750);\nModule module_24 = new Module(name: \"Block 24\", point: new UV(54000, 18250), length: 1000, width: 15750);\nModule module_25 = new Module(name: \"Block 25\", point: new UV(1500, 18500), length: 5000, width: 19750);\nModule module_26 = new Module(name: \"Block 26\", point: new UV(58000, 20500), length: 5500, width: 11250);\nModule module_27 = new Module(name: \"Block 27\", point: new UV(77000, 20750), length: 2250, width: 12250);\nModule module_28 = new Module(name: \"Block 28\", point: new UV(13750, 21250), length: 5250, width: 9500);\nModule module_29 = new Module(name: \"Block 29\", point: new UV(63500, 22500), length: 750, width: 7000);\nModule module_30 = new Module(name: \"Block 30\", point: new UV(0, 22750), length: 1500, width: 11250);\nModule module_31 = new Module(name: \"Block 31\", point: new UV(56500, 24000), length: 1500, width: 4000);\nModule module_32 = new Module(name: \"Block 32\", point: new UV(14500, 30750), length: 2250, width: 4000);\nModule module_33 = new Module(name: \"Block 33\", point: new UV(56500, 31750), length: 3000, width: 2250);\nModule module_34 = new Module(name: \"Block 34\", point: new UV(60250, 33250), length: 1750, width: 6750);\nModule module_35 = new Module(name: \"Block 35\", point: new UV(6500, 34750), length: 9000, width: 8500);\nModule module_36 = new Module(name: \"Block 36\", point: new UV(62000, 34750), length: 9000, width: 8500);\nModule module_37 = new Module(name: \"Block 37\", point: new UV(15500, 37000), length: 5500, width: 4750);\nModule module_38 = new Module(name: \"Block 38\", point: new UV(71000, 38000), length: 3500, width: 3250);\nModule module_39 = new Module(name: \"Block 39\", point: new UV(3750, 38250), length: 2750, width: 4000);\nModule module_40 = new Module(name: \"Block 40\", point: new UV(48750, 38500), length: 5250, width: 1500);\nModule module_41 = new Module(name: \"Block 41\", point: new UV(25750, 39750), length: 7500, width: 7250);\nModule module_42 = new Module(name: \"Block 42\", point: new UV(36250, 41000), length: 3000, width: 6000);\nModule module_43 = new Module(name: \"Block 43\", point: new UV(22500, 41250), length: 2750, width: 5750);\nModule module_44 = new Module(name: \"Block 44\", point: new UV(39750, 42000), length: 7750, width: 1250);\nModule module_45 = new Module(name: \"Block 45\", point: new UV(6500, 43250), length: 5750, width: 2000);\nModule module_46 = new Module(name: \"Block 46\", point: new UV(39750, 43250), length: 10750, width: 3750);\nModule module_47 = new Module(name: \"Block 47\", point: new UV(59000, 43250), length: 4000, width: 1500);\nModule module_48 = new Module(name: \"Block 48\", point: new UV(65250, 43250), length: 5000, width: 1500);\nModule module_49 = new Module(name: \"Block 49\", point: new UV(56500, 44750), length: 10000, width: 3250);\nModule module_50 = new Module(name: \"Block 50\", point: new UV(9750, 45250), length: 5750, width: 2750);\nModule module_51 = new Module(name: \"Block 51\", point: new UV(50500, 45750), length: 6000, width: 1250);\nModule module_52 = new Module(name: \"Block 52\", point: new UV(22000, 47000), length: 34500, width: 5750);\nModule module_53 = new Module(name: \"Block 53\", point: new UV(14750, 48000), length: 7250, width: 2750);\nModule module_54 = new Module(name: \"Block 54\", point: new UV(56500, 48000), length: 4750, width: 2250);\nModule module_55 = new Module(name: \"Block 55\", point: new UV(17750, 50750), length: 4250, width: 1250);\nModule module_56 = new Module(name: \"Block 56\", point: new UV(24250, 52750), length: 5000, width: 1250);\nModule module_57 = new Module(name: \"Block 57\", point: new UV(29250, 52750), length: 19500, width: 2250);\nModule module_58 = new Module(name: \"Block 58\", point: new UV(33250, 55000), length: 5500, width: 1000);\nUnit unit_1 = new Unit(name: \"Shaw 2F Planning Unit\", modules: new List<Module> { module_1, module_2, module_3, module_4, module_5, module_6, module_7, module_8, module_9, module_10, module_11, module_12, module_13, module_14, module_15, module_16, module_17, module_18, module_19, module_20, module_21, module_22, module_23, module_24, module_25, module_26, module_27, module_28, module_29, module_30, module_31, module_32, module_33, module_34, module_35, module_36, module_37, module_38, module_39, module_40, module_41, module_42, module_43, module_44, module_45, module_46, module_47, module_48, module_49, module_50, module_51, module_52, module_53, module_54, module_55, module_56, module_57, module_58 });\nRoom room_1 = new Room(name: \"(R2-XX) Lecture Room 21A\", unit: unit_1, central_point: new UV(41465, 44152.5), length: 3430, width: 4305);\nRoom room_2 = new Room(name: \"(R2-XX) Lecture Room 21B\", unit: unit_1, central_point: new UV(45455, 44205), length: 4024, width: 4410);\nRoom room_3 = new Room(name: \"(R2-30) E.L.C. Room\", unit: unit_1, central_point: new UV(24304, 41862.5), length: 1892, width: 1225);\nRoom room_4 = new Room(name: \"(R2-02) Male Lav.\", unit: unit_1, central_point: new UV(37750, 42776), length: 3000, width: 3552);\nRoom room_5 = new Room(name: \"(R2-21) Lecture Room 27\", unit: unit_1, central_point: new UV(29500, 42984), length: 7500, width: 6468);\nRoom room_6 = new Room(name: \"(R2-04) Fireman Lift Lobby\", unit: unit_1, central_point: new UV(51355, 39265), length: 5210, width: 1470);\nRoom room_7 = new Room(name: \"(R2-27) I.C.T. Room\", unit: unit_1, central_point: new UV(19255.5, 37875), length: 1749, width: 1750);\nRoom room_8 = new Room(name: \"(R2-28) Fireman Lift Lobby\", unit: unit_1, central_point: new UV(21733.5, 37990), length: 1461, width: 7964);\nRoom room_9 = new Room(name: \"(R2-26) E.L.V. Room\", unit: unit_1, central_point: new UV(15949, 34212.5), length: 1602, width: 1049);\nRoom room_10 = new Room(name: \"(R2-05) Protected Lobby\", unit: unit_1, central_point: new UV(57987.5, 32692.5), length: 2975, width: 1819);\nRoom room_11 = new Room(name: \"(R2-06) Projector Room\", unit: unit_1, central_point: new UV(57112.5, 26000), length: 1225, width: 4000);\nRoom room_12 = new Room(name: \"(R2-XX) Lecture Room 25\", unit: unit_1, central_point: new UV(16374, 25984), length: 5072, width: 9462);\nRoom room_13 = new Room(name: \"(R2-07) Corridor\", unit: unit_1, central_point: new UV(58816, 26047.5), length: 1530, width: 9677);\nRoom room_14 = new Room(name: \"(R2-08) Lecture Room 22\", unit: unit_1, central_point: new UV(61682.5, 26146), length: 3551, width: 11208);\nRoom room_15 = new Room(name: \"(R2-09) Protected Lobby\", unit: unit_1, central_point: new UV(58320, 18980), length: 3640, width: 980);\nRoom room_16 = new Room(name: \"(R2-01) Auditorium Balcony\", unit: unit_1, central_point: new UV(54500, 26125), length: 1000, width: 15750);\nRoom room_17 = new Room(name: \"(R2-XX) Lecture Room 24A\", unit: unit_1, central_point: new UV(18711.5, 17754.5), length: 3899, width: 1967);\nRoom room_18 = new Room(name: \"(R2-18) Store Room\", unit: unit_1, central_point: new UV(23151.5, 14971.5), length: 697, width: 2057);\nRoom room_19 = new Room(name: \"(R2-25) Protected Lobby\", unit: unit_1, central_point: new UV(21716.5, 23832.5), length: 1377, width: 19799);\nRoom room_20 = new Room(name: \"(R2-XX) ST-3\", unit: unit_1, central_point: new UV(53871.5, 13163), length: 1243, width: 640);\nRoom room_21 = new Room(name: \"(R2-XX) Lecture Room 24B\", unit: unit_1, central_point: new UV(19725, 14634.5), length: 1890, width: 4199);\nRoom room_22 = new Room(name: \"(R2-11) I.C.T. Room 2\", unit: unit_1, central_point: new UV(54177.5, 11195), length: 1855, width: 1890);\nRoom room_23 = new Room(name: \"(R2-14) Female Lav.\", unit: unit_1, central_point: new UV(36501.5, 9442.5), length: 5455, width: 3017);\nRoom room_24 = new Room(name: \"(R2-XX) Lecture Room 23B\", unit: unit_1, central_point: new UV(47740, 8583), length: 3394, width: 2834);\nRoom room_25 = new Room(name: \"(R2-13) Jan.\", unit: unit_1, central_point: new UV(35447.5, 7072.5), length: 1049, width: 1645);\nRoom room_26 = new Room(name: \"(R2-15) A.T.\", unit: unit_1, central_point: new UV(38386.5, 7072.5), length: 1727, width: 1645);\nRoom room_27 = new Room(name: \"(R2-XX) Lecture Room 23A\", unit: unit_1, central_point: new UV(40922.5, 7839.5), length: 2799, width: 4321);\nRoom room_28 = new Room(name: \"(R2-XX) Lecture Room 23C\", unit: unit_1, central_point: new UV(44182.5, 7783.5), length: 3219, width: 4433);\nUtils.CreateDoorForRoom(room: room_5, direction: \"north\", alignment: \"west\", offset: 6313.17, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_19, direction: \"west\", alignment: \"north\", offset: 13939.98, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_8, direction: \"east\", alignment: \"north\", offset: 4061.57, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_19, direction: \"east\", alignment: \"north\", offset: 17383.53, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_28, direction: \"west\", alignment: \"north\", offset: 3114.15, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=34000.0|y coordinate=0.0|length=14750.0|width=1250.0]\n[Block 2|x coordinate=25000.0|y coordinate=1250.0|length=14500.0|width=3500.0]\n[Block 3|x coordinate=23500.0|y coordinate=1750.0|length=1500.0|width=4500.0]\n[Block 4|x coordinate=39500.0|y coordinate=1750.0|length=15500.0|width=7000.0]\n[Block 5|x coordinate=55000.0|y coordinate=2500.0|length=3500.0|width=1500.0]\n[Block 6|x coordinate=22500.0|y coordinate=2750.0|length=1000.0|width=13250.0]\n[Block 7|x coordinate=21000.0|y coordinate=3250.0|length=1500.0|width=40750.0]\n[Block 8|x coordinate=18750.0|y coordinate=4000.0|length=2250.0|width=15500.0]\n[Block 9|x coordinate=14500.0|y coordinate=6000.0|length=4250.0|width=4750.0]\n[Block 10|x coordinate=33750.0|y coordinate=6250.0|length=5500.0|width=4750.0]\n[Block 11|x coordinate=39250.0|y coordinate=8750.0|length=10750.0|width=1250.0]\n[Block 12|x coordinate=62000.0|y coordinate=8750.0|length=7750.0|width=750.0]\n[Block 13|x coordinate=9250.0|y coordinate=9000.0|length=4750.0|width=3000.0]\n[Block 14|x coordinate=30000.0|y coordinate=9000.0|length=3250.0|width=2750.0]\n[Block 15|x coordinate=62250.0|y coordinate=9500.0|length=8750.0|width=7750.0]\n[Block 16|x coordinate=53250.0|y coordinate=10250.0|length=9000.0|width=3250.0]\n[Block 17|x coordinate=6000.0|y coordinate=12000.0|length=6000.0|width=1500.0]\n[Block 18|x coordinate=71000.0|y coordinate=12250.0|length=3250.0|width=3500.0]\n[Block 19|x coordinate=4500.0|y coordinate=13500.0|length=5000.0|width=5000.0]\n[Block 20|x coordinate=16750.0|y coordinate=15000.0|length=2000.0|width=3750.0]\n[Block 21|x coordinate=71000.0|y coordinate=15750.0|length=6000.0|width=22250.0]\n[Block 22|x coordinate=56500.0|y coordinate=18000.0|length=5250.0|width=1500.0]\n[Block 23|x coordinate=11750.0|y coordinate=18250.0|length=5000.0|width=1750.0]\n[Block 24|x coordinate=54000.0|y coordinate=18250.0|length=1000.0|width=15750.0]\n[Block 25|x coordinate=1500.0|y coordinate=18500.0|length=5000.0|width=19750.0]\n[Block 26|x coordinate=58000.0|y coordinate=20500.0|length=5500.0|width=11250.0]\n[Block 27|x coordinate=77000.0|y coordinate=20750.0|length=2250.0|width=12250.0]\n[Block 28|x coordinate=13750.0|y coordinate=21250.0|length=5250.0|width=9500.0]\n[Block 29|x coordinate=63500.0|y coordinate=22500.0|length=750.0|width=7000.0]\n[Block 30|x coordinate=0.0|y coordinate=22750.0|length=1500.0|width=11250.0]\n[Block 31|x coordinate=56500.0|y coordinate=24000.0|length=1500.0|width=4000.0]\n[Block 32|x coordinate=14500.0|y coordinate=30750.0|length=2250.0|width=4000.0]\n[Block 33|x coordinate=56500.0|y coordinate=31750.0|length=3000.0|width=2250.0]\n[Block 34|x coordinate=60250.0|y coordinate=33250.0|length=1750.0|width=6750.0]\n[Block 35|x coordinate=6500.0|y coordinate=34750.0|length=9000.0|width=8500.0]\n[Block 36|x coordinate=62000.0|y coordinate=34750.0|length=9000.0|width=8500.0]\n[Block 37|x coordinate=15500.0|y coordinate=37000.0|length=5500.0|width=4750.0]\n[Block 38|x coordinate=71000.0|y coordinate=38000.0|length=3500.0|width=3250.0]\n[Block 39|x coordinate=3750.0|y coordinate=38250.0|length=2750.0|width=4000.0]\n[Block 40|x coordinate=48750.0|y coordinate=38500.0|length=5250.0|width=1500.0]\n[Block 41|x coordinate=25750.0|y coordinate=39750.0|length=7500.0|width=7250.0]\n[Block 42|x coordinate=36250.0|y coordinate=41000.0|length=3000.0|width=6000.0]\n[Block 43|x coordinate=22500.0|y coordinate=41250.0|length=2750.0|width=5750.0]\n[Block 44|x coordinate=39750.0|y coordinate=42000.0|length=7750.0|width=1250.0]\n[Block 45|x coordinate=6500.0|y coordinate=43250.0|length=5750.0|width=2000.0]\n[Block 46|x coordinate=39750.0|y coordinate=43250.0|length=10750.0|width=3750.0]\n[Block 47|x coordinate=59000.0|y coordinate=43250.0|length=4000.0|width=1500.0]\n[Block 48|x coordinate=65250.0|y coordinate=43250.0|length=5000.0|width=1500.0]\n[Block 49|x coordinate=56500.0|y coordinate=44750.0|length=10000.0|width=3250.0]\n[Block 50|x coordinate=9750.0|y coordinate=45250.0|length=5750.0|width=2750.0]\n[Block 51|x coordinate=50500.0|y coordinate=45750.0|length=6000.0|width=1250.0]\n[Block 52|x coordinate=22000.0|y coordinate=47000.0|length=34500.0|width=5750.0]\n[Block 53|x coordinate=14750.0|y coordinate=48000.0|length=7250.0|width=2750.0]\n[Block 54|x coordinate=56500.0|y coordinate=48000.0|length=4750.0|width=2250.0]\n[Block 55|x coordinate=17750.0|y coordinate=50750.0|length=4250.0|width=1250.0]\n[Block 56|x coordinate=24250.0|y coordinate=52750.0|length=5000.0|width=1250.0]\n[Block 57|x coordinate=29250.0|y coordinate=52750.0|length=19500.0|width=2250.0]\n[Block 58|x coordinate=33250.0|y coordinate=55000.0|length=5500.0|width=1000.0]\nUNIT:\n[Shaw 2F Planning Unit|x coordinate=0.0|y coordinate=0.0|length=79250.0|width=56000.0]\nROOM:\n[(R2-XX) Lecture Room 21A|x coordinate=39750.0|y coordinate=42000.0|length=3430.0|width=4305.0]\n[(R2-XX) Lecture Room 21B|x coordinate=43443.0|y coordinate=42000.0|length=4024.0|width=4410.0]\n[(R2-30) E.L.C. Room|x coordinate=23358.0|y coordinate=41250.0|length=1892.0|width=1225.0]\n[(R2-02) Male Lav.|x coordinate=36250.0|y coordinate=41000.0|length=3000.0|width=3552.0]\n[(R2-21) Lecture Room 27|x coordinate=25750.0|y coordinate=39750.0|length=7500.0|width=6468.0]\n[(R2-04) Fireman Lift Lobby|x coordinate=48750.0|y coordinate=38530.0|length=5210.0|width=1470.0]\n[(R2-27) I.C.T. Room|x coordinate=18381.0|y coordinate=37000.0|length=1749.0|width=1750.0]\n[(R2-28) Fireman Lift Lobby|x coordinate=21003.0|y coordinate=34008.0|length=1461.0|width=7964.0]\n[(R2-26) E.L.V. Room|x coordinate=15148.0|y coordinate=33688.0|length=1602.0|width=1049.0]\n[(R2-05) Protected Lobby|x coordinate=56500.0|y coordinate=31783.0|length=2975.0|width=1819.0]\n[(R2-06) Projector Room|x coordinate=56500.0|y coordinate=24000.0|length=1225.0|width=4000.0]\n[(R2-XX) Lecture Room 25|x coordinate=13838.0|y coordinate=21253.0|length=5072.0|width=9462.0]\n[(R2-07) Corridor|x coordinate=58051.0|y coordinate=21209.0|length=1530.0|width=9677.0]\n[(R2-08) Lecture Room 22|x coordinate=59907.0|y coordinate=20542.0|length=3551.0|width=11208.0]\n[(R2-09) Protected Lobby|x coordinate=56500.0|y coordinate=18490.0|length=3640.0|width=980.0]\n[(R2-01) Auditorium Balcony|x coordinate=54000.0|y coordinate=18250.0|length=1000.0|width=15750.0]\n[(R2-XX) Lecture Room 24A|x coordinate=16762.0|y coordinate=16771.0|length=3899.0|width=1967.0]\n[(R2-18) Store Room|x coordinate=22803.0|y coordinate=13943.0|length=697.0|width=2057.0]\n[(R2-25) Protected Lobby|x coordinate=21028.0|y coordinate=13933.0|length=1377.0|width=19799.0]\n[(R2-XX) ST-3|x coordinate=53250.0|y coordinate=12843.0|length=1243.0|width=640.0]\n[(R2-XX) Lecture Room 24B|x coordinate=18780.0|y coordinate=12535.0|length=1890.0|width=4199.0]\n[(R2-11) I.C.T. Room 2|x coordinate=53250.0|y coordinate=10250.0|length=1855.0|width=1890.0]\n[(R2-14) Female Lav.|x coordinate=33774.0|y coordinate=7934.0|length=5455.0|width=3017.0]\n[(R2-XX) Lecture Room 23B|x coordinate=46043.0|y coordinate=7166.0|length=3394.0|width=2834.0]\n[(R2-13) Jan.|x coordinate=34923.0|y coordinate=6250.0|length=1049.0|width=1645.0]\n[(R2-15) A.T.|x coordinate=37523.0|y coordinate=6250.0|length=1727.0|width=1645.0]\n[(R2-XX) Lecture Room 23A|x coordinate=39523.0|y coordinate=5679.0|length=2799.0|width=4321.0]\n[(R2-XX) Lecture Room 23C|x coordinate=42573.0|y coordinate=5567.0|length=3219.0|width=4433.0]",
+  "source": {
+    "dataset": "shaw",
+    "pdf": "raw_pdfs/HKUST-SHAW-BKC-AR__GBP-004__2F.pdf",
+    "page": 1,
+    "sha256": "0655acdcc97a54f6fc87dbf68427549925c2609cbd5981771ed107fa0ddb8405",
+    "model": "raw_models/HKUST-SHAW-BKC-AR.rvt",
+    "revit_version": 2020,
+    "sheet_number": "1917/GBP/004",
+    "revit_sheet_id": 10327242,
+    "view_name": "GBP Layout Plan_2F",
+    "revit_view_id": 10461558,
+    "level": "2F",
+    "view_cut_elevation_m": 149.95
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "annotation_quality": "schematic",
+    "conversion_basis": "Rectangular approximation of native Revit floor surfaces and room zones. Room names and room geometry came from an offline IFC translation, and eligible opening centres came from translated host openings.",
+    "notes": [
+      "Module rectangles are analytical floor blocks, and the unit is the floor grouping.",
+      "The record omits detailed wall construction, curved boundaries, windows, and furnishings.",
+      "Room boundaries approximate named spaces. Represented door centres may be projected to the nearest supported room wall and use the Text2MBL 810 mm width."
+    ],
+    "source_floor_elevation_m": 148.0,
+    "drawing_axis_origin_mm": [
+      -6211,
+      -84977
+    ],
+    "source_pdf_frame": {
+      "origin_pt": [
+        485.073794,
+        429.520072
+      ],
+      "points_per_mm": 0.028346458,
+      "axis_right": [
+        0.9999999999999942,
+        -1.078461289716337e-07,
+        -0.0
+      ],
+      "axis_up": [
+        1.078461289716337e-07,
+        0.9999999999999942,
+        0.0
+      ]
+    },
+    "floor_surface_m2": 2220.45,
+    "floor_surface_coverage": 0.7542,
+    "native_slab_ids": [
+      745161,
+      747935,
+      747961,
+      747971,
+      747983,
+      747997,
+      748007,
+      748029,
+      748045,
+      748063,
+      748073,
+      748082,
+      748092,
+      748103,
+      748383,
+      749014,
+      749170,
+      749209,
+      749382,
+      749910,
+      750016,
+      750114,
+      750328,
+      750563,
+      751939,
+      983858,
+      989781,
+      7851934,
+      7853140,
+      8511193,
+      9439686,
+      9442227,
+      9442327,
+      10472258,
+      10472751
+    ],
+    "unrecovered_slab_ids": [],
+    "source_rooms": [
+      {
+        "name": "(R2-XX) Lecture Room 21A",
+        "source_name": "(R2-XX) Lecture Room 21A",
+        "revit_element_id": 9421479,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.886
+      },
+      {
+        "name": "(R2-XX) Lecture Room 21B",
+        "source_name": "(R2-XX) Lecture Room 21B",
+        "revit_element_id": 5969551,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.964
+      },
+      {
+        "name": "(R2-30) E.L.C. Room",
+        "source_name": "(R2-30) E.L.C. Room",
+        "revit_element_id": 4931274,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.48
+      },
+      {
+        "name": "(R2-02) Male Lav.",
+        "source_name": "(R2-02) Male Lav.",
+        "revit_element_id": 5969386,
+        "geometry_basis": "stored_solid_faces",
+        "represented_space_fraction": 0.58
+      },
+      {
+        "name": "(R2-21) Lecture Room 27",
+        "source_name": "(R2-21) Lecture Room 27",
+        "revit_element_id": 5968621,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.929
+      },
+      {
+        "name": "(R2-04) Fireman Lift Lobby",
+        "source_name": "(R2-04) Fireman Lift Lobby",
+        "revit_element_id": 5969965,
+        "geometry_basis": "stored_solid_faces",
+        "represented_space_fraction": 0.309
+      },
+      {
+        "name": "(R2-27) I.C.T. Room",
+        "source_name": "(R2-27) I.C.T. Room",
+        "revit_element_id": 4930705,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.497
+      },
+      {
+        "name": "(R2-28) Fireman Lift Lobby",
+        "source_name": "(R2-28) Fireman Lift Lobby",
+        "revit_element_id": 5980591,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.566
+      },
+      {
+        "name": "(R2-26) E.L.V. Room",
+        "source_name": "(R2-26) E.L.V. Room",
+        "revit_element_id": 4931346,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.38
+      },
+      {
+        "name": "(R2-05) Protected Lobby",
+        "source_name": "(R2-05) Protected Lobby",
+        "revit_element_id": 5971474,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.452
+      },
+      {
+        "name": "(R2-06) Projector Room",
+        "source_name": "(R2-06) Projector Room",
+        "revit_element_id": 5973122,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.898
+      },
+      {
+        "name": "(R2-XX) Lecture Room 25",
+        "source_name": "(R2-XX) Lecture Room 25",
+        "revit_element_id": 7398109,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.463
+      },
+      {
+        "name": "(R2-07) Corridor",
+        "source_name": "(R2-07) Corridor",
+        "revit_element_id": 5972085,
+        "geometry_basis": "stored_solid_faces",
+        "represented_space_fraction": 0.889
+      },
+      {
+        "name": "(R2-08) Lecture Room 22",
+        "source_name": "(R2-08) Lecture Room 22",
+        "revit_element_id": 5973285,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.6
+      },
+      {
+        "name": "(R2-09) Protected Lobby",
+        "source_name": "(R2-09) Protected Lobby",
+        "revit_element_id": 5975019,
+        "geometry_basis": "stored_solid_faces",
+        "represented_space_fraction": 0.295
+      },
+      {
+        "name": "(R2-01) Auditorium Balcony",
+        "source_name": "(R2-01) Auditorium Balcony",
+        "revit_element_id": 7863598,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.032
+      },
+      {
+        "name": "(R2-XX) Lecture Room 24A",
+        "source_name": "(R2-XX) Lecture Room 24A",
+        "revit_element_id": 5977391,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.296
+      },
+      {
+        "name": "(R2-18) Store Room",
+        "source_name": "(R2-18) Store Room",
+        "revit_element_id": 5980799,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.134
+      },
+      {
+        "name": "(R2-25) Protected Lobby",
+        "source_name": "(R2-25) Protected Lobby",
+        "revit_element_id": 5980355,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.425
+      },
+      {
+        "name": "(R2-XX) ST-3",
+        "source_name": "(R2-XX) ST-3",
+        "revit_element_id": 10755857,
+        "geometry_basis": "stored_solid_faces",
+        "represented_space_fraction": 0.014
+      },
+      {
+        "name": "(R2-XX) Lecture Room 24B",
+        "source_name": "(R2-XX) Lecture Room 24B",
+        "revit_element_id": 9421467,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.448
+      },
+      {
+        "name": "(R2-11) I.C.T. Room 2",
+        "source_name": "(R2-11) I.C.T. Room 2",
+        "revit_element_id": 4930717,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.446
+      },
+      {
+        "name": "(R2-14) Female Lav.",
+        "source_name": "(R2-14) Female Lav.",
+        "revit_element_id": 5975426,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.263
+      },
+      {
+        "name": "(R2-XX) Lecture Room 23B",
+        "source_name": "(R2-XX) Lecture Room 23B",
+        "revit_element_id": 9421473,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.71
+      },
+      {
+        "name": "(R2-13) Jan.",
+        "source_name": "(R2-13) Jan.",
+        "revit_element_id": 5976480,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.699
+      },
+      {
+        "name": "(R2-15) A.T.",
+        "source_name": "(R2-15) A.T.",
+        "revit_element_id": 5976032,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.666
+      },
+      {
+        "name": "(R2-XX) Lecture Room 23A",
+        "source_name": "(R2-XX) Lecture Room 23A",
+        "revit_element_id": 9421471,
+        "geometry_basis": "stored_solid",
+        "represented_space_fraction": 0.895
+      },
+      {
+        "name": "(R2-XX) Lecture Room 23C",
+        "source_name": "(R2-XX) Lecture Room 23C",
+        "revit_element_id": 5975252,
+        "geometry_basis": "record_box",
+        "represented_space_fraction": 0.951
+      }
+    ],
+    "unrepresented_source_rooms": [
+      {
+        "name": "(R2-XX) Hose Reel",
+        "revit_element_id": 10753662,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Pipe Duct",
+        "revit_element_id": 10753559,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Vent Duct",
+        "revit_element_id": 10754706,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Vent Duct",
+        "revit_element_id": 10754710,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Pipe Duct",
+        "revit_element_id": 10753484,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Air Duct",
+        "revit_element_id": 10755349,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Pipe Duct",
+        "revit_element_id": 10752231,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Pipe Duct",
+        "revit_element_id": 10753732,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Pipe Duct",
+        "revit_element_id": 10753911,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) RAD",
+        "revit_element_id": 10752424,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) RAD",
+        "revit_element_id": 10752428,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-10) ELV Duct 2",
+        "revit_element_id": 4931426,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Pipe Duct",
+        "revit_element_id": 10755205,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Air Duct",
+        "revit_element_id": 10752309,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Lift L1",
+        "revit_element_id": 10753571,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Vent Duct",
+        "revit_element_id": 10752420,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Lift L3",
+        "revit_element_id": 12002379,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Air Duct",
+        "revit_element_id": 10751953,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Air Duct",
+        "revit_element_id": 10753567,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) ST-1",
+        "revit_element_id": 10754528,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-22) Protected Lobby",
+        "revit_element_id": 9381044,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-16) Protected Lobby",
+        "revit_element_id": 5976484,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) ST-2",
+        "revit_element_id": 10776037,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Lift L2",
+        "revit_element_id": 10752699,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-XX) Air Duct",
+        "revit_element_id": 10753728,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      },
+      {
+        "name": "(R2-29) Store Room",
+        "revit_element_id": 5980795,
+        "reason": "No supported room rectangle fits the floor blocks and adjacent rooms."
+      }
+    ],
+    "source_doors": [
+      {
+        "revit_element_id": 507849,
+        "revit_host_wall_id": 500830,
+        "opening_width_mm": 1426.4,
+        "opening_height_mm": 2483.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          32639.37,
+          46158.99
+        ],
+        "status": "represented",
+        "host": "(R2-21) Lecture Room 27",
+        "side": "north",
+        "text2mbl_width_mm": 810.0,
+        "normal_shift_mm": 59.01
+      },
+      {
+        "revit_element_id": 508390,
+        "revit_host_wall_id": 501581,
+        "opening_width_mm": 1276.0,
+        "opening_height_mm": 2494.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          61647.96,
+          32225.22
+        ],
+        "status": "metadata_only",
+        "reason": "No retained rectangular room wall matches the source opening centre."
+      },
+      {
+        "revit_element_id": 508522,
+        "revit_host_wall_id": 502005,
+        "opening_width_mm": 1972.4,
+        "opening_height_mm": 2333.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          57372.31,
+          33974.61
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 509119,
+        "revit_host_wall_id": 503000,
+        "opening_width_mm": 1972.4,
+        "opening_height_mm": 2333.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          57368.42,
+          18143.35
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 510268,
+        "revit_host_wall_id": 410334,
+        "opening_width_mm": 1108.5,
+        "opening_height_mm": 2533.5,
+        "horizontal": false,
+        "source_anchor_mm": [
+          20797.63,
+          19215.82
+        ],
+        "status": "represented",
+        "host": "(R2-25) Protected Lobby",
+        "side": "west",
+        "text2mbl_width_mm": 810.0,
+        "normal_shift_mm": 230.37
+      },
+      {
+        "revit_element_id": 511082,
+        "revit_host_wall_id": 506571,
+        "opening_width_mm": 958.5,
+        "opening_height_mm": 2433.5,
+        "horizontal": false,
+        "source_anchor_mm": [
+          22647.63,
+          37334.23
+        ],
+        "status": "represented",
+        "host": "(R2-28) Fireman Lift Lobby",
+        "side": "east",
+        "text2mbl_width_mm": 810.0,
+        "normal_shift_mm": 183.63
+      },
+      {
+        "revit_element_id": 526627,
+        "revit_host_wall_id": 526444,
+        "opening_width_mm": 1711.5,
+        "opening_height_mm": 2433.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          58739.92,
+          30997.48
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 531157,
+        "revit_host_wall_id": 526300,
+        "opening_width_mm": 1972.4,
+        "opening_height_mm": 2725.0,
+        "horizontal": false,
+        "source_anchor_mm": [
+          60229.33,
+          33694.21
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 534693,
+        "revit_host_wall_id": 534520,
+        "opening_width_mm": 1130.5,
+        "opening_height_mm": 2494.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          38391.88,
+          5447.48
+        ],
+        "status": "metadata_only",
+        "reason": "No retained rectangular room wall matches the source opening centre."
+      },
+      {
+        "revit_element_id": 538385,
+        "revit_host_wall_id": 537804,
+        "opening_width_mm": 1130.5,
+        "opening_height_mm": 2544.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          36783.38,
+          5447.48
+        ],
+        "status": "metadata_only",
+        "reason": "No retained rectangular room wall matches the source opening centre."
+      },
+      {
+        "revit_element_id": 541278,
+        "revit_host_wall_id": 540912,
+        "opening_width_mm": 1711.5,
+        "opening_height_mm": 2725.0,
+        "horizontal": false,
+        "source_anchor_mm": [
+          23612.63,
+          12813.09
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 544173,
+        "revit_host_wall_id": 541629,
+        "opening_width_mm": 958.5,
+        "opening_height_mm": 2433.5,
+        "horizontal": false,
+        "source_anchor_mm": [
+          22647.68,
+          15772.27
+        ],
+        "status": "represented",
+        "host": "(R2-25) Protected Lobby",
+        "side": "east",
+        "text2mbl_width_mm": 810.0,
+        "normal_shift_mm": 242.68
+      },
+      {
+        "revit_element_id": 546580,
+        "revit_host_wall_id": 546132,
+        "opening_width_mm": 1130.5,
+        "opening_height_mm": 2544.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          38738.03,
+          46791.86
+        ],
+        "status": "metadata_only",
+        "reason": "No retained rectangular room wall matches the source opening centre."
+      },
+      {
+        "revit_element_id": 548562,
+        "revit_host_wall_id": 548423,
+        "opening_width_mm": 1711.5,
+        "opening_height_mm": 2433.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          58735.88,
+          21097.48
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 749110,
+        "revit_host_wall_id": 530290,
+        "opening_width_mm": 1811.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": false,
+        "source_anchor_mm": [
+          57827.63,
+          26134.68
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 817238,
+        "revit_host_wall_id": 411420,
+        "opening_width_mm": 2311.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          26972.17,
+          39447.49
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 817240,
+        "revit_host_wall_id": 411420,
+        "opening_width_mm": 2311.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          29172.17,
+          39447.49
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 817241,
+        "revit_host_wall_id": 411420,
+        "opening_width_mm": 2311.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          31372.17,
+          39447.49
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 817246,
+        "revit_host_wall_id": 408801,
+        "opening_width_mm": 2311.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          52074.81,
+          40162.48
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 818549,
+        "revit_host_wall_id": 526974,
+        "opening_width_mm": 2511.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": false,
+        "source_anchor_mm": [
+          57920.16,
+          29864.66
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 818550,
+        "revit_host_wall_id": 530090,
+        "opening_width_mm": 2511.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": false,
+        "source_anchor_mm": [
+          57777.66,
+          22384.67
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 818580,
+        "revit_host_wall_id": 536953,
+        "opening_width_mm": 1511.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": false,
+        "source_anchor_mm": [
+          29587.63,
+          10598.52
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 818736,
+        "revit_host_wall_id": 536863,
+        "opening_width_mm": 2311.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          27350.05,
+          11907.48
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 818934,
+        "revit_host_wall_id": 410338,
+        "opening_width_mm": 1811.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          18035.49,
+          20987.49
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 819014,
+        "revit_host_wall_id": 417046,
+        "opening_width_mm": 1811.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": false,
+        "source_anchor_mm": [
+          20797.63,
+          23047.7
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 819329,
+        "revit_host_wall_id": 416857,
+        "opening_width_mm": 1811.3,
+        "opening_height_mm": 3190.0,
+        "horizontal": false,
+        "source_anchor_mm": [
+          20797.64,
+          29039.7
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 1174953,
+        "revit_host_wall_id": 502153,
+        "opening_width_mm": 1783.5,
+        "opening_height_mm": 2494.5,
+        "horizontal": false,
+        "source_anchor_mm": [
+          55487.67,
+          32086.58
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 1183750,
+        "revit_host_wall_id": 502937,
+        "opening_width_mm": 1783.5,
+        "opening_height_mm": 2494.5,
+        "horizontal": false,
+        "source_anchor_mm": [
+          55487.67,
+          20008.33
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 1292196,
+        "revit_host_wall_id": 506289,
+        "opening_width_mm": 1711.5,
+        "opening_height_mm": 2433.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          21703.38,
+          29997.49
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 1292834,
+        "revit_host_wall_id": 507203,
+        "opening_width_mm": 1711.5,
+        "opening_height_mm": 2433.5,
+        "horizontal": false,
+        "source_anchor_mm": [
+          48587.65,
+          39283.26
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 7774859,
+        "revit_host_wall_id": 7766649,
+        "opening_width_mm": 611.6,
+        "opening_height_mm": 2100.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          37982.24,
+          42662.49
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 7775960,
+        "revit_host_wall_id": 7766649,
+        "opening_width_mm": 611.6,
+        "opening_height_mm": 2100.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          38882.24,
+          42662.49
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 7775968,
+        "revit_host_wall_id": 7766649,
+        "opening_width_mm": 611.6,
+        "opening_height_mm": 2100.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          37082.24,
+          42662.49
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 7780261,
+        "revit_host_wall_id": 7780257,
+        "opening_width_mm": 611.6,
+        "opening_height_mm": 2100.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          32783.88,
+          9732.48
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 7780321,
+        "revit_host_wall_id": 7780257,
+        "opening_width_mm": 611.6,
+        "opening_height_mm": 2100.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          34983.88,
+          9732.48
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 7780918,
+        "revit_host_wall_id": 7780257,
+        "opening_width_mm": 611.6,
+        "opening_height_mm": 2100.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          34085.54,
+          9732.48
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 7781194,
+        "revit_host_wall_id": 7780257,
+        "opening_width_mm": 611.6,
+        "opening_height_mm": 2100.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          31883.88,
+          9732.48
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 7781202,
+        "revit_host_wall_id": 7780257,
+        "opening_width_mm": 611.6,
+        "opening_height_mm": 2100.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          30983.88,
+          9732.48
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 7781210,
+        "revit_host_wall_id": 7780257,
+        "opening_width_mm": 611.6,
+        "opening_height_mm": 2100.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          30083.88,
+          9732.48
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 9438573,
+        "revit_host_wall_id": 9438557,
+        "opening_width_mm": 1516.5,
+        "opening_height_mm": 2483.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          47012.1,
+          45680.1
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 9439082,
+        "revit_host_wall_id": 9439076,
+        "opening_width_mm": 1160.7,
+        "opening_height_mm": 2483.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          40228.93,
+          46753.4
+        ],
+        "status": "metadata_only",
+        "reason": "No retained rectangular room wall matches the source opening centre."
+      },
+      {
+        "revit_element_id": 9443295,
+        "revit_host_wall_id": 9442697,
+        "opening_width_mm": 1058.5,
+        "opening_height_mm": 2483.5,
+        "horizontal": false,
+        "source_anchor_mm": [
+          42487.63,
+          6309.65
+        ],
+        "status": "represented",
+        "host": "(R2-XX) Lecture Room 23C",
+        "side": "west",
+        "text2mbl_width_mm": 810.0,
+        "normal_shift_mm": 85.37
+      },
+      {
+        "revit_element_id": 9444205,
+        "revit_host_wall_id": 538174,
+        "opening_width_mm": 1084.2,
+        "opening_height_mm": 2494.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          35366.37,
+          5500.62
+        ],
+        "status": "metadata_only",
+        "reason": "No retained rectangular room wall matches the source opening centre."
+      },
+      {
+        "revit_element_id": 9446051,
+        "revit_host_wall_id": 9445914,
+        "opening_width_mm": 1627.5,
+        "opening_height_mm": 2483.5,
+        "horizontal": false,
+        "source_anchor_mm": [
+          14137.74,
+          19680.74
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 9448235,
+        "revit_host_wall_id": 9448234,
+        "opening_width_mm": 1972.4,
+        "opening_height_mm": 2725.0,
+        "horizontal": false,
+        "source_anchor_mm": [
+          60160.25,
+          18387.67
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 11134830,
+        "revit_host_wall_id": 8522474,
+        "opening_width_mm": 1711.5,
+        "opening_height_mm": 2433.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          21795.4,
+          35707.5
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 11134894,
+        "revit_host_wall_id": 545215,
+        "opening_width_mm": 1711.5,
+        "opening_height_mm": 2433.5,
+        "horizontal": true,
+        "source_anchor_mm": [
+          21795.4,
+          33907.47
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 11135422,
+        "revit_host_wall_id": 7168742,
+        "opening_width_mm": 1130.5,
+        "opening_height_mm": 2494.5,
+        "horizontal": false,
+        "source_anchor_mm": [
+          19298.06,
+          26026.74
+        ],
+        "status": "metadata_only",
+        "reason": "No retained rectangular room wall matches the source opening centre."
+      },
+      {
+        "revit_element_id": 11139688,
+        "revit_host_wall_id": 11139560,
+        "opening_width_mm": 1849.0,
+        "opening_height_mm": 2725.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          34834.96,
+          46514.15
+        ],
+        "status": "metadata_only",
+        "reason": "Source opening is outside the single-door width range used for this layout."
+      },
+      {
+        "revit_element_id": 11286300,
+        "revit_host_wall_id": 410950,
+        "opening_width_mm": 1305.2,
+        "opening_height_mm": 3190.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          19752.33,
+          27147.49
+        ],
+        "status": "metadata_only",
+        "reason": "No retained rectangular room wall matches the source opening centre."
+      },
+      {
+        "revit_element_id": 11286853,
+        "revit_host_wall_id": 410810,
+        "opening_width_mm": 1305.2,
+        "opening_height_mm": 3190.0,
+        "horizontal": true,
+        "source_anchor_mm": [
+          19752.33,
+          24947.49
+        ],
+        "status": "metadata_only",
+        "reason": "No retained rectangular room wall matches the source opening centre."
+      }
+    ],
+    "validation": {
+      "simulator": "passed",
+      "revit_validated": false
+    }
+  }
+}
