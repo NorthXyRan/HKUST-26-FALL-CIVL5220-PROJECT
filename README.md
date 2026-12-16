@@ -62,7 +62,7 @@ None of these experiments calls a language model.
 | Repair rules on Text2MBL | `python3 scripts/repair_experiment.py` | [`repair_text2mbl.md`](results/repair_text2mbl.md) |
 | Repair rules on Hong Kong MiC layouts | `uv run --group dev python scripts/repair_experiment_mic.py` | [`repair_mic.json`](results/repair_mic.json) |
 
-[`results/five_scenes/`](results/five_scenes/) holds the render, plan overlay, model and IFC file for each refinement round, with all scores in [`five_scene_summary.json`](results/five_scenes/five_scene_summary.json). Rounds 3 to 5 of Steel E have renders and scores only. `scripts/export_bim_ifc.py` needs `ifcopenshell`, and `scripts/render_bim_demo_blender.py` runs inside Blender.
+[`results/five_scenes/`](results/five_scenes/) holds the render, plan overlay, model and IFC file for each refinement round, with all scores in [`five_scene_summary.json`](results/five_scenes/five_scene_summary.json). The drawing readings used to build the three steel models (`steel_MIC0142025_GL.json`) are not included, so those models cannot be rebuilt from the PDF with this repository alone. `scripts/export_bim_ifc.py` needs `ifcopenshell`, and `scripts/render_bim_demo_blender.py` runs inside Blender.
 
 ## Data
 
