@@ -1,0 +1,71 @@
+{
+  "id": "MBL65_floor05",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 14943.33 mm east-west by 3345 mm north-south with its southwest corner at (13696.67, 30115) mm. Block 2 measures 929.17 mm east-west by 30105 mm north-south with its southwest corner at (13325, 10) mm. Block 3 measures 743.33 mm east-west by 30105 mm north-south with its southwest corner at (17785, 10) mm. Block 4 measures 5203.33 mm east-west by 3345 mm north-south with its southwest corner at (3290, 30115) mm. Block 5 measures 3530.83 mm east-west by 3716.67 mm north-south with its southwest corner at (14254.17, 10) mm. Block 6 measures 1858.33 mm east-west by 7061.67 mm north-south with its southwest corner at (14254.17, 19336.67) mm. Block 7 measures 1486.67 mm east-west by 8548.33 mm north-south with its southwest corner at (15740.83, 10788.33) mm. Block 8 measures 5203.33 mm east-west by 1300.83 mm north-south with its southwest corner at (8493.33, 30115) mm. Block 9 measures 1672.5 mm east-west by 3530.83 mm north-south with its southwest corner at (15369.17, 6700) mm. Block 10 measures 929.17 mm east-west by 5389.17 mm north-south with its southwest corner at (14440, 11160) mm. Block 11 measures 1115 mm east-west by 3530.83 mm north-south with its southwest corner at (16670, 24725.83) mm. Block 12 measures 3530.83 mm east-west by 1115 mm north-south with its southwest corner at (14254.17, 29000) mm. Block 13 measures 557.5 mm east-west by 6132.5 mm north-south with its southwest corner at (17227.5, 3726.67) mm. Block 14 measures 557.5 mm east-west by 5946.67 mm north-south with its southwest corner at (17227.5, 10045) mm. Block 15 measures 557.5 mm east-west by 5389.17 mm north-south with its southwest corner at (17227.5, 16363.33) mm. Block 16 measures 743.33 mm east-west by 3159.17 mm north-south with its southwest corner at (14254.17, 3726.67) mm. Block 17 measures 1115 mm east-west by 2044.17 mm north-south with its southwest corner at (9980, 31415.83) mm. Block 18 measures 1486.67 mm east-west by 1300.83 mm north-south with its southwest corner at (15555, 5027.5) mm. Block 19 measures 743.33 mm east-west by 2601.67 mm north-south with its southwest corner at (14254.17, 26398.33) mm. Block 20 measures 929.17 mm east-west by 2044.17 mm north-south with its southwest corner at (16112.5, 21009.17) mm. Block 21 measures 1115 mm east-west by 1115 mm north-south with its southwest corner at (14625.83, 17664.17) mm. Block 22 measures 2044.17 mm east-west by 557.5 mm north-south with its southwest corner at (14625.83, 10230.83) mm. Block 23 measures 743.33 mm east-west by 1486.67 mm north-south with its southwest corner at (15926.67, 26584.17) mm. Block 24 measures 1115 mm east-west by 929.17 mm north-south with its southwest corner at (16112.5, 19708.33) mm. Planning Unit 1 groups Block 1, Block 2, Block 3, Block 4, Block 5, Block 6, Block 7, Block 8, Block 9, Block 10, Block 11, Block 12, Block 13, Block 14, Block 15, Block 16, Block 17, Block 18, Block 19, Block 20, Block 21, Block 22, Block 23, Block 24. Hardware Stack 1 belongs to Planning Unit 1. It measures 8062.5 mm east-west by 2480 mm north-south with its centre at (4258.75, 31740) mm. Hardware Stack 2 belongs to Planning Unit 1. It measures 8062.5 mm east-west by 2480 mm north-south with its centre at (27671.25, 31740) mm. Elevator belongs to Planning Unit 1. It measures 1157.5 mm east-west by 1637.5 mm north-south with its centre at (9273.75, 32391.25) mm. Place an 810 mm door on the east wall of Block 8 with its centre 786.25 mm from the south end. Place an 810 mm door on the east wall of Block 4 with its centre 838.93 mm from the south end. Place an 810 mm door on the west wall of Hardware Stack 2 with its centre 511.2 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(13696.67, 30115), length: 14943.33, width: 3345);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(13325, 10), length: 929.17, width: 30105);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(17785, 10), length: 743.33, width: 30105);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(3290, 30115), length: 5203.33, width: 3345);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(14254.17, 10), length: 3530.83, width: 3716.67);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(14254.17, 19336.67), length: 1858.33, width: 7061.67);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(15740.83, 10788.33), length: 1486.67, width: 8548.33);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(8493.33, 30115), length: 5203.33, width: 1300.83);\nModule module_9 = new Module(name: \"Block 9\", point: new UV(15369.17, 6700), length: 1672.5, width: 3530.83);\nModule module_10 = new Module(name: \"Block 10\", point: new UV(14440, 11160), length: 929.17, width: 5389.17);\nModule module_11 = new Module(name: \"Block 11\", point: new UV(16670, 24725.83), length: 1115, width: 3530.83);\nModule module_12 = new Module(name: \"Block 12\", point: new UV(14254.17, 29000), length: 3530.83, width: 1115);\nModule module_13 = new Module(name: \"Block 13\", point: new UV(17227.5, 3726.67), length: 557.5, width: 6132.5);\nModule module_14 = new Module(name: \"Block 14\", point: new UV(17227.5, 10045), length: 557.5, width: 5946.67);\nModule module_15 = new Module(name: \"Block 15\", point: new UV(17227.5, 16363.33), length: 557.5, width: 5389.17);\nModule module_16 = new Module(name: \"Block 16\", point: new UV(14254.17, 3726.67), length: 743.33, width: 3159.17);\nModule module_17 = new Module(name: \"Block 17\", point: new UV(9980, 31415.83), length: 1115, width: 2044.17);\nModule module_18 = new Module(name: \"Block 18\", point: new UV(15555, 5027.5), length: 1486.67, width: 1300.83);\nModule module_19 = new Module(name: \"Block 19\", point: new UV(14254.17, 26398.33), length: 743.33, width: 2601.67);\nModule module_20 = new Module(name: \"Block 20\", point: new UV(16112.5, 21009.17), length: 929.17, width: 2044.17);\nModule module_21 = new Module(name: \"Block 21\", point: new UV(14625.83, 17664.17), length: 1115, width: 1115);\nModule module_22 = new Module(name: \"Block 22\", point: new UV(14625.83, 10230.83), length: 2044.17, width: 557.5);\nModule module_23 = new Module(name: \"Block 23\", point: new UV(15926.67, 26584.17), length: 743.33, width: 1486.67);\nModule module_24 = new Module(name: \"Block 24\", point: new UV(16112.5, 19708.33), length: 1115, width: 929.17);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1, module_2, module_3, module_4, module_5, module_6, module_7, module_8, module_9, module_10, module_11, module_12, module_13, module_14, module_15, module_16, module_17, module_18, module_19, module_20, module_21, module_22, module_23, module_24 });\nRoom room_1 = new Room(name: \"Hardware Stack 1\", unit: unit_1, central_point: new UV(4258.75, 31740), length: 8062.5, width: 2480);\nRoom room_2 = new Room(name: \"Hardware Stack 2\", unit: unit_1, central_point: new UV(27671.25, 31740), length: 8062.5, width: 2480);\nRoom room_3 = new Room(name: \"Elevator\", unit: unit_1, central_point: new UV(9273.75, 32391.25), length: 1157.5, width: 1637.5);\nUtils.CreateDoorForModule(module: module_8, direction: \"east\", alignment: \"south\", offset: 206.25, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_4, direction: \"east\", alignment: \"south\", offset: 258.93, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"west\", alignment: \"north\", offset: 1392.6, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=13696.67|y coordinate=30115.0|length=14943.33|width=3345.0]\n[Block 2|x coordinate=13325.0|y coordinate=10.0|length=929.17|width=30105.0]\n[Block 3|x coordinate=17785.0|y coordinate=10.0|length=743.33|width=30105.0]\n[Block 4|x coordinate=3290.0|y coordinate=30115.0|length=5203.33|width=3345.0]\n[Block 5|x coordinate=14254.17|y coordinate=10.0|length=3530.83|width=3716.67]\n[Block 6|x coordinate=14254.17|y coordinate=19336.67|length=1858.33|width=7061.67]\n[Block 7|x coordinate=15740.83|y coordinate=10788.33|length=1486.67|width=8548.33]\n[Block 8|x coordinate=8493.33|y coordinate=30115.0|length=5203.33|width=1300.83]\n[Block 9|x coordinate=15369.17|y coordinate=6700.0|length=1672.5|width=3530.83]\n[Block 10|x coordinate=14440.0|y coordinate=11160.0|length=929.17|width=5389.17]\n[Block 11|x coordinate=16670.0|y coordinate=24725.83|length=1115.0|width=3530.83]\n[Block 12|x coordinate=14254.17|y coordinate=29000.0|length=3530.83|width=1115.0]\n[Block 13|x coordinate=17227.5|y coordinate=3726.67|length=557.5|width=6132.5]\n[Block 14|x coordinate=17227.5|y coordinate=10045.0|length=557.5|width=5946.67]\n[Block 15|x coordinate=17227.5|y coordinate=16363.33|length=557.5|width=5389.17]\n[Block 16|x coordinate=14254.17|y coordinate=3726.67|length=743.33|width=3159.17]\n[Block 17|x coordinate=9980.0|y coordinate=31415.83|length=1115.0|width=2044.17]\n[Block 18|x coordinate=15555.0|y coordinate=5027.5|length=1486.67|width=1300.83]\n[Block 19|x coordinate=14254.17|y coordinate=26398.33|length=743.33|width=2601.67]\n[Block 20|x coordinate=16112.5|y coordinate=21009.17|length=929.17|width=2044.17]\n[Block 21|x coordinate=14625.83|y coordinate=17664.17|length=1115.0|width=1115.0]\n[Block 22|x coordinate=14625.83|y coordinate=10230.83|length=2044.17|width=557.5]\n[Block 23|x coordinate=15926.67|y coordinate=26584.17|length=743.33|width=1486.67]\n[Block 24|x coordinate=16112.5|y coordinate=19708.33|length=1115.0|width=929.17]\nUNIT:\n[Planning Unit 1|x coordinate=3290.0|y coordinate=10.0|length=25350.0|width=33450.0]\nROOM:\n[Hardware Stack 1|x coordinate=227.5|y coordinate=30500.0|length=8062.5|width=2480.0]\n[Hardware Stack 2|x coordinate=23640.0|y coordinate=30500.0|length=8062.5|width=2480.0]\n[Elevator|x coordinate=8695.0|y coordinate=31572.5|length=1157.5|width=1637.5]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL65_floor05.pdf",
+    "source_description": "MBL65, source 2025_BIMfundamentals/model_56.ifc. Level L5, source elevation 17.6 metres. The corresponding figure-only PDF is MBL65_floor05.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 4.39506e-14 degrees and then subtracts rotated origin (-16.954252, -19.473072) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 24 inferred rectangular block envelopes, 1 planning units and 3 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 4 source doors are represented by 3 nearby schematic hosts; 1 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "0G_F5G2EbC88De5wCgQW94",
+        "host": "Block 8",
+        "host_variable": "module_8",
+        "side": "east",
+        "source_anchor_mm": [
+          13678.1,
+          30901.25
+        ],
+        "source_width_mm": 753,
+        "source_height_mm": 2303,
+        "intended_centre_along_wall_mm": 30901.25,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "2_V0SqyHvF8OUgbASVzlUI",
+        "host": "Block 4",
+        "host_variable": "module_4",
+        "side": "east",
+        "source_anchor_mm": [
+          8358.5,
+          30953.93
+        ],
+        "source_width_mm": 850,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 30953.93,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "2_V0SqyHvF8OUgbASVzl7g",
+        "host": "Hardware Stack 2",
+        "host_variable": "room_2",
+        "side": "west",
+        "source_anchor_mm": [
+          23571.5,
+          30953.93
+        ],
+        "source_width_mm": 850,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 31011.2,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [
+      "Source door 0G_F5G2EbC88De5wCgQWC_: (18251.9, 30901.25), 753 x 2303 mm. No reliable rectangular host was inferred."
+    ]
+  }
+}

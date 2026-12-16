@@ -1,0 +1,428 @@
+{
+  "id": "MBL171_floor03",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 2962.95 mm east-west by 34009.7 mm north-south with its southwest corner at (13062.45, 2990.3) mm. Block 2 measures 2834.14 mm east-west by 34009.7 mm north-south with its southwest corner at (25.4, 2990.3) mm. Block 3 measures 10202.91 mm east-west by 2834.14 mm north-south with its southwest corner at (2859.54, 17161.01) mm. Planning Unit 1 groups Block 1, Block 2, Block 3. Open Office belongs to Planning Unit 1. It measures 2600 mm east-west by 12700 mm north-south with its centre at (1525.4, 9750) mm. Open Office 2 belongs to Planning Unit 1. It measures 2600 mm east-west by 12700 mm north-south with its centre at (14525.4, 9750) mm. Office belongs to Planning Unit 1. It measures 1460 mm east-west by 2375 mm north-south with its centre at (955.4, 22087.5) mm. Conference Room belongs to Planning Unit 1. It measures 10000 mm east-west by 2320 mm north-south with its centre at (8025.4, 18640) mm. Office 2 belongs to Planning Unit 1. It measures 1460 mm east-west by 2375 mm north-south with its centre at (955.4, 24587.5) mm. Office 3 belongs to Planning Unit 1. It measures 1460 mm east-west by 2375 mm north-south with its centre at (955.4, 27087.5) mm. Office 4 belongs to Planning Unit 1. It measures 1460 mm east-west by 2375 mm north-south with its centre at (955.4, 29587.5) mm. Office 5 belongs to Planning Unit 1. It measures 1460 mm east-west by 2375 mm north-south with its centre at (955.4, 32087.5) mm. Executive Office belongs to Planning Unit 1. It measures 2600 mm east-west by 3400 mm north-south with its centre at (1525.4, 35100) mm. Executive Office 2 belongs to Planning Unit 1. It measures 2600 mm east-west by 3400 mm north-south with its centre at (14525.4, 35100) mm. Office 6 belongs to Planning Unit 1. It measures 1460 mm east-west by 2375 mm north-south with its centre at (15095.4, 32087.5) mm. Office 7 belongs to Planning Unit 1. It measures 1460 mm east-west by 2375 mm north-south with its centre at (15095.4, 29587.5) mm. Office 8 belongs to Planning Unit 1. It measures 1460 mm east-west by 2375 mm north-south with its centre at (15095.4, 27087.5) mm. Office 9 belongs to Planning Unit 1. It measures 1460 mm east-west by 2375 mm north-south with its centre at (15095.4, 24587.5) mm. Office 10 belongs to Planning Unit 1. It measures 1460 mm east-west by 2375 mm north-south with its centre at (15095.4, 22087.5) mm. Bathroom belongs to Planning Unit 1. It measures 1460 mm east-west by 4600 mm north-south with its centre at (15095.4, 18500) mm. Hallway belongs to Planning Unit 1. It measures 1040 mm east-west by 12375 mm north-south with its centre at (13745.4, 27087.5) mm. Bathroom 2 belongs to Planning Unit 1. It measures 1460 mm east-west by 4600 mm north-south with its centre at (955.4, 18500) mm. Hallway 2 belongs to Planning Unit 1. It measures 1040 mm east-west by 12375 mm north-south with its centre at (2305.4, 27087.5) mm. Hallway 3 belongs to Planning Unit 1. It measures 1040 mm east-west by 4600 mm north-south with its centre at (2305.4, 18500) mm. Hallway 4 belongs to Planning Unit 1. It measures 1040 mm east-west by 4600 mm north-south with its centre at (13745.4, 18500) mm. Stairway belongs to Planning Unit 1. It measures 2600 mm east-west by 3390.3 mm north-south with its centre at (14525.4, 1704.85) mm. Stairway 2 belongs to Planning Unit 1. It measures 2600 mm east-west by 3080 mm north-south with its centre at (1525.4, 1860) mm. Place an 810 mm door on the south wall of Hallway 2 with its centre 520 mm from the west end. Place an 810 mm door on the north wall of Open Office with its centre 2080 mm from the west end. Place an 810 mm door on the north wall of Open Office 2 with its centre 520 mm from the west end. Place an 810 mm door on the south wall of Hallway with its centre 520 mm from the west end. Place an 810 mm door on the east wall of Bathroom 2 with its centre 2300 mm from the south end. Place an 810 mm door on the west wall of Block 3 with its centre 1338.99 mm from the south end. Place an 810 mm door on the west wall of Bathroom with its centre 2300 mm from the south end. Place an 810 mm door on the west wall of Block 1 with its centre 15509.7 mm from the south end. Place an 810 mm door on the east wall of Hallway with its centre 11795 mm from the south end. Place an 810 mm door on the east wall of Hallway with its centre 9295 mm from the south end. Place an 810 mm door on the east wall of Hallway with its centre 6795 mm from the south end. Place an 810 mm door on the east wall of Hallway with its centre 4295 mm from the south end. Place an 810 mm door on the east wall of Hallway with its centre 1795 mm from the south end. Place an 810 mm door on the west wall of Hallway 2 with its centre 11795 mm from the south end. Place an 810 mm door on the west wall of Hallway 2 with its centre 9295 mm from the south end. Place an 810 mm door on the west wall of Hallway 2 with its centre 6795 mm from the south end. Place an 810 mm door on the west wall of Hallway 2 with its centre 4295 mm from the south end. Place an 810 mm door on the west wall of Hallway 2 with its centre 1795 mm from the south end. Place an 810 mm door on the south wall of Executive Office 2 with its centre 541.2 mm from the west end. Place an 810 mm door on the south wall of Executive Office with its centre 2058.8 mm from the west end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(13062.45, 2990.3), length: 2962.95, width: 34009.7);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(25.4, 2990.3), length: 2834.14, width: 34009.7);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(2859.54, 17161.01), length: 10202.91, width: 2834.14);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1, module_2, module_3 });\nRoom room_1 = new Room(name: \"Open Office\", unit: unit_1, central_point: new UV(1525.4, 9750), length: 2600, width: 12700);\nRoom room_2 = new Room(name: \"Open Office 2\", unit: unit_1, central_point: new UV(14525.4, 9750), length: 2600, width: 12700);\nRoom room_3 = new Room(name: \"Office\", unit: unit_1, central_point: new UV(955.4, 22087.5), length: 1460, width: 2375);\nRoom room_4 = new Room(name: \"Conference Room\", unit: unit_1, central_point: new UV(8025.4, 18640), length: 10000, width: 2320);\nRoom room_5 = new Room(name: \"Office 2\", unit: unit_1, central_point: new UV(955.4, 24587.5), length: 1460, width: 2375);\nRoom room_6 = new Room(name: \"Office 3\", unit: unit_1, central_point: new UV(955.4, 27087.5), length: 1460, width: 2375);\nRoom room_7 = new Room(name: \"Office 4\", unit: unit_1, central_point: new UV(955.4, 29587.5), length: 1460, width: 2375);\nRoom room_8 = new Room(name: \"Office 5\", unit: unit_1, central_point: new UV(955.4, 32087.5), length: 1460, width: 2375);\nRoom room_9 = new Room(name: \"Executive Office\", unit: unit_1, central_point: new UV(1525.4, 35100), length: 2600, width: 3400);\nRoom room_10 = new Room(name: \"Executive Office 2\", unit: unit_1, central_point: new UV(14525.4, 35100), length: 2600, width: 3400);\nRoom room_11 = new Room(name: \"Office 6\", unit: unit_1, central_point: new UV(15095.4, 32087.5), length: 1460, width: 2375);\nRoom room_12 = new Room(name: \"Office 7\", unit: unit_1, central_point: new UV(15095.4, 29587.5), length: 1460, width: 2375);\nRoom room_13 = new Room(name: \"Office 8\", unit: unit_1, central_point: new UV(15095.4, 27087.5), length: 1460, width: 2375);\nRoom room_14 = new Room(name: \"Office 9\", unit: unit_1, central_point: new UV(15095.4, 24587.5), length: 1460, width: 2375);\nRoom room_15 = new Room(name: \"Office 10\", unit: unit_1, central_point: new UV(15095.4, 22087.5), length: 1460, width: 2375);\nRoom room_16 = new Room(name: \"Bathroom\", unit: unit_1, central_point: new UV(15095.4, 18500), length: 1460, width: 4600);\nRoom room_17 = new Room(name: \"Hallway\", unit: unit_1, central_point: new UV(13745.4, 27087.5), length: 1040, width: 12375);\nRoom room_18 = new Room(name: \"Bathroom 2\", unit: unit_1, central_point: new UV(955.4, 18500), length: 1460, width: 4600);\nRoom room_19 = new Room(name: \"Hallway 2\", unit: unit_1, central_point: new UV(2305.4, 27087.5), length: 1040, width: 12375);\nRoom room_20 = new Room(name: \"Hallway 3\", unit: unit_1, central_point: new UV(2305.4, 18500), length: 1040, width: 4600);\nRoom room_21 = new Room(name: \"Hallway 4\", unit: unit_1, central_point: new UV(13745.4, 18500), length: 1040, width: 4600);\nRoom room_22 = new Room(name: \"Stairway\", unit: unit_1, central_point: new UV(14525.4, 1704.85), length: 2600, width: 3390.3);\nRoom room_23 = new Room(name: \"Stairway 2\", unit: unit_1, central_point: new UV(1525.4, 1860), length: 2600, width: 3080);\nUtils.CreateDoorOnMidpointForRoom(room: room_19, direction: \"south\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"north\", alignment: \"west\", offset: 1503.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"north\", alignment: \"east\", offset: 1503.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_17, direction: \"south\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_18, direction: \"east\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_3, direction: \"west\", alignment: \"south\", offset: 758.99, set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_16, direction: \"west\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"west\", alignment: \"south\", offset: 14929.7, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_17, direction: \"east\", alignment: \"south\", offset: 11218.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_17, direction: \"east\", alignment: \"south\", offset: 8718.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_17, direction: \"east\", alignment: \"south\", offset: 6218.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_17, direction: \"east\", alignment: \"south\", offset: 3718.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_17, direction: \"east\", alignment: \"south\", offset: 1218.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_19, direction: \"west\", alignment: \"south\", offset: 11218.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_19, direction: \"west\", alignment: \"south\", offset: 8718.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_19, direction: \"west\", alignment: \"south\", offset: 6218.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_19, direction: \"west\", alignment: \"south\", offset: 3718.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_19, direction: \"west\", alignment: \"south\", offset: 1218.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_10, direction: \"south\", alignment: \"east\", offset: 1482.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_9, direction: \"south\", alignment: \"west\", offset: 1482.6, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=13062.45|y coordinate=2990.3|length=2962.95|width=34009.7]\n[Block 2|x coordinate=25.4|y coordinate=2990.3|length=2834.14|width=34009.7]\n[Block 3|x coordinate=2859.54|y coordinate=17161.01|length=10202.91|width=2834.14]\nUNIT:\n[Planning Unit 1|x coordinate=25.4|y coordinate=2990.3|length=16000.000000000002|width=34009.7]\nROOM:\n[Open Office|x coordinate=225.4000000000001|y coordinate=3400.0|length=2600.0|width=12700.0]\n[Open Office 2|x coordinate=13225.4|y coordinate=3400.0|length=2600.0|width=12700.0]\n[Office|x coordinate=225.39999999999998|y coordinate=20900.0|length=1460.0|width=2375.0]\n[Conference Room|x coordinate=3025.3999999999996|y coordinate=17480.0|length=10000.0|width=2320.0]\n[Office 2|x coordinate=225.39999999999998|y coordinate=23400.0|length=1460.0|width=2375.0]\n[Office 3|x coordinate=225.39999999999998|y coordinate=25900.0|length=1460.0|width=2375.0]\n[Office 4|x coordinate=225.39999999999998|y coordinate=28400.0|length=1460.0|width=2375.0]\n[Office 5|x coordinate=225.39999999999998|y coordinate=30900.0|length=1460.0|width=2375.0]\n[Executive Office|x coordinate=225.4000000000001|y coordinate=33400.0|length=2600.0|width=3400.0]\n[Executive Office 2|x coordinate=13225.4|y coordinate=33400.0|length=2600.0|width=3400.0]\n[Office 6|x coordinate=14365.4|y coordinate=30900.0|length=1460.0|width=2375.0]\n[Office 7|x coordinate=14365.4|y coordinate=28400.0|length=1460.0|width=2375.0]\n[Office 8|x coordinate=14365.4|y coordinate=25900.0|length=1460.0|width=2375.0]\n[Office 9|x coordinate=14365.4|y coordinate=23400.0|length=1460.0|width=2375.0]\n[Office 10|x coordinate=14365.4|y coordinate=20900.0|length=1460.0|width=2375.0]\n[Bathroom|x coordinate=14365.4|y coordinate=16200.0|length=1460.0|width=4600.0]\n[Hallway|x coordinate=13225.4|y coordinate=20900.0|length=1040.0|width=12375.0]\n[Bathroom 2|x coordinate=225.39999999999998|y coordinate=16200.0|length=1460.0|width=4600.0]\n[Hallway 2|x coordinate=1785.4|y coordinate=20900.0|length=1040.0|width=12375.0]\n[Hallway 3|x coordinate=1785.4|y coordinate=16200.0|length=1040.0|width=4600.0]\n[Hallway 4|x coordinate=13225.4|y coordinate=16200.0|length=1040.0|width=4600.0]\n[Stairway|x coordinate=13225.4|y coordinate=9.699999999999818|length=2600.0|width=3390.3]\n[Stairway 2|x coordinate=225.4000000000001|y coordinate=320.0|length=2600.0|width=3080.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL171_floor03.pdf",
+    "source_description": "MBL171, source 2025_BIMfundamentals/model_162.ifc. Level Level 2, source elevation 7.4 metres. The corresponding figure-only PDF is MBL171_floor03.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 1.2847e-14 degrees and then subtracts rotated origin (-7.745546, -29.805189) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 3 inferred rectangular block envelopes, 1 planning units and 23 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 24 source doors are represented by 20 nearby schematic hosts; 4 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "0pJ3mcOQj1Yun_U0JJ7TA8",
+        "host": "Hallway 2",
+        "host_variable": "room_19",
+        "side": "south",
+        "source_anchor_mm": [
+          2305.4,
+          20871.5
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 2305.4,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "0pJ3mcOQj1Yun_U0JJ7TA9",
+        "host": "Open Office",
+        "host_variable": "room_1",
+        "side": "north",
+        "source_anchor_mm": [
+          2305.4,
+          16128.5
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 2305.4,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "0pJ3mcOQj1Yun_U0JJ7TA7",
+        "host": "Open Office 2",
+        "host_variable": "room_2",
+        "side": "north",
+        "source_anchor_mm": [
+          13745.4,
+          16128.5
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 13745.4,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "0pJ3mcOQj1Yun_U0JJ7TA6",
+        "host": "Hallway",
+        "host_variable": "room_17",
+        "side": "south",
+        "source_anchor_mm": [
+          13745.4,
+          20871.5
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 13745.4,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "0pJ3mcOQj1Yun_U0JJ7TAx",
+        "host": "Bathroom 2",
+        "host_variable": "room_18",
+        "side": "east",
+        "source_anchor_mm": [
+          1713.9,
+          18500.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 18500.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 6",
+        "source_ifc_guid": "0pJ3mcOQj1Yun_U0JJ7TAv",
+        "host": "Block 3",
+        "host_variable": "module_3",
+        "side": "west",
+        "source_anchor_mm": [
+          2894.9,
+          18500.0
+        ],
+        "source_width_mm": 1510,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 18500.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 7",
+        "source_ifc_guid": "0pJ3mcOQj1Yun_U0JJ7TAw",
+        "host": "Bathroom",
+        "host_variable": "room_16",
+        "side": "west",
+        "source_anchor_mm": [
+          14336.9,
+          18500.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 18500.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 8",
+        "source_ifc_guid": "0pJ3mcOQj1Yun_U0JJ7TAu",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "west",
+        "source_anchor_mm": [
+          13155.9,
+          18500.0
+        ],
+        "source_width_mm": 1510,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 18500.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 9",
+        "source_ifc_guid": "1QIryrGcD45fpUrJOSt20L",
+        "host": "Hallway",
+        "host_variable": "room_17",
+        "side": "east",
+        "source_anchor_mm": [
+          14293.9,
+          32695.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 32695.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 10",
+        "source_ifc_guid": "1QIryrGcD45fpUrJOSt24h",
+        "host": "Hallway",
+        "host_variable": "room_17",
+        "side": "east",
+        "source_anchor_mm": [
+          14293.9,
+          30195.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 30195.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 11",
+        "source_ifc_guid": "1QIryrGcD45fpUrJOSt249",
+        "host": "Hallway",
+        "host_variable": "room_17",
+        "side": "east",
+        "source_anchor_mm": [
+          14293.9,
+          27695.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 27695.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 12",
+        "source_ifc_guid": "1QIryrGcD45fpUrJOSt2QP",
+        "host": "Hallway",
+        "host_variable": "room_17",
+        "side": "east",
+        "source_anchor_mm": [
+          14293.9,
+          25195.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 25195.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 13",
+        "source_ifc_guid": "1QIryrGcD45fpUrJOSt2PR",
+        "host": "Hallway",
+        "host_variable": "room_17",
+        "side": "east",
+        "source_anchor_mm": [
+          14293.9,
+          22695.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 22695.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 14",
+        "source_ifc_guid": "1QIryrGcD45fpUrJOSt2t6",
+        "host": "Hallway 2",
+        "host_variable": "room_19",
+        "side": "west",
+        "source_anchor_mm": [
+          1756.9,
+          32695.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 32695.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 15",
+        "source_ifc_guid": "1QIryrGcD45fpUrJOSt2t5",
+        "host": "Hallway 2",
+        "host_variable": "room_19",
+        "side": "west",
+        "source_anchor_mm": [
+          1756.9,
+          30195.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 30195.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 16",
+        "source_ifc_guid": "1QIryrGcD45fpUrJOSt2t4",
+        "host": "Hallway 2",
+        "host_variable": "room_19",
+        "side": "west",
+        "source_anchor_mm": [
+          1756.9,
+          27695.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 27695.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 17",
+        "source_ifc_guid": "1QIryrGcD45fpUrJOSt2tB",
+        "host": "Hallway 2",
+        "host_variable": "room_19",
+        "side": "west",
+        "source_anchor_mm": [
+          1756.9,
+          25195.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 25195.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 18",
+        "source_ifc_guid": "1QIryrGcD45fpUrJOSt2tA",
+        "host": "Hallway 2",
+        "host_variable": "room_19",
+        "side": "west",
+        "source_anchor_mm": [
+          1756.9,
+          22695.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 22695.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 19",
+        "source_ifc_guid": "1ir4ZebZ58ePF0To49kx5u",
+        "host": "Executive Office 2",
+        "host_variable": "room_10",
+        "side": "south",
+        "source_anchor_mm": [
+          13745.4,
+          33359.22
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 13766.6,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 20",
+        "source_ifc_guid": "1ir4ZebZ58ePF0To49kx49",
+        "host": "Executive Office",
+        "host_variable": "room_9",
+        "side": "south",
+        "source_anchor_mm": [
+          2305.4,
+          33359.22
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 2284.2,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [
+      "Source door 0pJ3mcOQj1Yun_U0JJ7TA5: (14870.4, 19371.5), 810 x 2110 mm. No reliable rectangular host was inferred.",
+      "Source door 0pJ3mcOQj1Yun_U0JJ7TA4: (14870.4, 17628.5), 810 x 2110 mm. No reliable rectangular host was inferred.",
+      "Source door 0pJ3mcOQj1Yun_U0JJ7TAz: (1180.4, 19371.5), 810 x 2110 mm. No reliable rectangular host was inferred.",
+      "Source door 0pJ3mcOQj1Yun_U0JJ7TAy: (1180.4, 17628.5), 810 x 2110 mm. No reliable rectangular host was inferred."
+    ],
+    "name_changes": [
+      {
+        "variable": "room_2",
+        "source_name": "Open Office",
+        "text2mbl_name": "Open Office 2"
+      },
+      {
+        "variable": "room_5",
+        "source_name": "Office",
+        "text2mbl_name": "Office 2"
+      },
+      {
+        "variable": "room_6",
+        "source_name": "Office",
+        "text2mbl_name": "Office 3"
+      },
+      {
+        "variable": "room_7",
+        "source_name": "Office",
+        "text2mbl_name": "Office 4"
+      },
+      {
+        "variable": "room_8",
+        "source_name": "Office",
+        "text2mbl_name": "Office 5"
+      },
+      {
+        "variable": "room_10",
+        "source_name": "Executive Office",
+        "text2mbl_name": "Executive Office 2"
+      },
+      {
+        "variable": "room_11",
+        "source_name": "Office",
+        "text2mbl_name": "Office 6"
+      },
+      {
+        "variable": "room_12",
+        "source_name": "Office",
+        "text2mbl_name": "Office 7"
+      },
+      {
+        "variable": "room_13",
+        "source_name": "Office",
+        "text2mbl_name": "Office 8"
+      },
+      {
+        "variable": "room_14",
+        "source_name": "Office",
+        "text2mbl_name": "Office 9"
+      },
+      {
+        "variable": "room_15",
+        "source_name": "Office",
+        "text2mbl_name": "Office 10"
+      },
+      {
+        "variable": "room_18",
+        "source_name": "Bathroom",
+        "text2mbl_name": "Bathroom 2"
+      },
+      {
+        "variable": "room_19",
+        "source_name": "Hallway",
+        "text2mbl_name": "Hallway 2"
+      },
+      {
+        "variable": "room_20",
+        "source_name": "Hallway",
+        "text2mbl_name": "Hallway 3"
+      },
+      {
+        "variable": "room_21",
+        "source_name": "Hallway",
+        "text2mbl_name": "Hallway 4"
+      },
+      {
+        "variable": "room_23",
+        "source_name": "Stairway",
+        "text2mbl_name": "Stairway 2"
+      }
+    ]
+  }
+}

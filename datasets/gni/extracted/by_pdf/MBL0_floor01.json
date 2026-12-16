@@ -1,0 +1,165 @@
+{
+  "id": "MBL0_floor01",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. South Block measures 15096 mm east-west by 4500 mm north-south with its southwest corner at (0, 0) mm. Main Block measures 15096 mm east-west by 8000 mm north-south with its southwest corner at (0, 6500) mm. Rear Core measures 7136 mm east-west by 2000 mm north-south with its southwest corner at (3980, 14500) mm. Main and Rear Core groups Main Block, Rear Core. South Block Unit groups South Block. North West Space belongs to Main and Rear Core. It measures 3720 mm east-west by 7520 mm north-south with its centre at (2100, 10500) mm. North East South Space belongs to Main and Rear Core. It measures 3720 mm east-west by 2513 mm north-south with its centre at (12996, 7996.5) mm. North East North Space belongs to Main and Rear Core. It measures 3720 mm east-west by 4767 mm north-south with its centre at (12996, 11876.5) mm. Core South Space belongs to Main and Rear Core. It measures 2630 mm east-west by 2583 mm north-south with its centre at (5515, 8031.5) mm. Core West Space belongs to Main and Rear Core. It measures 1570 mm east-west by 2653 mm north-south with its centre at (4985, 10749.5) mm. Core East Space belongs to Main and Rear Core. It measures 960 mm east-west by 2653 mm north-south with its centre at (6350, 10749.5) mm. West Lift Zone belongs to Main and Rear Core. It measures 1920 mm east-west by 1760 mm north-south with its centre at (5180, 15380) mm. East Lift Zone belongs to Main and Rear Core. It measures 1900 mm east-west by 1760 mm north-south with its centre at (7330, 15380) mm. Rear Stair Zone belongs to Main and Rear Core. It measures 2356 mm east-west by 1760 mm north-south with its centre at (9698, 15380) mm. South West Space belongs to South Block Unit. It measures 3460 mm east-west by 4020 mm north-south with its centre at (1970, 2250) mm. South East Space belongs to South Block Unit. It measures 10956 mm east-west by 4020 mm north-south with its centre at (9378, 2250) mm. Place an 810 mm door on the east wall of North West Space with its centre 6086 mm from the south end. Place an 810 mm door on the west wall of North East South Space with its centre 2076.8 mm from the south end. Place an 810 mm door on the south wall of Main Block with its centre 9416 mm from the west end. Place an 810 mm door on the east wall of South West Space with its centre 3500 mm from the south end. Place an 810 mm door on the north wall of Core East Space with its centre 480 mm from the west end. Place an 810 mm door on the west wall of Core East Space with its centre 2216.8 mm from the south end. Place an 810 mm door on the west wall of North East North Space with its centre 436.2 mm from the south end. Place an 810 mm door on the north wall of South Block with its centre 1960 mm from the west end. Place an 810 mm door on the north wall of Core South Space with its centre 2193.8 mm from the west end.",
+  "code": "Module module_south = new Module(name: \"South Block\", point: new UV(0, 0), length: 15096, width: 4500);\nModule module_main = new Module(name: \"Main Block\", point: new UV(0, 6500), length: 15096, width: 8000);\nModule module_rear = new Module(name: \"Rear Core\", point: new UV(3980, 14500), length: 7136, width: 2000);\nUnit unit_main = new Unit(name: \"Main and Rear Core\", modules: new List<Module> { module_main, module_rear });\nUnit unit_south = new Unit(name: \"South Block Unit\", modules: new List<Module> { module_south });\nRoom north_west = new Room(name: \"North West Space\", unit: unit_main, central_point: new UV(2100, 10500), length: 3720, width: 7520);\nRoom north_east_south = new Room(name: \"North East South Space\", unit: unit_main, central_point: new UV(12996, 7996.5), length: 3720, width: 2513);\nRoom north_east_north = new Room(name: \"North East North Space\", unit: unit_main, central_point: new UV(12996, 11876.5), length: 3720, width: 4767);\nRoom core_south = new Room(name: \"Core South Space\", unit: unit_main, central_point: new UV(5515, 8031.5), length: 2630, width: 2583);\nRoom core_west = new Room(name: \"Core West Space\", unit: unit_main, central_point: new UV(4985, 10749.5), length: 1570, width: 2653);\nRoom core_east = new Room(name: \"Core East Space\", unit: unit_main, central_point: new UV(6350, 10749.5), length: 960, width: 2653);\nRoom lift_west = new Room(name: \"West Lift Zone\", unit: unit_main, central_point: new UV(5180, 15380), length: 1920, width: 1760);\nRoom lift_east = new Room(name: \"East Lift Zone\", unit: unit_main, central_point: new UV(7330, 15380), length: 1900, width: 1760);\nRoom rear_stair = new Room(name: \"Rear Stair Zone\", unit: unit_main, central_point: new UV(9698, 15380), length: 2356, width: 1760);\nRoom south_west = new Room(name: \"South West Space\", unit: unit_south, central_point: new UV(1970, 2250), length: 3460, width: 4020);\nRoom south_east = new Room(name: \"South East Space\", unit: unit_south, central_point: new UV(9378, 2250), length: 10956, width: 4020);\nUtils.CreateDoorForRoom(room: north_west, direction: \"east\", alignment: \"south\", offset: 5509.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: north_east_south, direction: \"west\", alignment: \"south\", offset: 1500.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_main, direction: \"south\", alignment: \"west\", offset: 8836, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: south_west, direction: \"east\", alignment: \"south\", offset: 2923.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: core_east, direction: \"north\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: core_east, direction: \"west\", alignment: \"south\", offset: 1640.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: north_east_north, direction: \"west\", alignment: \"north\", offset: 3754.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_south, direction: \"north\", alignment: \"west\", offset: 1380, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: core_south, direction: \"north\", alignment: \"west\", offset: 1617.6, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[South Block|x coordinate=0.0|y coordinate=0.0|length=15096.0|width=4500.0]\n[Main Block|x coordinate=0.0|y coordinate=6500.0|length=15096.0|width=8000.0]\n[Rear Core|x coordinate=3980.0|y coordinate=14500.0|length=7136.0|width=2000.0]\nUNIT:\n[Main and Rear Core|x coordinate=0.0|y coordinate=6500.0|length=15096.0|width=10000.0]\n[South Block Unit|x coordinate=0.0|y coordinate=0.0|length=15096.0|width=4500.0]\nROOM:\n[North West Space|x coordinate=240.0|y coordinate=6740.0|length=3720.0|width=7520.0]\n[North East South Space|x coordinate=11136.0|y coordinate=6740.0|length=3720.0|width=2513.0]\n[North East North Space|x coordinate=11136.0|y coordinate=9493.0|length=3720.0|width=4767.0]\n[Core South Space|x coordinate=4200.0|y coordinate=6740.0|length=2630.0|width=2583.0]\n[Core West Space|x coordinate=4200.0|y coordinate=9423.0|length=1570.0|width=2653.0]\n[Core East Space|x coordinate=5870.0|y coordinate=9423.0|length=960.0|width=2653.0]\n[West Lift Zone|x coordinate=4220.0|y coordinate=14500.0|length=1920.0|width=1760.0]\n[East Lift Zone|x coordinate=6380.0|y coordinate=14500.0|length=1900.0|width=1760.0]\n[Rear Stair Zone|x coordinate=8520.0|y coordinate=14500.0|length=2356.0|width=1760.0]\n[South West Space|x coordinate=240.0|y coordinate=240.0|length=3460.0|width=4020.0]\n[South East Space|x coordinate=3900.0|y coordinate=240.0|length=10956.0|width=4020.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL0_floor01.pdf",
+    "source_description": "MBL0. Source: 2026_BIMprojects/model_0_arc.ifc, paired source 2026_BIMprojects/model_0_structure.ifc. Schematic MBL interpretation of the first PDF, GNI model_0_arc.ifc, Ebene 1. The local origin is the south-west corner of the south block at source IFC coordinates (3.216951, -4.501331, 0) metres. All listed coordinates and dimensions are in millimetres. Drawing-up is positive Y, not surveyed north. Three analytical module envelopes are used: South Block 15096 by 4500 at (0,0), Main Block 15096 by 8000 at (0,6500), and Rear Core 7136 by 2000 at (3980,14500). The Main Block and Rear Core form one planning unit, while the South Block is represented as a separate unit. These are analytical groupings, not source-defined prefabricated modules or residential apartments. Eleven rectangular room zones represent the north-west space, two north-east spaces, three smaller core spaces, two lift zones, one rear stair zone and two south-block spaces. The IFC has no IfcSpace records, so room extents are schematic interpretations of walls and circulation outside these rectangles remains unassigned. Generic names avoid inventing unknown room functions. The nine source door nominal widths of 700, 810 or 1510 and their 2110 height are retained. Door anchors are projected onto schematic room or module walls and adjusted along them if required to fit. The MBL uses the published NL2CMBL classes with their required Document argument. All helper functions used for doors are included in the code. Wall heights are assumed to be 3000. Source wall thicknesses, curtain-wall mullions and glazing, terrain, detailed stairs, lift equipment, structural details and exact door swings are simplified or omitted from this MBL. The included PDF is the original geometry-derived plan with visible text removed, while this code is a simplified layout interpretation. The code has not been compiled or executed in Revit and is not a ground-truth reconstruction. Corresponding figure-only file: MBL0_floor01.pdf. GNI BIM Dataset, Wang et al. (2026), https://zenodo.org/records/19722012, CC BY 4.0. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "North west access",
+        "source_ifc_guid": "0Kx3SNJP5238OAvg$ONPud",
+        "host": "North West Space",
+        "host_variable": "north_west",
+        "side": "east",
+        "source_anchor_mm": [
+          4130.5,
+          12826.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 12826.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "North east south access",
+        "source_ifc_guid": "0Kx3SNJP5238OAvg$ONPsd",
+        "host": "North East South Space",
+        "host_variable": "north_east_south",
+        "side": "west",
+        "source_anchor_mm": [
+          10965.5,
+          8833.0
+        ],
+        "source_width_mm": 700,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 8816.8,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Main entrance",
+        "source_ifc_guid": "0Kx3SNJP5238OAvg$ONPqd",
+        "host": "Main Block",
+        "host_variable": "module_main",
+        "side": "south",
+        "source_anchor_mm": [
+          9416.0,
+          6670.5
+        ],
+        "source_width_mm": 1510,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 9416.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "South internal access",
+        "source_ifc_guid": "1H1Cmm7857_ftTuOIIlm9n",
+        "host": "South West Space",
+        "host_variable": "south_west",
+        "side": "east",
+        "source_anchor_mm": [
+          3769.5,
+          3740.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 3740.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Core east north access",
+        "source_ifc_guid": "2E3a_Ldfv5UhYcOn0G8tuk",
+        "host": "Core East Space",
+        "host_variable": "core_east",
+        "side": "north",
+        "source_anchor_mm": [
+          6350.0,
+          12145.5
+        ],
+        "source_width_mm": 700,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 6350.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Core internal access",
+        "source_ifc_guid": "2E3a_Ldfv5UhYcOn0G8tcE",
+        "host": "Core East Space",
+        "host_variable": "core_east",
+        "side": "west",
+        "source_anchor_mm": [
+          5800.5,
+          11686.0
+        ],
+        "source_width_mm": 700,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 11639.8,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "North east north access",
+        "source_ifc_guid": "1AYT62fXr3lQwZak24KN0G",
+        "host": "North East North Space",
+        "host_variable": "north_east_north",
+        "side": "west",
+        "source_anchor_mm": [
+          10965.5,
+          9894.2
+        ],
+        "source_width_mm": 700,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 9929.2,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "South entrance",
+        "source_ifc_guid": "2jKJUApzzCSu7P2Ns6NPFX",
+        "host": "South Block",
+        "host_variable": "module_south",
+        "side": "north",
+        "source_anchor_mm": [
+          1960.0,
+          4430.5
+        ],
+        "source_width_mm": 1510,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 1960.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Core south north access",
+        "source_ifc_guid": "2ibOUgR2fCfhVel6emmGIa",
+        "host": "Core South Space",
+        "host_variable": "core_south",
+        "side": "north",
+        "source_anchor_mm": [
+          6460.0,
+          9353.5
+        ],
+        "source_width_mm": 700,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 6393.8,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "MBL0_floor01",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 11281.74 mm east-west by 7910 mm north-south with its southwest corner at (0, 0) mm. Planning Unit 1 groups Block 1. 会议室 belongs to Planning Unit 1. It measures 10640 mm east-west by 6400 mm north-south with its centre at (5520, 3975) mm. 面积 belongs to Planning Unit 1. It measures 10960 mm east-west by 7600 mm north-south with its centre at (5482.5, 3962.5) mm. 面积 2 belongs to Planning Unit 1. It measures 10960 mm east-west by 7520 mm north-south with its centre at (5485, 3925) mm. Place an 810 mm door on the south wall of Block 1 with its centre 10051.74 mm from the west end. Place an 810 mm door on the north wall of 面积 with its centre 10059.24 mm from the west end. Place an 810 mm door on the west wall of 面积 with its centre 6152.5 mm from the south end. Place an 810 mm door on the west wall of 面积 with its centre 3802.5 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(0, 0), length: 11281.74, width: 7910);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1 });\nRoom room_1 = new Room(name: \"\\u4f1a\\u8bae\\u5ba4\", unit: unit_1, central_point: new UV(5520, 3975), length: 10640, width: 6400);\nRoom room_2 = new Room(name: \"\\u9762\\u79ef\", unit: unit_1, central_point: new UV(5482.5, 3962.5), length: 10960, width: 7600);\nRoom room_3 = new Room(name: \"\\u9762\\u79ef 2\", unit: unit_1, central_point: new UV(5485, 3925), length: 10960, width: 7520);\nUtils.CreateDoorForModule(module: module_1, direction: \"south\", alignment: \"west\", offset: 9471.74, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"north\", alignment: \"west\", offset: 9483.04, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"west\", alignment: \"south\", offset: 5576.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"west\", alignment: \"south\", offset: 3226.3, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=0.0|y coordinate=0.0|length=11281.74|width=7910.0]\nUNIT:\n[Planning Unit 1|x coordinate=0.0|y coordinate=0.0|length=11281.74|width=7910.0]\nROOM:\n[会议室|x coordinate=200.0|y coordinate=775.0|length=10640.0|width=6400.0]\n[面积|x coordinate=2.5|y coordinate=162.5|length=10960.0|width=7600.0]\n[面积 2|x coordinate=5.0|y coordinate=165.0|length=10960.0|width=7520.0]",
+  "source": {
+    "dataset": "mendeley",
+    "pdf": "panels/MBL0_floor01.pdf",
+    "source_description": "MBL0, source BIM_meeting_room.ifc. Level F1, source elevation 0 metres. The corresponding figure-only PDF is MBL0_floor01.pdf. Floor selection: IFC level(s) F1. Local cut at 1.20 m. The 2D frame rotates source XY by 0 degrees and then subtracts rotated origin (-0.025000, -0.025000) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 1 inferred rectangular block envelopes, 1 planning units and 3 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 4 source doors are represented by 4 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with very detailed surface projections simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: Zhengtao Wang (2025), BIM Spatial Models for Construction Dependency Inference and Scheduling Optimization, version 1, Mendeley Data, DOI 10.17632/fm9myphk9g.1. https://data.mendeley.com/datasets/fm9myphk9g/1. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Changes: IFC geometry was projected to vector floor plans and interpreted as simplified MBL code."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "21FT_vhPf9CPV9SPV7Mpzi",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "south",
+        "source_anchor_mm": [
+          10051.74,
+          135.0
+        ],
+        "source_width_mm": 1050,
+        "source_height_mm": 2350,
+        "intended_centre_along_wall_mm": 10051.74,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "21FT_vhPf9CPV9SPV7Mp_$",
+        "host": "面积",
+        "host_variable": "room_2",
+        "side": "north",
+        "source_anchor_mm": [
+          10061.74,
+          7770.0
+        ],
+        "source_width_mm": 1070,
+        "source_height_mm": 2350,
+        "intended_centre_along_wall_mm": 10061.74,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "155Ek2QKnFlvMeFSKBsK9J",
+        "host": "面积",
+        "host_variable": "room_2",
+        "side": "west",
+        "source_anchor_mm": [
+          30.0,
+          6315.0
+        ],
+        "source_width_mm": 700,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 6315.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "155Ek2QKnFlvMeFSKBsKNq",
+        "host": "面积",
+        "host_variable": "room_2",
+        "side": "west",
+        "source_anchor_mm": [
+          30.0,
+          3965.0
+        ],
+        "source_width_mm": 800,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 3965.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [],
+    "name_changes": [
+      {
+        "variable": "room_3",
+        "source_name": "面积",
+        "text2mbl_name": "面积 2"
+      }
+    ]
+  }
+}

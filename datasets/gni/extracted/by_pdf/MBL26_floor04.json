@@ -1,0 +1,103 @@
+{
+  "id": "MBL26_floor04",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 5000 mm east-west by 30000 mm north-south with its southwest corner at (195, 150) mm. Block 2 measures 12565.7 mm east-west by 1559.88 mm north-south with its southwest corner at (5352.5, 12893.7) mm. Block 3 measures 3986.36 mm east-west by 1305.72 mm north-south with its southwest corner at (16964.94, 16186.78) mm. Block 4 measures 1559.88 mm east-west by 1559.88 mm north-south with its southwest corner at (16964.94, 14626.9) mm. Block 5 measures 1020 mm east-west by 1040 mm north-south with its southwest corner at (18926.8, 13960.9) mm. Block 6 measures 12305.72 mm east-west by 4512.6 mm north-south with its southwest corner at (5352.5, 25393.7) mm. Block 7 measures 2253.16 mm east-west by 3293.08 mm north-south with its southwest corner at (17658.22, 25393.7) mm. Block 8 measures 953.26 mm east-west by 1299.9 mm north-south with its southwest corner at (19911.38, 25393.7) mm. Planning Unit 1 groups Block 1. Planning Unit 2 groups Block 2, Block 3, Block 4. Planning Unit 3 groups Block 5. Planning Unit 4 groups Block 6, Block 7, Block 8. Cabin Room belongs to Planning Unit 4. It measures 3906.3 mm east-west by 2748.7 mm north-south with its centre at (7148.15, 28618.15) mm. Cabin Room 2 belongs to Planning Unit 4. It measures 3612.5 mm east-west by 2748.7 mm north-south with its centre at (11295.05, 28618.15) mm. Cabin Room 3 belongs to Planning Unit 4. It measures 3412.5 mm east-west by 2748.7 mm north-south with its centre at (15195.05, 28618.15) mm. Place an 810 mm door on the south wall of Cabin Room with its centre 862.5 mm from the west end. Place an 810 mm door on the south wall of Cabin Room 2 with its centre 604.95 mm from the west end. Place an 810 mm door on the south wall of Cabin Room 3 with its centre 604.95 mm from the west end. Place an 810 mm door on the east wall of Block 1 with its centre 13105 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(195, 150), length: 5000, width: 30000);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(5352.5, 12893.7), length: 12565.7, width: 1559.88);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(16964.94, 16186.78), length: 3986.36, width: 1305.72);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(16964.94, 14626.9), length: 1559.88, width: 1559.88);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(18926.8, 13960.9), length: 1020, width: 1040);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(5352.5, 25393.7), length: 12305.72, width: 4512.6);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(17658.22, 25393.7), length: 2253.16, width: 3293.08);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(19911.38, 25393.7), length: 953.26, width: 1299.9);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1 });\nUnit unit_2 = new Unit(name: \"Planning Unit 2\", modules: new List<Module> { module_2, module_3, module_4 });\nUnit unit_3 = new Unit(name: \"Planning Unit 3\", modules: new List<Module> { module_5 });\nUnit unit_4 = new Unit(name: \"Planning Unit 4\", modules: new List<Module> { module_6, module_7, module_8 });\nRoom room_1 = new Room(name: \"Cabin Room\", unit: unit_4, central_point: new UV(7148.15, 28618.15), length: 3906.3, width: 2748.7);\nRoom room_2 = new Room(name: \"Cabin Room 2\", unit: unit_4, central_point: new UV(11295.05, 28618.15), length: 3612.5, width: 2748.7);\nRoom room_3 = new Room(name: \"Cabin Room 3\", unit: unit_4, central_point: new UV(15195.05, 28618.15), length: 3412.5, width: 2748.7);\nUtils.CreateDoorForRoom(room: room_1, direction: \"south\", alignment: \"west\", offset: 286.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"south\", alignment: \"west\", offset: 28.75, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_3, direction: \"south\", alignment: \"west\", offset: 28.75, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"east\", alignment: \"south\", offset: 12525, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=195.0|y coordinate=150.0|length=5000.0|width=30000.0]\n[Block 2|x coordinate=5352.5|y coordinate=12893.7|length=12565.7|width=1559.88]\n[Block 3|x coordinate=16964.94|y coordinate=16186.78|length=3986.36|width=1305.72]\n[Block 4|x coordinate=16964.94|y coordinate=14626.9|length=1559.88|width=1559.88]\n[Block 5|x coordinate=18926.8|y coordinate=13960.9|length=1020.0|width=1040.0]\n[Block 6|x coordinate=5352.5|y coordinate=25393.7|length=12305.72|width=4512.6]\n[Block 7|x coordinate=17658.22|y coordinate=25393.7|length=2253.16|width=3293.08]\n[Block 8|x coordinate=19911.38|y coordinate=25393.7|length=953.26|width=1299.9]\nUNIT:\n[Planning Unit 1|x coordinate=195.0|y coordinate=150.0|length=5000.0|width=30000.0]\n[Planning Unit 2|x coordinate=5352.5|y coordinate=12893.7|length=15598.8|width=4598.799999999999]\n[Planning Unit 3|x coordinate=18926.8|y coordinate=13960.9|length=1020.0|width=1040.0]\n[Planning Unit 4|x coordinate=5352.5|y coordinate=25393.7|length=15512.14|width=4512.600000000002]\nROOM:\n[Cabin Room|x coordinate=5195.0|y coordinate=27243.800000000003|length=3906.3|width=2748.7]\n[Cabin Room 2|x coordinate=9488.8|y coordinate=27243.800000000003|length=3612.5|width=2748.7]\n[Cabin Room 3|x coordinate=13488.8|y coordinate=27243.800000000003|length=3412.5|width=2748.7]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL26_floor04.pdf",
+    "source_description": "MBL26, source 2025_BIMfundamentals/model_17.ifc. Level Floor 3, source elevation 10.2 metres. The corresponding figure-only PDF is MBL26_floor04.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 1.65989e-14 degrees and then subtracts rotated origin (-7.933689, -13.243387) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 8 inferred rectangular block envelopes, 4 planning units and 3 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 4 source doors are represented by 4 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "1pFhixWGr7$e3hKmrpgDkg",
+        "host": "Cabin Room",
+        "host_variable": "room_1",
+        "side": "south",
+        "source_anchor_mm": [
+          6057.5,
+          27071.5
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 6057.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "1pFhixWGr7$e3hKmrpgDkh",
+        "host": "Cabin Room 2",
+        "host_variable": "room_2",
+        "side": "south",
+        "source_anchor_mm": [
+          10093.75,
+          27071.5
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 10093.75,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "1pFhixWGr7$e3hKmrpgDkq",
+        "host": "Cabin Room 3",
+        "host_variable": "room_3",
+        "side": "south",
+        "source_anchor_mm": [
+          14093.75,
+          27071.5
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 14093.75,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "1Nu_V6j6rE9Oc2n6Hl69Il",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "east",
+        "source_anchor_mm": [
+          5173.5,
+          13255.0
+        ],
+        "source_width_mm": 810,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 13255.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [],
+    "name_changes": [
+      {
+        "variable": "room_2",
+        "source_name": "Cabin Room",
+        "text2mbl_name": "Cabin Room 2"
+      },
+      {
+        "variable": "room_3",
+        "source_name": "Cabin Room",
+        "text2mbl_name": "Cabin Room 3"
+      }
+    ],
+    "previous_coordinate_discrepancy": {
+      "UNIT": {
+        "max_listed_difference_mm": 1180.3
+      }
+    },
+    "source_unit_coordinates": "[Planning Unit 1|x coordinate=195|y coordinate=150|length=5000|width=30000]\n[Planning Unit 2|x coordinate=5352.5|y coordinate=12893.7|length=15598.8|width=4598.8]\n[Planning Unit 3|x coordinate=17966.8|y coordinate=13960.9|length=1980|width=2220.3]\n[Planning Unit 4|x coordinate=5352.5|y coordinate=25393.7|length=15598.8|width=4512.6]"
+  }
+}

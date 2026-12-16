@@ -1,0 +1,465 @@
+{
+  "id": "MBL1_floor04",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (7673.33, 80) mm. Block 2 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (21473.32, 97.37) mm. Block 3 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (28473.32, 106.17) mm. Block 4 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (42273.31, 123.54) mm. Block 5 measures 2720 mm east-west by 6480 mm north-south with its southwest corner at (46545.12, 868.92) mm. Block 6 measures 4237.44 mm east-west by 7558.68 mm north-south with its southwest corner at (8328.78, 1151) mm. Block 7 measures 4237.44 mm east-west by 7558.68 mm north-south with its southwest corner at (17605.34, 1151) mm. Block 8 measures 5268.17 mm east-west by 3550.29 mm north-south with its southwest corner at (8328.78, 9053.26) mm. Block 9 measures 5268.17 mm east-west by 3550.29 mm north-south with its southwest corner at (16574.61, 9053.26) mm. Block 10 measures 3092.19 mm east-west by 5268.17 mm north-south with its southwest corner at (4893.01, 7335.38) mm. Block 11 measures 3092.19 mm east-west by 5268.17 mm north-south with its southwest corner at (22186.35, 7335.38) mm. Block 12 measures 2405.03 mm east-west by 5840.8 mm north-south with its southwest corner at (5580.16, 1151) mm. Block 13 measures 2405.03 mm east-west by 5840.8 mm north-south with its southwest corner at (22186.35, 1151) mm. Block 14 measures 2290.51 mm east-west by 3550.29 mm north-south with its southwest corner at (13940.52, 5159.39) mm. Block 15 measures 687.15 mm east-west by 3893.87 mm north-south with its southwest corner at (4893.01, 1151) mm. Block 16 measures 687.15 mm east-west by 3893.87 mm north-south with its southwest corner at (24591.39, 1151) mm. Block 17 measures 1145.25 mm east-west by 1374.31 mm north-south with its southwest corner at (12795.27, 5502.97) mm. Block 18 measures 1030.73 mm east-west by 1374.31 mm north-south with its southwest corner at (12566.22, 7335.38) mm. Block 19 measures 1030.73 mm east-west by 1374.31 mm north-south with its southwest corner at (16574.61, 7335.38) mm. Block 20 measures 687.15 mm east-west by 1832.41 mm north-south with its southwest corner at (4893.01, 5159.39) mm. Block 21 measures 687.15 mm east-west by 1832.41 mm north-south with its southwest corner at (24591.39, 5159.39) mm. Block 22 measures 4240 mm east-west by 7600 mm north-south with its southwest corner at (29098.47, 1142.65) mm. Block 23 measures 5280 mm east-west by 3600 mm north-south with its southwest corner at (29098.47, 9062.65) mm. Block 24 measures 3200 mm east-west by 5360 mm north-south with its southwest corner at (25658.47, 7302.65) mm. Block 25 measures 2480 mm east-west by 5920 mm north-south with its southwest corner at (26378.47, 1142.65) mm. Block 26 measures 720 mm east-west by 3920 mm north-south with its southwest corner at (25658.47, 1142.65) mm. Block 27 measures 1040 mm east-west by 1440 mm north-south with its southwest corner at (33338.47, 7302.65) mm. Block 28 measures 720 mm east-west by 1920 mm north-south with its southwest corner at (25658.47, 5142.65) mm. Block 29 measures 4240 mm east-west by 7600 mm north-south with its southwest corner at (38393.42, 1158.76) mm. Block 30 measures 5280 mm east-west by 3520 mm north-south with its southwest corner at (37353.42, 9078.76) mm. Block 31 measures 3200 mm east-west by 5360 mm north-south with its southwest corner at (42953.42, 7318.76) mm. Block 32 measures 2480 mm east-west by 5920 mm north-south with its southwest corner at (42953.42, 1158.76) mm. Block 33 measures 2400 mm east-west by 3600 mm north-south with its southwest corner at (34713.42, 5158.76) mm. Block 34 measures 720 mm east-west by 3920 mm north-south with its southwest corner at (45433.42, 1158.76) mm. Block 35 measures 1040 mm east-west by 1440 mm north-south with its southwest corner at (37113.42, 5478.76) mm. Block 36 measures 1040 mm east-west by 1440 mm north-south with its southwest corner at (37353.42, 7318.76) mm. Block 37 measures 720 mm east-west by 1920 mm north-south with its southwest corner at (45433.42, 5158.76) mm. Block 38 measures 800 mm east-west by 1840 mm north-south with its southwest corner at (16575.86, 5181.26) mm. Block 39 measures 960 mm east-west by 1440 mm north-south with its southwest corner at (33665.37, 5442.71) mm. Block 40 measures 2445.67 mm east-west by 533.08 mm north-south with its southwest corner at (13862.41, 8997.9) mm. Block 41 measures 2445.67 mm east-west by 533.08 mm north-south with its southwest corner at (34657.39, 9024.06) mm. Block 42 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (7557.17, 12919.88) mm. Block 43 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (10057.17, 12923.03) mm. Block 44 measures 3600 mm east-west by 3760 mm north-south with its southwest corner at (13303.47, 12927.1) mm. Block 45 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (19057.17, 12934.35) mm. Block 46 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (21557.16, 12937.5) mm. Block 47 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (28357.16, 12946.06) mm. Block 48 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (30857.16, 12949.2) mm. Block 49 measures 3600 mm east-west by 3760 mm north-south with its southwest corner at (34103.3, 12953.27) mm. Block 50 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (39857.15, 12960.53) mm. Block 51 measures 1120 mm east-west by 720 mm north-south with its southwest corner at (42357.15, 12963.67) mm. Planning Unit 1 groups Block 1. Planning Unit 2 groups Block 2. Planning Unit 3 groups Block 3. Planning Unit 4 groups Block 4. Planning Unit 5 groups Block 5. Planning Unit 6 groups Block 6, Block 7, Block 8, Block 9, Block 10, Block 11, Block 12, Block 13, Block 14, Block 15, Block 16, Block 17, Block 18, Block 19, Block 20, Block 21. Planning Unit 7 groups Block 22, Block 23, Block 24, Block 25, Block 26, Block 27, Block 28. Planning Unit 8 groups Block 29, Block 30, Block 31, Block 32, Block 33, Block 34, Block 35, Block 36, Block 37. Planning Unit 9 groups Block 38. Planning Unit 10 groups Block 39. Planning Unit 11 groups Block 40. Planning Unit 12 groups Block 41. Planning Unit 13 groups Block 42. Planning Unit 14 groups Block 43. Planning Unit 15 groups Block 44. Planning Unit 16 groups Block 45. Planning Unit 17 groups Block 46. Planning Unit 18 groups Block 47. Planning Unit 19 groups Block 48. Planning Unit 20 groups Block 49. Planning Unit 21 groups Block 50. Planning Unit 22 groups Block 51. Space Zone 1 belongs to Planning Unit 20. It measures 3280 mm east-west by 3520 mm north-south with its centre at (35893.49, 14863.46) mm. Space Zone 2 belongs to Planning Unit 15. It measures 3280 mm east-west by 3520 mm north-south with its centre at (15093.66, 14837.29) mm. Space Zone 3 belongs to Planning Unit 8. It measures 2240 mm east-west by 1840 mm north-south with its centre at (41378.65, 11561.01) mm. Space Zone 4 belongs to Planning Unit 7. It measures 2240 mm east-west by 1840 mm north-south with its centre at (30428.54, 11547.24) mm. Space Zone 5 belongs to Planning Unit 6. It measures 2240 mm east-west by 1840 mm north-south with its centre at (9628.53, 11521.06) mm. Space Zone 6 belongs to Planning Unit 8. It measures 2880 mm east-west by 2720 mm north-south with its centre at (44548.79, 11104.6) mm. Space Zone 7 belongs to Planning Unit 7. It measures 2880 mm east-west by 2720 mm north-south with its centre at (27248.66, 11086.56) mm. Space Zone 8 belongs to Planning Unit 6. It measures 2880 mm east-west by 2720 mm north-south with its centre at (23748.66, 11078.43) mm. Space Zone 9 belongs to Planning Unit 6. It measures 2880 mm east-west by 2720 mm north-south with its centre at (6448.67, 11060.38) mm. Space Zone 10 belongs to Planning Unit 8. It measures 2480 mm east-west by 3280 mm north-south with its centre at (38798.79, 10869.72) mm. Space Zone 11 belongs to Planning Unit 7. It measures 2480 mm east-west by 3280 mm north-south with its centre at (32998.91, 10860.66) mm. Space Zone 12 belongs to Planning Unit 6. It measures 2480 mm east-west by 3280 mm north-south with its centre at (17998.53, 10843.54) mm. Space Zone 13 belongs to Planning Unit 6. It measures 2480 mm east-west by 3280 mm north-south with its centre at (12198.67, 10834.49) mm. Space Zone 14 belongs to Planning Unit 8. It measures 1600 mm east-west by 1120 mm north-south with its centre at (45212.3, 9057.62) mm. Space Zone 15 belongs to Planning Unit 7. It measures 1600 mm east-west by 1120 mm north-south with its centre at (26612.31, 9032.83) mm. Space Zone 16 belongs to Planning Unit 6. It measures 1600 mm east-west by 1120 mm north-south with its centre at (24412.31, 9031.47) mm. Space Zone 17 belongs to Planning Unit 6. It measures 1600 mm east-west by 1120 mm north-south with its centre at (5812.32, 9006.66) mm. Space Zone 18 belongs to Planning Unit 6. It measures 1920 mm east-west by 3040 mm north-south with its centre at (15073.66, 7087.92) mm. Space Zone 19 belongs to Planning Unit 8. It measures 2000 mm east-west by 3280 mm north-south with its centre at (35863.61, 6994.22) mm. Space Zone 20 belongs to Planning Unit 6. It measures 3920 mm east-west by 6320 mm north-south with its centre at (19733.52, 5482.77) mm. Space Zone 21 belongs to Planning Unit 8. It measures 1440 mm east-west by 1440 mm north-south with its centre at (45277.96, 6176.11) mm. Space Zone 22 belongs to Planning Unit 7. It measures 1440 mm east-west by 1440 mm north-south with its centre at (26535.71, 6152.83) mm. Space Zone 23 belongs to Planning Unit 6. It measures 1440 mm east-west by 1440 mm north-south with its centre at (24477.97, 6149.94) mm. Space Zone 24 belongs to Planning Unit 6. It measures 1440 mm east-west by 1440 mm north-south with its centre at (5735.72, 6126.66) mm. Space Zone 25 belongs to Planning Unit 8. It measures 3920 mm east-west by 6320 mm north-south with its centre at (40533.65, 5508.95) mm. Space Zone 26 belongs to Planning Unit 7. It measures 3920 mm east-west by 6320 mm north-south with its centre at (31214.07, 5497.24) mm. Space Zone 27 belongs to Planning Unit 6. It measures 3920 mm east-west by 6320 mm north-south with its centre at (10414.09, 5471.07) mm. Space Zone 28 belongs to Planning Unit 5. It measures 2400 mm east-west by 6160 mm north-south with its centre at (47895.31, 4099.11) mm. Space Zone 29 belongs to Planning Unit 8. It measures 2880 mm east-west by 3600 mm north-south with its centre at (44555.83, 3114.61) mm. Space Zone 30 belongs to Planning Unit 7. It measures 2880 mm east-west by 3600 mm north-south with its centre at (27258.1, 3092.84) mm. Space Zone 31 belongs to Planning Unit 6. It measures 2880 mm east-west by 3600 mm north-south with its centre at (23755.59, 3088.43) mm. Space Zone 32 belongs to Planning Unit 6. It measures 2880 mm east-west by 3600 mm north-south with its centre at (6458.11, 3066.66) mm. Place an 810 mm door on the south wall of Block 8 with its centre 3155.22 mm from the west end. Place an 810 mm door on the east wall of Block 18 with its centre 738.11 mm from the south end. Place an 810 mm door on the west wall of Block 19 with its centre 738.11 mm from the south end. Place an 810 mm door on the north wall of Block 13 with its centre 701.88 mm from the west end. Place an 810 mm door on the south wall of Block 9 with its centre 2107.52 mm from the west end. Place an 810 mm door on the south wall of Space Zone 5 with its centre 1022.79 mm from the west end. Place an 810 mm door on the south wall of Block 30 with its centre 2128.96 mm from the west end. Place an 810 mm door on the west wall of Block 36 with its centre 803.8 mm from the south end. Place an 810 mm door on the east wall of Block 27 with its centre 803.8 mm from the south end. Place an 810 mm door on the south wall of Block 23 with its centre 3185.78 mm from the west end. Place an 810 mm door on the south wall of Space Zone 3 with its centre 1172.64 mm from the west end. Place an 810 mm door on the south wall of Space Zone 4 with its centre 1022.89 mm from the west end. Place an 810 mm door on the east wall of Block 33 with its centre 1018.61 mm from the south end. Place an 810 mm door on the west wall of Block 33 with its centre 1015.08 mm from the south end. Place an 810 mm door on the west wall of Block 14 with its centre 988.28 mm from the south end. Place an 810 mm door on the west wall of Block 38 with its centre 969.93 mm from the south end. Place an 810 mm door on the east wall of Space Zone 24 with its centre 486.2 mm from the south end. Place an 810 mm door on the south wall of Space Zone 17 with its centre 1063.8 mm from the west end. Place an 810 mm door on the north wall of Block 12 with its centre 1724.62 mm from the west end. Place an 810 mm door on the north wall of Block 25 with its centre 1704.07 mm from the west end. Place an 810 mm door on the west wall of Space Zone 21 with its centre 486.2 mm from the south end. Place an 810 mm door on the south wall of Space Zone 14 with its centre 536.2 mm from the west end. Place an 810 mm door on the north wall of Block 32 with its centre 712.71 mm from the west end. Place an 810 mm door on the west wall of Space Zone 23 with its centre 486.2 mm from the south end. Place an 810 mm door on the south wall of Space Zone 16 with its centre 536.2 mm from the west end. Place an 810 mm door on the east wall of Space Zone 22 with its centre 486.2 mm from the south end. Place an 810 mm door on the south wall of Space Zone 15 with its centre 1063.8 mm from the west end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(7673.33, 80), length: 1120, width: 720);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(21473.32, 97.37), length: 1120, width: 720);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(28473.32, 106.17), length: 1120, width: 720);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(42273.31, 123.54), length: 1120, width: 720);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(46545.12, 868.92), length: 2720, width: 6480);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(8328.78, 1151), length: 4237.44, width: 7558.68);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(17605.34, 1151), length: 4237.44, width: 7558.68);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(8328.78, 9053.26), length: 5268.17, width: 3550.29);\nModule module_9 = new Module(name: \"Block 9\", point: new UV(16574.61, 9053.26), length: 5268.17, width: 3550.29);\nModule module_10 = new Module(name: \"Block 10\", point: new UV(4893.01, 7335.38), length: 3092.19, width: 5268.17);\nModule module_11 = new Module(name: \"Block 11\", point: new UV(22186.35, 7335.38), length: 3092.19, width: 5268.17);\nModule module_12 = new Module(name: \"Block 12\", point: new UV(5580.16, 1151), length: 2405.03, width: 5840.8);\nModule module_13 = new Module(name: \"Block 13\", point: new UV(22186.35, 1151), length: 2405.03, width: 5840.8);\nModule module_14 = new Module(name: \"Block 14\", point: new UV(13940.52, 5159.39), length: 2290.51, width: 3550.29);\nModule module_15 = new Module(name: \"Block 15\", point: new UV(4893.01, 1151), length: 687.15, width: 3893.87);\nModule module_16 = new Module(name: \"Block 16\", point: new UV(24591.39, 1151), length: 687.15, width: 3893.87);\nModule module_17 = new Module(name: \"Block 17\", point: new UV(12795.27, 5502.97), length: 1145.25, width: 1374.31);\nModule module_18 = new Module(name: \"Block 18\", point: new UV(12566.22, 7335.38), length: 1030.73, width: 1374.31);\nModule module_19 = new Module(name: \"Block 19\", point: new UV(16574.61, 7335.38), length: 1030.73, width: 1374.31);\nModule module_20 = new Module(name: \"Block 20\", point: new UV(4893.01, 5159.39), length: 687.15, width: 1832.41);\nModule module_21 = new Module(name: \"Block 21\", point: new UV(24591.39, 5159.39), length: 687.15, width: 1832.41);\nModule module_22 = new Module(name: \"Block 22\", point: new UV(29098.47, 1142.65), length: 4240, width: 7600);\nModule module_23 = new Module(name: \"Block 23\", point: new UV(29098.47, 9062.65), length: 5280, width: 3600);\nModule module_24 = new Module(name: \"Block 24\", point: new UV(25658.47, 7302.65), length: 3200, width: 5360);\nModule module_25 = new Module(name: \"Block 25\", point: new UV(26378.47, 1142.65), length: 2480, width: 5920);\nModule module_26 = new Module(name: \"Block 26\", point: new UV(25658.47, 1142.65), length: 720, width: 3920);\nModule module_27 = new Module(name: \"Block 27\", point: new UV(33338.47, 7302.65), length: 1040, width: 1440);\nModule module_28 = new Module(name: \"Block 28\", point: new UV(25658.47, 5142.65), length: 720, width: 1920);\nModule module_29 = new Module(name: \"Block 29\", point: new UV(38393.42, 1158.76), length: 4240, width: 7600);\nModule module_30 = new Module(name: \"Block 30\", point: new UV(37353.42, 9078.76), length: 5280, width: 3520);\nModule module_31 = new Module(name: \"Block 31\", point: new UV(42953.42, 7318.76), length: 3200, width: 5360);\nModule module_32 = new Module(name: \"Block 32\", point: new UV(42953.42, 1158.76), length: 2480, width: 5920);\nModule module_33 = new Module(name: \"Block 33\", point: new UV(34713.42, 5158.76), length: 2400, width: 3600);\nModule module_34 = new Module(name: \"Block 34\", point: new UV(45433.42, 1158.76), length: 720, width: 3920);\nModule module_35 = new Module(name: \"Block 35\", point: new UV(37113.42, 5478.76), length: 1040, width: 1440);\nModule module_36 = new Module(name: \"Block 36\", point: new UV(37353.42, 7318.76), length: 1040, width: 1440);\nModule module_37 = new Module(name: \"Block 37\", point: new UV(45433.42, 5158.76), length: 720, width: 1920);\nModule module_38 = new Module(name: \"Block 38\", point: new UV(16575.86, 5181.26), length: 800, width: 1840);\nModule module_39 = new Module(name: \"Block 39\", point: new UV(33665.37, 5442.71), length: 960, width: 1440);\nModule module_40 = new Module(name: \"Block 40\", point: new UV(13862.41, 8997.9), length: 2445.67, width: 533.08);\nModule module_41 = new Module(name: \"Block 41\", point: new UV(34657.39, 9024.06), length: 2445.67, width: 533.08);\nModule module_42 = new Module(name: \"Block 42\", point: new UV(7557.17, 12919.88), length: 1120, width: 720);\nModule module_43 = new Module(name: \"Block 43\", point: new UV(10057.17, 12923.03), length: 1120, width: 720);\nModule module_44 = new Module(name: \"Block 44\", point: new UV(13303.47, 12927.1), length: 3600, width: 3760);\nModule module_45 = new Module(name: \"Block 45\", point: new UV(19057.17, 12934.35), length: 1120, width: 720);\nModule module_46 = new Module(name: \"Block 46\", point: new UV(21557.16, 12937.5), length: 1120, width: 720);\nModule module_47 = new Module(name: \"Block 47\", point: new UV(28357.16, 12946.06), length: 1120, width: 720);\nModule module_48 = new Module(name: \"Block 48\", point: new UV(30857.16, 12949.2), length: 1120, width: 720);\nModule module_49 = new Module(name: \"Block 49\", point: new UV(34103.3, 12953.27), length: 3600, width: 3760);\nModule module_50 = new Module(name: \"Block 50\", point: new UV(39857.15, 12960.53), length: 1120, width: 720);\nModule module_51 = new Module(name: \"Block 51\", point: new UV(42357.15, 12963.67), length: 1120, width: 720);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1 });\nUnit unit_2 = new Unit(name: \"Planning Unit 2\", modules: new List<Module> { module_2 });\nUnit unit_3 = new Unit(name: \"Planning Unit 3\", modules: new List<Module> { module_3 });\nUnit unit_4 = new Unit(name: \"Planning Unit 4\", modules: new List<Module> { module_4 });\nUnit unit_5 = new Unit(name: \"Planning Unit 5\", modules: new List<Module> { module_5 });\nUnit unit_6 = new Unit(name: \"Planning Unit 6\", modules: new List<Module> { module_6, module_7, module_8, module_9, module_10, module_11, module_12, module_13, module_14, module_15, module_16, module_17, module_18, module_19, module_20, module_21 });\nUnit unit_7 = new Unit(name: \"Planning Unit 7\", modules: new List<Module> { module_22, module_23, module_24, module_25, module_26, module_27, module_28 });\nUnit unit_8 = new Unit(name: \"Planning Unit 8\", modules: new List<Module> { module_29, module_30, module_31, module_32, module_33, module_34, module_35, module_36, module_37 });\nUnit unit_9 = new Unit(name: \"Planning Unit 9\", modules: new List<Module> { module_38 });\nUnit unit_10 = new Unit(name: \"Planning Unit 10\", modules: new List<Module> { module_39 });\nUnit unit_11 = new Unit(name: \"Planning Unit 11\", modules: new List<Module> { module_40 });\nUnit unit_12 = new Unit(name: \"Planning Unit 12\", modules: new List<Module> { module_41 });\nUnit unit_13 = new Unit(name: \"Planning Unit 13\", modules: new List<Module> { module_42 });\nUnit unit_14 = new Unit(name: \"Planning Unit 14\", modules: new List<Module> { module_43 });\nUnit unit_15 = new Unit(name: \"Planning Unit 15\", modules: new List<Module> { module_44 });\nUnit unit_16 = new Unit(name: \"Planning Unit 16\", modules: new List<Module> { module_45 });\nUnit unit_17 = new Unit(name: \"Planning Unit 17\", modules: new List<Module> { module_46 });\nUnit unit_18 = new Unit(name: \"Planning Unit 18\", modules: new List<Module> { module_47 });\nUnit unit_19 = new Unit(name: \"Planning Unit 19\", modules: new List<Module> { module_48 });\nUnit unit_20 = new Unit(name: \"Planning Unit 20\", modules: new List<Module> { module_49 });\nUnit unit_21 = new Unit(name: \"Planning Unit 21\", modules: new List<Module> { module_50 });\nUnit unit_22 = new Unit(name: \"Planning Unit 22\", modules: new List<Module> { module_51 });\nRoom room_1 = new Room(name: \"Space Zone 1\", unit: unit_20, central_point: new UV(35893.49, 14863.46), length: 3280, width: 3520);\nRoom room_2 = new Room(name: \"Space Zone 2\", unit: unit_15, central_point: new UV(15093.66, 14837.29), length: 3280, width: 3520);\nRoom room_3 = new Room(name: \"Space Zone 3\", unit: unit_8, central_point: new UV(41378.65, 11561.01), length: 2240, width: 1840);\nRoom room_4 = new Room(name: \"Space Zone 4\", unit: unit_7, central_point: new UV(30428.54, 11547.24), length: 2240, width: 1840);\nRoom room_5 = new Room(name: \"Space Zone 5\", unit: unit_6, central_point: new UV(9628.53, 11521.06), length: 2240, width: 1840);\nRoom room_6 = new Room(name: \"Space Zone 6\", unit: unit_8, central_point: new UV(44548.79, 11104.6), length: 2880, width: 2720);\nRoom room_7 = new Room(name: \"Space Zone 7\", unit: unit_7, central_point: new UV(27248.66, 11086.56), length: 2880, width: 2720);\nRoom room_8 = new Room(name: \"Space Zone 8\", unit: unit_6, central_point: new UV(23748.66, 11078.43), length: 2880, width: 2720);\nRoom room_9 = new Room(name: \"Space Zone 9\", unit: unit_6, central_point: new UV(6448.67, 11060.38), length: 2880, width: 2720);\nRoom room_10 = new Room(name: \"Space Zone 10\", unit: unit_8, central_point: new UV(38798.79, 10869.72), length: 2480, width: 3280);\nRoom room_11 = new Room(name: \"Space Zone 11\", unit: unit_7, central_point: new UV(32998.91, 10860.66), length: 2480, width: 3280);\nRoom room_12 = new Room(name: \"Space Zone 12\", unit: unit_6, central_point: new UV(17998.53, 10843.54), length: 2480, width: 3280);\nRoom room_13 = new Room(name: \"Space Zone 13\", unit: unit_6, central_point: new UV(12198.67, 10834.49), length: 2480, width: 3280);\nRoom room_14 = new Room(name: \"Space Zone 14\", unit: unit_8, central_point: new UV(45212.3, 9057.62), length: 1600, width: 1120);\nRoom room_15 = new Room(name: \"Space Zone 15\", unit: unit_7, central_point: new UV(26612.31, 9032.83), length: 1600, width: 1120);\nRoom room_16 = new Room(name: \"Space Zone 16\", unit: unit_6, central_point: new UV(24412.31, 9031.47), length: 1600, width: 1120);\nRoom room_17 = new Room(name: \"Space Zone 17\", unit: unit_6, central_point: new UV(5812.32, 9006.66), length: 1600, width: 1120);\nRoom room_18 = new Room(name: \"Space Zone 18\", unit: unit_6, central_point: new UV(15073.66, 7087.92), length: 1920, width: 3040);\nRoom room_19 = new Room(name: \"Space Zone 19\", unit: unit_8, central_point: new UV(35863.61, 6994.22), length: 2000, width: 3280);\nRoom room_20 = new Room(name: \"Space Zone 20\", unit: unit_6, central_point: new UV(19733.52, 5482.77), length: 3920, width: 6320);\nRoom room_21 = new Room(name: \"Space Zone 21\", unit: unit_8, central_point: new UV(45277.96, 6176.11), length: 1440, width: 1440);\nRoom room_22 = new Room(name: \"Space Zone 22\", unit: unit_7, central_point: new UV(26535.71, 6152.83), length: 1440, width: 1440);\nRoom room_23 = new Room(name: \"Space Zone 23\", unit: unit_6, central_point: new UV(24477.97, 6149.94), length: 1440, width: 1440);\nRoom room_24 = new Room(name: \"Space Zone 24\", unit: unit_6, central_point: new UV(5735.72, 6126.66), length: 1440, width: 1440);\nRoom room_25 = new Room(name: \"Space Zone 25\", unit: unit_8, central_point: new UV(40533.65, 5508.95), length: 3920, width: 6320);\nRoom room_26 = new Room(name: \"Space Zone 26\", unit: unit_7, central_point: new UV(31214.07, 5497.24), length: 3920, width: 6320);\nRoom room_27 = new Room(name: \"Space Zone 27\", unit: unit_6, central_point: new UV(10414.09, 5471.07), length: 3920, width: 6320);\nRoom room_28 = new Room(name: \"Space Zone 28\", unit: unit_5, central_point: new UV(47895.31, 4099.11), length: 2400, width: 6160);\nRoom room_29 = new Room(name: \"Space Zone 29\", unit: unit_8, central_point: new UV(44555.83, 3114.61), length: 2880, width: 3600);\nRoom room_30 = new Room(name: \"Space Zone 30\", unit: unit_7, central_point: new UV(27258.1, 3092.84), length: 2880, width: 3600);\nRoom room_31 = new Room(name: \"Space Zone 31\", unit: unit_6, central_point: new UV(23755.59, 3088.43), length: 2880, width: 3600);\nRoom room_32 = new Room(name: \"Space Zone 32\", unit: unit_6, central_point: new UV(6458.11, 3066.66), length: 2880, width: 3600);\nUtils.CreateDoorForModule(module: module_8, direction: \"south\", alignment: \"west\", offset: 2575.22, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_18, direction: \"east\", alignment: \"south\", offset: 158.11, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_19, direction: \"west\", alignment: \"south\", offset: 158.11, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_13, direction: \"north\", alignment: \"west\", offset: 121.88, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_9, direction: \"south\", alignment: \"west\", offset: 1527.52, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"south\", alignment: \"west\", offset: 446.59, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_30, direction: \"south\", alignment: \"west\", offset: 1548.96, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_36, direction: \"west\", alignment: \"south\", offset: 223.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_27, direction: \"east\", alignment: \"south\", offset: 223.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_23, direction: \"south\", alignment: \"west\", offset: 2605.78, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_3, direction: \"south\", alignment: \"west\", offset: 596.44, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_4, direction: \"south\", alignment: \"west\", offset: 446.69, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_33, direction: \"east\", alignment: \"south\", offset: 438.61, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_33, direction: \"west\", alignment: \"south\", offset: 435.08, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_14, direction: \"west\", alignment: \"south\", offset: 408.28, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_38, direction: \"west\", alignment: \"south\", offset: 389.93, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_24, direction: \"east\", alignment: \"north\", offset: 377.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_17, direction: \"south\", alignment: \"west\", offset: 487.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_12, direction: \"north\", alignment: \"west\", offset: 1144.62, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_25, direction: \"north\", alignment: \"west\", offset: 1124.07, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_21, direction: \"west\", alignment: \"north\", offset: 377.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_14, direction: \"south\", alignment: \"east\", offset: 487.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_32, direction: \"north\", alignment: \"west\", offset: 132.71, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_23, direction: \"west\", alignment: \"north\", offset: 377.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_16, direction: \"south\", alignment: \"east\", offset: 487.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_22, direction: \"east\", alignment: \"north\", offset: 377.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_15, direction: \"south\", alignment: \"west\", offset: 487.6, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=7673.33|y coordinate=80.0|length=1120.0|width=720.0]\n[Block 2|x coordinate=21473.32|y coordinate=97.37|length=1120.0|width=720.0]\n[Block 3|x coordinate=28473.32|y coordinate=106.17|length=1120.0|width=720.0]\n[Block 4|x coordinate=42273.31|y coordinate=123.54|length=1120.0|width=720.0]\n[Block 5|x coordinate=46545.12|y coordinate=868.92|length=2720.0|width=6480.0]\n[Block 6|x coordinate=8328.78|y coordinate=1151.0|length=4237.44|width=7558.68]\n[Block 7|x coordinate=17605.34|y coordinate=1151.0|length=4237.44|width=7558.68]\n[Block 8|x coordinate=8328.78|y coordinate=9053.26|length=5268.17|width=3550.29]\n[Block 9|x coordinate=16574.61|y coordinate=9053.26|length=5268.17|width=3550.29]\n[Block 10|x coordinate=4893.01|y coordinate=7335.38|length=3092.19|width=5268.17]\n[Block 11|x coordinate=22186.35|y coordinate=7335.38|length=3092.19|width=5268.17]\n[Block 12|x coordinate=5580.16|y coordinate=1151.0|length=2405.03|width=5840.8]\n[Block 13|x coordinate=22186.35|y coordinate=1151.0|length=2405.03|width=5840.8]\n[Block 14|x coordinate=13940.52|y coordinate=5159.39|length=2290.51|width=3550.29]\n[Block 15|x coordinate=4893.01|y coordinate=1151.0|length=687.15|width=3893.87]\n[Block 16|x coordinate=24591.39|y coordinate=1151.0|length=687.15|width=3893.87]\n[Block 17|x coordinate=12795.27|y coordinate=5502.97|length=1145.25|width=1374.31]\n[Block 18|x coordinate=12566.22|y coordinate=7335.38|length=1030.73|width=1374.31]\n[Block 19|x coordinate=16574.61|y coordinate=7335.38|length=1030.73|width=1374.31]\n[Block 20|x coordinate=4893.01|y coordinate=5159.39|length=687.15|width=1832.41]\n[Block 21|x coordinate=24591.39|y coordinate=5159.39|length=687.15|width=1832.41]\n[Block 22|x coordinate=29098.47|y coordinate=1142.65|length=4240.0|width=7600.0]\n[Block 23|x coordinate=29098.47|y coordinate=9062.65|length=5280.0|width=3600.0]\n[Block 24|x coordinate=25658.47|y coordinate=7302.65|length=3200.0|width=5360.0]\n[Block 25|x coordinate=26378.47|y coordinate=1142.65|length=2480.0|width=5920.0]\n[Block 26|x coordinate=25658.47|y coordinate=1142.65|length=720.0|width=3920.0]\n[Block 27|x coordinate=33338.47|y coordinate=7302.65|length=1040.0|width=1440.0]\n[Block 28|x coordinate=25658.47|y coordinate=5142.65|length=720.0|width=1920.0]\n[Block 29|x coordinate=38393.42|y coordinate=1158.76|length=4240.0|width=7600.0]\n[Block 30|x coordinate=37353.42|y coordinate=9078.76|length=5280.0|width=3520.0]\n[Block 31|x coordinate=42953.42|y coordinate=7318.76|length=3200.0|width=5360.0]\n[Block 32|x coordinate=42953.42|y coordinate=1158.76|length=2480.0|width=5920.0]\n[Block 33|x coordinate=34713.42|y coordinate=5158.76|length=2400.0|width=3600.0]\n[Block 34|x coordinate=45433.42|y coordinate=1158.76|length=720.0|width=3920.0]\n[Block 35|x coordinate=37113.42|y coordinate=5478.76|length=1040.0|width=1440.0]\n[Block 36|x coordinate=37353.42|y coordinate=7318.76|length=1040.0|width=1440.0]\n[Block 37|x coordinate=45433.42|y coordinate=5158.76|length=720.0|width=1920.0]\n[Block 38|x coordinate=16575.86|y coordinate=5181.26|length=800.0|width=1840.0]\n[Block 39|x coordinate=33665.37|y coordinate=5442.71|length=960.0|width=1440.0]\n[Block 40|x coordinate=13862.41|y coordinate=8997.9|length=2445.67|width=533.08]\n[Block 41|x coordinate=34657.39|y coordinate=9024.06|length=2445.67|width=533.08]\n[Block 42|x coordinate=7557.17|y coordinate=12919.88|length=1120.0|width=720.0]\n[Block 43|x coordinate=10057.17|y coordinate=12923.03|length=1120.0|width=720.0]\n[Block 44|x coordinate=13303.47|y coordinate=12927.1|length=3600.0|width=3760.0]\n[Block 45|x coordinate=19057.17|y coordinate=12934.35|length=1120.0|width=720.0]\n[Block 46|x coordinate=21557.16|y coordinate=12937.5|length=1120.0|width=720.0]\n[Block 47|x coordinate=28357.16|y coordinate=12946.06|length=1120.0|width=720.0]\n[Block 48|x coordinate=30857.16|y coordinate=12949.2|length=1120.0|width=720.0]\n[Block 49|x coordinate=34103.3|y coordinate=12953.27|length=3600.0|width=3760.0]\n[Block 50|x coordinate=39857.15|y coordinate=12960.53|length=1120.0|width=720.0]\n[Block 51|x coordinate=42357.15|y coordinate=12963.67|length=1120.0|width=720.0]\nUNIT:\n[Planning Unit 1|x coordinate=7673.33|y coordinate=80.0|length=1120.0|width=720.0]\n[Planning Unit 2|x coordinate=21473.32|y coordinate=97.37|length=1120.0|width=720.0]\n[Planning Unit 3|x coordinate=28473.32|y coordinate=106.17|length=1120.0|width=720.0]\n[Planning Unit 4|x coordinate=42273.31|y coordinate=123.54|length=1120.0|width=720.0]\n[Planning Unit 5|x coordinate=46545.12|y coordinate=868.92|length=2720.0|width=6480.0]\n[Planning Unit 6|x coordinate=4893.01|y coordinate=1151.0|length=20385.53|width=11452.55]\n[Planning Unit 7|x coordinate=25658.47|y coordinate=1142.65|length=8720.0|width=11520.0]\n[Planning Unit 8|x coordinate=34713.42|y coordinate=1158.76|length=11440.0|width=11520.0]\n[Planning Unit 9|x coordinate=16575.86|y coordinate=5181.26|length=800.0|width=1840.0]\n[Planning Unit 10|x coordinate=33665.37|y coordinate=5442.71|length=960.0|width=1440.0]\n[Planning Unit 11|x coordinate=13862.41|y coordinate=8997.9|length=2445.67|width=533.0799999999999]\n[Planning Unit 12|x coordinate=34657.39|y coordinate=9024.06|length=2445.6699999999983|width=533.0799999999999]\n[Planning Unit 13|x coordinate=7557.17|y coordinate=12919.88|length=1120.0|width=720.0]\n[Planning Unit 14|x coordinate=10057.17|y coordinate=12923.03|length=1120.0|width=720.0]\n[Planning Unit 15|x coordinate=13303.47|y coordinate=12927.1|length=3600.000000000002|width=3759.999999999998]\n[Planning Unit 16|x coordinate=19057.17|y coordinate=12934.35|length=1120.0|width=720.0]\n[Planning Unit 17|x coordinate=21557.16|y coordinate=12937.5|length=1120.0|width=720.0]\n[Planning Unit 18|x coordinate=28357.16|y coordinate=12946.06|length=1120.0|width=720.0]\n[Planning Unit 19|x coordinate=30857.16|y coordinate=12949.2|length=1120.0|width=720.0]\n[Planning Unit 20|x coordinate=34103.3|y coordinate=12953.27|length=3600.0|width=3760.0]\n[Planning Unit 21|x coordinate=39857.15|y coordinate=12960.53|length=1120.0|width=720.0]\n[Planning Unit 22|x coordinate=42357.15|y coordinate=12963.67|length=1120.0|width=720.0]\nROOM:\n[Space Zone 1|x coordinate=34253.49|y coordinate=13103.46|length=3280.0|width=3520.0]\n[Space Zone 2|x coordinate=13453.66|y coordinate=13077.29|length=3280.0|width=3520.0]\n[Space Zone 3|x coordinate=40258.65|y coordinate=10641.01|length=2240.0|width=1840.0]\n[Space Zone 4|x coordinate=29308.54|y coordinate=10627.24|length=2240.0|width=1840.0]\n[Space Zone 5|x coordinate=8508.53|y coordinate=10601.06|length=2240.0|width=1840.0]\n[Space Zone 6|x coordinate=43108.79|y coordinate=9744.6|length=2880.0|width=2720.0]\n[Space Zone 7|x coordinate=25808.66|y coordinate=9726.56|length=2880.0|width=2720.0]\n[Space Zone 8|x coordinate=22308.66|y coordinate=9718.43|length=2880.0|width=2720.0]\n[Space Zone 9|x coordinate=5008.67|y coordinate=9700.38|length=2880.0|width=2720.0]\n[Space Zone 10|x coordinate=37558.79|y coordinate=9229.72|length=2480.0|width=3280.0]\n[Space Zone 11|x coordinate=31758.910000000003|y coordinate=9220.66|length=2480.0|width=3280.0]\n[Space Zone 12|x coordinate=16758.53|y coordinate=9203.54|length=2480.0|width=3280.0]\n[Space Zone 13|x coordinate=10958.67|y coordinate=9194.49|length=2480.0|width=3280.0]\n[Space Zone 14|x coordinate=44412.3|y coordinate=8497.62|length=1600.0|width=1120.0]\n[Space Zone 15|x coordinate=25812.31|y coordinate=8472.83|length=1600.0|width=1120.0]\n[Space Zone 16|x coordinate=23612.31|y coordinate=8471.47|length=1600.0|width=1120.0]\n[Space Zone 17|x coordinate=5012.32|y coordinate=8446.66|length=1600.0|width=1120.0]\n[Space Zone 18|x coordinate=14113.66|y coordinate=5567.92|length=1920.0|width=3040.0]\n[Space Zone 19|x coordinate=34863.61|y coordinate=5354.22|length=2000.0|width=3280.0]\n[Space Zone 20|x coordinate=17773.52|y coordinate=2322.7700000000004|length=3920.0|width=6320.0]\n[Space Zone 21|x coordinate=44557.96|y coordinate=5456.11|length=1440.0|width=1440.0]\n[Space Zone 22|x coordinate=25815.71|y coordinate=5432.83|length=1440.0|width=1440.0]\n[Space Zone 23|x coordinate=23757.97|y coordinate=5429.94|length=1440.0|width=1440.0]\n[Space Zone 24|x coordinate=5015.72|y coordinate=5406.66|length=1440.0|width=1440.0]\n[Space Zone 25|x coordinate=38573.65|y coordinate=2348.95|length=3920.0|width=6320.0]\n[Space Zone 26|x coordinate=29254.07|y coordinate=2337.24|length=3920.0|width=6320.0]\n[Space Zone 27|x coordinate=8454.09|y coordinate=2311.0699999999997|length=3920.0|width=6320.0]\n[Space Zone 28|x coordinate=46695.31|y coordinate=1019.1099999999997|length=2400.0|width=6160.0]\n[Space Zone 29|x coordinate=43115.83|y coordinate=1314.6100000000001|length=2880.0|width=3600.0]\n[Space Zone 30|x coordinate=25818.1|y coordinate=1292.8400000000001|length=2880.0|width=3600.0]\n[Space Zone 31|x coordinate=22315.59|y coordinate=1288.4299999999998|length=2880.0|width=3600.0]\n[Space Zone 32|x coordinate=5018.11|y coordinate=1266.6599999999999|length=2880.0|width=3600.0]",
+  "source": {
+    "dataset": "mendeley",
+    "pdf": "panels/MBL1_floor04.pdf",
+    "source_description": "MBL1, source BIM_residential_building.ifc. Level F02, source elevation 2.7 metres. The corresponding figure-only PDF is MBL1_floor04.pdf. Floor selection: IFC level(s) F02-2.700, JZ-F02-2.800. Local cut at 3.90 m. The 2D frame rotates source XY by 3 degrees and then subtracts rotated origin (587.331557, 457.392942) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 51 inferred rectangular block envelopes, 22 planning units and 32 room zones. Room zones are inferred from available floor/wall regions and source door strips. Generic names do not assert unknown room functions. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 32 source doors are represented by 27 nearby schematic hosts; 5 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with very detailed surface projections simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: Zhengtao Wang (2025), BIM Spatial Models for Construction Dependency Inference and Scheduling Optimization, version 1, Mendeley Data, DOI 10.17632/fm9myphk9g.1. https://data.mendeley.com/datasets/fm9myphk9g/1. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Changes: IFC geometry was projected to vector floor plans and interpreted as simplified MBL code."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74sBo",
+        "host": "Block 8",
+        "host_variable": "module_8",
+        "side": "south",
+        "source_anchor_mm": [
+          11484.0,
+          8895.3
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 11484.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74sB$",
+        "host": "Block 18",
+        "host_variable": "module_18",
+        "side": "east",
+        "source_anchor_mm": [
+          13720.39,
+          8147.73
+        ],
+        "source_width_mm": 1100,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 8073.490000000001,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74sBv",
+        "host": "Block 19",
+        "host_variable": "module_19",
+        "side": "west",
+        "source_anchor_mm": [
+          16448.18,
+          8151.13
+        ],
+        "source_width_mm": 1100,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 8073.490000000001,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74s8c",
+        "host": "Block 13",
+        "host_variable": "module_13",
+        "side": "north",
+        "source_anchor_mm": [
+          22888.23,
+          7159.65
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 22888.23,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74s8l",
+        "host": "Block 9",
+        "host_variable": "module_9",
+        "side": "south",
+        "source_anchor_mm": [
+          18682.13,
+          8903.56
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 18682.13,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 6",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74s8k",
+        "host": "Space Zone 5",
+        "host_variable": "room_5",
+        "side": "south",
+        "source_anchor_mm": [
+          9531.32,
+          10387.45
+        ],
+        "source_width_mm": 1200,
+        "source_height_mm": 2300,
+        "intended_centre_along_wall_mm": 9531.32,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 7",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74rvi",
+        "host": "Block 30",
+        "host_variable": "module_30",
+        "side": "south",
+        "source_anchor_mm": [
+          39482.38,
+          8929.73
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 39482.38,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 8",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74rvf",
+        "host": "Block 36",
+        "host_variable": "module_36",
+        "side": "west",
+        "source_anchor_mm": [
+          37248.31,
+          8177.3
+        ],
+        "source_width_mm": 1100,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 8122.56,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 9",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74rvh",
+        "host": "Block 27",
+        "host_variable": "module_27",
+        "side": "east",
+        "source_anchor_mm": [
+          34520.52,
+          8173.91
+        ],
+        "source_width_mm": 1100,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 8106.45,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 10",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74rvM",
+        "host": "Block 23",
+        "host_variable": "module_23",
+        "side": "south",
+        "source_anchor_mm": [
+          32284.25,
+          8921.48
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 32284.25,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 11",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74rvH",
+        "host": "Space Zone 3",
+        "host_variable": "room_3",
+        "side": "south",
+        "source_anchor_mm": [
+          41431.29,
+          10432.59
+        ],
+        "source_width_mm": 1200,
+        "source_height_mm": 2300,
+        "intended_centre_along_wall_mm": 41431.29,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 12",
+        "source_ifc_guid": "0dnOttYbT3ygsyK9p74rvG",
+        "host": "Space Zone 4",
+        "host_variable": "room_4",
+        "side": "south",
+        "source_anchor_mm": [
+          30331.43,
+          10418.62
+        ],
+        "source_width_mm": 1200,
+        "source_height_mm": 2300,
+        "intended_centre_along_wall_mm": 30331.43,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 13",
+        "source_ifc_guid": "1Td3wbdGLFD9e8EJ6N10oI",
+        "host": "Block 33",
+        "host_variable": "module_33",
+        "side": "east",
+        "source_anchor_mm": [
+          37272.7,
+          6177.37
+        ],
+        "source_width_mm": 1500,
+        "source_height_mm": 1700,
+        "intended_centre_along_wall_mm": 6177.37,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 14",
+        "source_ifc_guid": "1Td3wbdGLFD9e8EJ6N10oK",
+        "host": "Block 33",
+        "host_variable": "module_33",
+        "side": "west",
+        "source_anchor_mm": [
+          34500.58,
+          6173.84
+        ],
+        "source_width_mm": 1500,
+        "source_height_mm": 1700,
+        "intended_centre_along_wall_mm": 6173.84,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 15",
+        "source_ifc_guid": "1Td3wbdGLFD9e8EJ6N10p6",
+        "host": "Block 14",
+        "host_variable": "module_14",
+        "side": "west",
+        "source_anchor_mm": [
+          13700.6,
+          6147.67
+        ],
+        "source_width_mm": 1500,
+        "source_height_mm": 1700,
+        "intended_centre_along_wall_mm": 6147.67,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 16",
+        "source_ifc_guid": "1Td3wbdGLFD9e8EJ6N10pO",
+        "host": "Block 38",
+        "host_variable": "module_38",
+        "side": "west",
+        "source_anchor_mm": [
+          16472.72,
+          6151.19
+        ],
+        "source_width_mm": 1500,
+        "source_height_mm": 1700,
+        "intended_centre_along_wall_mm": 6151.19,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 17",
+        "source_ifc_guid": "1qAyiuMPj4t9B05ZVci937",
+        "host": "Space Zone 24",
+        "host_variable": "room_24",
+        "side": "east",
+        "source_anchor_mm": [
+          6686.93,
+          5708.86
+        ],
+        "source_width_mm": 800,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 5892.86,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 18",
+        "source_ifc_guid": "1qAyiuMPj4t9B05ZVci932",
+        "host": "Space Zone 17",
+        "host_variable": "room_17",
+        "side": "south",
+        "source_anchor_mm": [
+          6104.02,
+          8237.79
+        ],
+        "source_width_mm": 900,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 6076.12,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 19",
+        "source_ifc_guid": "1qAyiuMPj4t9B05ZVci90n",
+        "host": "Block 12",
+        "host_variable": "module_12",
+        "side": "north",
+        "source_anchor_mm": [
+          7304.78,
+          7089.24
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 7304.78,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 20",
+        "source_ifc_guid": "1qAyiuMPj4t9B05ZVci9sT",
+        "host": "Block 25",
+        "host_variable": "module_25",
+        "side": "north",
+        "source_anchor_mm": [
+          28082.54,
+          7165.39
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 28082.54,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 21",
+        "source_ifc_guid": "1qAyiuMPj4t9B05ZVci9xa",
+        "host": "Space Zone 21",
+        "host_variable": "room_21",
+        "side": "west",
+        "source_anchor_mm": [
+          44286.9,
+          5756.17
+        ],
+        "source_width_mm": 800,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 5942.3099999999995,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 22",
+        "source_ifc_guid": "1qAyiuMPj4t9B05ZVci9xW",
+        "host": "Space Zone 14",
+        "host_variable": "room_14",
+        "side": "south",
+        "source_anchor_mm": [
+          44863.99,
+          8287.24
+        ],
+        "source_width_mm": 900,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 44948.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 23",
+        "source_ifc_guid": "1qAyiuMPj4t9B05ZVci9x$",
+        "host": "Block 32",
+        "host_variable": "module_32",
+        "side": "north",
+        "source_anchor_mm": [
+          43666.13,
+          7135.8
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 43666.13,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 24",
+        "source_ifc_guid": "2aer9FXTDFKP_PnVvPRDm5",
+        "host": "Space Zone 23",
+        "host_variable": "room_23",
+        "side": "west",
+        "source_anchor_mm": [
+          23486.94,
+          5710.0
+        ],
+        "source_width_mm": 800,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 5916.139999999999,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 25",
+        "source_ifc_guid": "2aer9FXTDFKP_PnVvPRDm6",
+        "host": "Space Zone 16",
+        "host_variable": "room_16",
+        "side": "south",
+        "source_anchor_mm": [
+          24084.0,
+          8261.09
+        ],
+        "source_width_mm": 900,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 24148.510000000002,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 26",
+        "source_ifc_guid": "2aer9FXTDFKP_PnVvPRDmn",
+        "host": "Space Zone 22",
+        "host_variable": "room_22",
+        "side": "east",
+        "source_anchor_mm": [
+          27486.93,
+          5715.03
+        ],
+        "source_width_mm": 800,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 5919.03,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 27",
+        "source_ifc_guid": "2aer9FXTDFKP_PnVvPRDmo",
+        "host": "Space Zone 15",
+        "host_variable": "room_15",
+        "side": "south",
+        "source_anchor_mm": [
+          26884.0,
+          8263.94
+        ],
+        "source_width_mm": 900,
+        "source_height_mm": 2200,
+        "intended_centre_along_wall_mm": 26876.11,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [
+      "Source door 0dnOttYbT3ygsyK9p74s8f: (20631.18, 10401.41), 1200 x 2300 mm. No reliable rectangular host was inferred.",
+      "Source door 1qAyiuMPj4t9B05ZVci933: (7273.45, 8689.2), 1000 x 2200 mm. No reliable rectangular host was inferred.",
+      "Source door 1qAyiuMPj4t9B05ZVci9xX: (43693.43, 8735.83), 1000 x 2200 mm. No reliable rectangular host was inferred.",
+      "Source door 2aer9FXTDFKP_PnVvPRDmB: (22893.44, 8709.66), 1000 x 2200 mm. No reliable rectangular host was inferred.",
+      "Source door 2aer9FXTDFKP_PnVvPRDmt: (28073.43, 8715.38), 1000 x 2200 mm. No reliable rectangular host was inferred."
+    ],
+    "previous_coordinate_discrepancy": {
+      "UNIT": {
+        "max_listed_difference_mm": 511.07
+      }
+    },
+    "source_unit_coordinates": "[Planning Unit 1|x coordinate=7593.33|y coordinate=0|length=1201.06|width=841.51]\n[Planning Unit 2|x coordinate=21393.32|y coordinate=17.37|length=1201.06|width=841.51]\n[Planning Unit 3|x coordinate=28393.32|y coordinate=26.17|length=1201.06|width=841.51]\n[Planning Unit 4|x coordinate=42193.31|y coordinate=43.54|length=1201.06|width=841.51]\n[Planning Unit 5|x coordinate=46465.12|y coordinate=788.92|length=2808.3|width=6603.52]\n[Planning Unit 6|x coordinate=4778.49|y coordinate=1036.48|length=20614.58|width=11625.91]\n[Planning Unit 7|x coordinate=25578.47|y coordinate=1062.65|length=9056.34|width=11611.13]\n[Planning Unit 8|x coordinate=34633.42|y coordinate=1078.76|length=11559.63|width=11609.81]\n[Planning Unit 9|x coordinate=16335.86|y coordinate=5101.26|length=1052.26|width=1951.07]\n[Planning Unit 10|x coordinate=33585.37|y coordinate=5122.71|length=1052.08|width=1951.07]\n[Planning Unit 11|x coordinate=13862.41|y coordinate=8997.9|length=2445.67|width=533.08]\n[Planning Unit 12|x coordinate=34657.39|y coordinate=9024.06|length=2445.67|width=533.08]\n[Planning Unit 13|x coordinate=7477.17|y coordinate=12839.88|length=1201.06|width=841.51]\n[Planning Unit 14|x coordinate=9977.17|y coordinate=12843.03|length=1201.06|width=841.51]\n[Planning Unit 15|x coordinate=13223.47|y coordinate=12847.1|length=3704.75|width=3904.65]\n[Planning Unit 16|x coordinate=18977.17|y coordinate=12854.35|length=1201.06|width=841.51]\n[Planning Unit 17|x coordinate=21477.16|y coordinate=12857.5|length=1201.06|width=841.51]\n[Planning Unit 18|x coordinate=28277.16|y coordinate=12866.06|length=1201.06|width=841.51]\n[Planning Unit 19|x coordinate=30777.16|y coordinate=12869.2|length=1201.06|width=841.51]\n[Planning Unit 20|x coordinate=34023.3|y coordinate=12873.27|length=3704.75|width=3904.65]\n[Planning Unit 21|x coordinate=39777.15|y coordinate=12880.53|length=1201.06|width=841.51]\n[Planning Unit 22|x coordinate=42277.15|y coordinate=12883.67|length=1201.06|width=841.51]"
+  }
+}

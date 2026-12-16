@@ -1,0 +1,226 @@
+{
+  "id": "MBL111_floor02",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 4444.44 mm east-west by 24722.22 mm north-south with its southwest corner at (24288.89, 14988.89) mm. Block 2 measures 1250 mm east-west by 833.33 mm north-south with its southwest corner at (28733.33, 33877.78) mm. Block 3 measures 4583.33 mm east-west by 24722.22 mm north-south with its southwest corner at (11250, 14988.89) mm. Block 4 measures 1111.11 mm east-west by 833.33 mm north-south with its southwest corner at (10138.89, 33877.78) mm. Block 5 measures 7920 mm east-west by 2400 mm north-south with its southwest corner at (16080, 21125) mm. Block 6 measures 1360 mm east-west by 1350 mm north-south with its southwest corner at (16080, 23525) mm. Block 7 measures 1280 mm east-west by 1350 mm north-south with its southwest corner at (22720, 23525) mm. Block 8 measures 7920 mm east-west by 2320 mm north-south with its southwest corner at (16080, 36205) mm. Block 9 measures 1360 mm east-west by 1350 mm north-south with its southwest corner at (16080, 38525) mm. Block 10 measures 1280 mm east-west by 1350 mm north-south with its southwest corner at (22720, 38525) mm. Planning Unit 1 groups Block 1, Block 2. Planning Unit 2 groups Block 3, Block 4. Planning Unit 3 groups Block 5, Block 6, Block 7. Planning Unit 4 groups Block 8, Block 9, Block 10. Assistant Manager Team 1A belongs to Planning Unit 2. It measures 2475 mm east-west by 4590 mm north-south with its centre at (12537.5, 17605) mm. Team 1A (1) belongs to Planning Unit 2. It measures 2475 mm east-west by 4750 mm north-south with its centre at (12537.5, 22475) mm. Team 1A (2) belongs to Planning Unit 2. It measures 2475 mm east-west by 4750 mm north-south with its centre at (12537.5, 27525) mm. Pantry belongs to Planning Unit 2. It measures 2475 mm east-west by 4750 mm north-south with its centre at (12537.5, 32475) mm. Manager Team 1A belongs to Planning Unit 2. It measures 2475 mm east-west by 4550 mm north-south with its centre at (12537.5, 37425) mm. Corridor 1F-2 belongs to Planning Unit 4. It measures 7500 mm east-west by 2000 mm north-south with its centre at (20000, 37250) mm. Manager Team 1B belongs to Planning Unit 1. It measures 2475 mm east-west by 4550 mm north-south with its centre at (27462.5, 37425) mm. Pantry 2 belongs to Planning Unit 1. It measures 2475 mm east-west by 4750 mm north-south with its centre at (27462.5, 32475) mm. Team 1B (2) belongs to Planning Unit 1. It measures 2475 mm east-west by 4750 mm north-south with its centre at (27462.5, 27525) mm. Team 1B (1) belongs to Planning Unit 1. It measures 2475 mm east-west by 4750 mm north-south with its centre at (27462.5, 22475) mm. Assistant Manager Team 1B belongs to Planning Unit 1. It measures 2475 mm east-west by 4590 mm north-south with its centre at (27462.5, 17605) mm. Corridor 1F-1 belongs to Planning Unit 2. It measures 1588.61 mm east-west by 24550 mm north-south with its centre at (14905.69, 27425) mm. Corridor 1F-3 belongs to Planning Unit 1. It measures 1500.28 mm east-west by 24550 mm north-south with its centre at (25050.14, 27425) mm. Corridor 1F-4 belongs to Planning Unit 3. It measures 7500 mm east-west by 2000 mm north-south with its centre at (20000, 22250) mm. Place an 810 mm door on the east wall of Manager Team 1A with its centre 600 mm from the south end. Place an 810 mm door on the east wall of Pantry with its centre 600 mm from the south end. Place an 810 mm door on the east wall of Team 1A (2) with its centre 600 mm from the south end. Place an 810 mm door on the east wall of Team 1A (1) with its centre 600 mm from the south end. Place an 810 mm door on the east wall of Assistant Manager Team 1A with its centre 3990 mm from the south end. Place an 810 mm door on the west wall of Block 3 with its centre 19361.11 mm from the south end. Place an 810 mm door on the west wall of Manager Team 1B with its centre 600 mm from the south end. Place an 810 mm door on the west wall of Pantry 2 with its centre 600 mm from the south end. Place an 810 mm door on the west wall of Team 1B (2) with its centre 600 mm from the south end. Place an 810 mm door on the west wall of Team 1B (1) with its centre 600 mm from the south end. Place an 810 mm door on the west wall of Assistant Manager Team 1B with its centre 3990 mm from the south end. Place an 810 mm door on the east wall of Block 1 with its centre 19361.11 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(24288.89, 14988.89), length: 4444.44, width: 24722.22);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(28733.33, 33877.78), length: 1250, width: 833.33);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(11250, 14988.89), length: 4583.33, width: 24722.22);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(10138.89, 33877.78), length: 1111.11, width: 833.33);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(16080, 21125), length: 7920, width: 2400);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(16080, 23525), length: 1360, width: 1350);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(22720, 23525), length: 1280, width: 1350);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(16080, 36205), length: 7920, width: 2320);\nModule module_9 = new Module(name: \"Block 9\", point: new UV(16080, 38525), length: 1360, width: 1350);\nModule module_10 = new Module(name: \"Block 10\", point: new UV(22720, 38525), length: 1280, width: 1350);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1, module_2 });\nUnit unit_2 = new Unit(name: \"Planning Unit 2\", modules: new List<Module> { module_3, module_4 });\nUnit unit_3 = new Unit(name: \"Planning Unit 3\", modules: new List<Module> { module_5, module_6, module_7 });\nUnit unit_4 = new Unit(name: \"Planning Unit 4\", modules: new List<Module> { module_8, module_9, module_10 });\nRoom room_1 = new Room(name: \"Assistant Manager Team 1A\", unit: unit_2, central_point: new UV(12537.5, 17605), length: 2475, width: 4590);\nRoom room_2 = new Room(name: \"Team 1A (1)\", unit: unit_2, central_point: new UV(12537.5, 22475), length: 2475, width: 4750);\nRoom room_3 = new Room(name: \"Team 1A (2)\", unit: unit_2, central_point: new UV(12537.5, 27525), length: 2475, width: 4750);\nRoom room_4 = new Room(name: \"Pantry\", unit: unit_2, central_point: new UV(12537.5, 32475), length: 2475, width: 4750);\nRoom room_5 = new Room(name: \"Manager Team 1A\", unit: unit_2, central_point: new UV(12537.5, 37425), length: 2475, width: 4550);\nRoom room_6 = new Room(name: \"Corridor 1F-2\", unit: unit_4, central_point: new UV(20000, 37250), length: 7500, width: 2000);\nRoom room_7 = new Room(name: \"Manager Team 1B\", unit: unit_1, central_point: new UV(27462.5, 37425), length: 2475, width: 4550);\nRoom room_8 = new Room(name: \"Pantry 2\", unit: unit_1, central_point: new UV(27462.5, 32475), length: 2475, width: 4750);\nRoom room_9 = new Room(name: \"Team 1B (2)\", unit: unit_1, central_point: new UV(27462.5, 27525), length: 2475, width: 4750);\nRoom room_10 = new Room(name: \"Team 1B (1)\", unit: unit_1, central_point: new UV(27462.5, 22475), length: 2475, width: 4750);\nRoom room_11 = new Room(name: \"Assistant Manager Team 1B\", unit: unit_1, central_point: new UV(27462.5, 17605), length: 2475, width: 4590);\nRoom room_12 = new Room(name: \"Corridor 1F-1\", unit: unit_2, central_point: new UV(14905.69, 27425), length: 1588.61, width: 24550);\nRoom room_13 = new Room(name: \"Corridor 1F-3\", unit: unit_1, central_point: new UV(25050.14, 27425), length: 1500.28, width: 24550);\nRoom room_14 = new Room(name: \"Corridor 1F-4\", unit: unit_3, central_point: new UV(20000, 22250), length: 7500, width: 2000);\nUtils.CreateDoorForRoom(room: room_5, direction: \"east\", alignment: \"south\", offset: 23.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_4, direction: \"east\", alignment: \"south\", offset: 23.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_3, direction: \"east\", alignment: \"south\", offset: 23.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"east\", alignment: \"south\", offset: 23.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"east\", alignment: \"south\", offset: 3413.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_3, direction: \"west\", alignment: \"south\", offset: 18781.11, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_7, direction: \"west\", alignment: \"south\", offset: 23.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_8, direction: \"west\", alignment: \"south\", offset: 23.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_9, direction: \"west\", alignment: \"south\", offset: 23.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_10, direction: \"west\", alignment: \"south\", offset: 23.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_11, direction: \"west\", alignment: \"south\", offset: 3413.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"east\", alignment: \"south\", offset: 18781.11, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=24288.89|y coordinate=14988.89|length=4444.44|width=24722.22]\n[Block 2|x coordinate=28733.33|y coordinate=33877.78|length=1250.0|width=833.33]\n[Block 3|x coordinate=11250.0|y coordinate=14988.89|length=4583.33|width=24722.22]\n[Block 4|x coordinate=10138.89|y coordinate=33877.78|length=1111.11|width=833.33]\n[Block 5|x coordinate=16080.0|y coordinate=21125.0|length=7920.0|width=2400.0]\n[Block 6|x coordinate=16080.0|y coordinate=23525.0|length=1360.0|width=1350.0]\n[Block 7|x coordinate=22720.0|y coordinate=23525.0|length=1280.0|width=1350.0]\n[Block 8|x coordinate=16080.0|y coordinate=36205.0|length=7920.0|width=2320.0]\n[Block 9|x coordinate=16080.0|y coordinate=38525.0|length=1360.0|width=1350.0]\n[Block 10|x coordinate=22720.0|y coordinate=38525.0|length=1280.0|width=1350.0]\nUNIT:\n[Planning Unit 1|x coordinate=24288.89|y coordinate=14988.89|length=5694.440000000002|width=24722.22]\n[Planning Unit 2|x coordinate=10138.89|y coordinate=14988.89|length=5694.4400000000005|width=24722.22]\n[Planning Unit 3|x coordinate=16080.0|y coordinate=21125.0|length=7920.0|width=3750.0]\n[Planning Unit 4|x coordinate=16080.0|y coordinate=36205.0|length=7920.0|width=3670.0]\nROOM:\n[Assistant Manager Team 1A|x coordinate=11300.0|y coordinate=15310.0|length=2475.0|width=4590.0]\n[Team 1A (1)|x coordinate=11300.0|y coordinate=20100.0|length=2475.0|width=4750.0]\n[Team 1A (2)|x coordinate=11300.0|y coordinate=25150.0|length=2475.0|width=4750.0]\n[Pantry|x coordinate=11300.0|y coordinate=30100.0|length=2475.0|width=4750.0]\n[Manager Team 1A|x coordinate=11300.0|y coordinate=35150.0|length=2475.0|width=4550.0]\n[Corridor 1F-2|x coordinate=16250.0|y coordinate=36250.0|length=7500.0|width=2000.0]\n[Manager Team 1B|x coordinate=26225.0|y coordinate=35150.0|length=2475.0|width=4550.0]\n[Pantry 2|x coordinate=26225.0|y coordinate=30100.0|length=2475.0|width=4750.0]\n[Team 1B (2)|x coordinate=26225.0|y coordinate=25150.0|length=2475.0|width=4750.0]\n[Team 1B (1)|x coordinate=26225.0|y coordinate=20100.0|length=2475.0|width=4750.0]\n[Assistant Manager Team 1B|x coordinate=26225.0|y coordinate=15310.0|length=2475.0|width=4590.0]\n[Corridor 1F-1|x coordinate=14111.385|y coordinate=15150.0|length=1588.61|width=24550.0]\n[Corridor 1F-3|x coordinate=24300.0|y coordinate=15150.0|length=1500.28|width=24550.0]\n[Corridor 1F-4|x coordinate=16250.0|y coordinate=21250.0|length=7500.0|width=2000.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL111_floor02.pdf",
+    "source_description": "MBL111, source 2025_BIMfundamentals/model_102.ifc. Level L1, source elevation 4.8 metres. The corresponding figure-only PDF is MBL111_floor02.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 1.59662e-15 degrees and then subtracts rotated origin (-20.000000, -25.000000) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 10 inferred rectangular block envelopes, 4 planning units and 14 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 12 source doors are represented by 12 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "1yLViW3RzBUe_rROT$69dx",
+        "host": "Manager Team 1A",
+        "host_variable": "room_5",
+        "side": "east",
+        "source_anchor_mm": [
+          13843.5,
+          35750.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 35750.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "1yLViW3RzBUe_rROT$69dw",
+        "host": "Pantry",
+        "host_variable": "room_4",
+        "side": "east",
+        "source_anchor_mm": [
+          13843.5,
+          30700.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 30700.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "1yLViW3RzBUe_rROT$69dv",
+        "host": "Team 1A (2)",
+        "host_variable": "room_3",
+        "side": "east",
+        "source_anchor_mm": [
+          13843.5,
+          25750.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 25750.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "1yLViW3RzBUe_rROT$69du",
+        "host": "Team 1A (1)",
+        "host_variable": "room_2",
+        "side": "east",
+        "source_anchor_mm": [
+          13843.5,
+          20700.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 20700.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "1yLViW3RzBUe_rROT$69dt",
+        "host": "Assistant Manager Team 1A",
+        "host_variable": "room_1",
+        "side": "east",
+        "source_anchor_mm": [
+          13843.5,
+          19300.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 19300.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 6",
+        "source_ifc_guid": "33Yr$jvqr3LBMQFW7lor$$",
+        "host": "Block 3",
+        "host_variable": "module_3",
+        "side": "west",
+        "source_anchor_mm": [
+          11071.07,
+          34350.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 34350.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 7",
+        "source_ifc_guid": "2xy086p3bD1P0OZR0tnsdS",
+        "host": "Manager Team 1B",
+        "host_variable": "room_7",
+        "side": "west",
+        "source_anchor_mm": [
+          26156.5,
+          35750.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 35750.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 8",
+        "source_ifc_guid": "2xy086p3bD1P0OZR0tnsdT",
+        "host": "Pantry 2",
+        "host_variable": "room_8",
+        "side": "west",
+        "source_anchor_mm": [
+          26156.5,
+          30700.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 30700.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 9",
+        "source_ifc_guid": "2xy086p3bD1P0OZR0tnsdU",
+        "host": "Team 1B (2)",
+        "host_variable": "room_9",
+        "side": "west",
+        "source_anchor_mm": [
+          26156.5,
+          25750.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 25750.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 10",
+        "source_ifc_guid": "2xy086p3bD1P0OZR0tnsdV",
+        "host": "Team 1B (1)",
+        "host_variable": "room_10",
+        "side": "west",
+        "source_anchor_mm": [
+          26156.5,
+          20700.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 20700.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 11",
+        "source_ifc_guid": "2xy086p3bD1P0OZR0tnsdO",
+        "host": "Assistant Manager Team 1B",
+        "host_variable": "room_11",
+        "side": "west",
+        "source_anchor_mm": [
+          26156.5,
+          19300.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 19300.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 12",
+        "source_ifc_guid": "2xy086p3bD1P0OZR0tnsRB",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "east",
+        "source_anchor_mm": [
+          28928.93,
+          34350.0
+        ],
+        "source_width_mm": 1000,
+        "source_height_mm": 2450,
+        "intended_centre_along_wall_mm": 34350.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [],
+    "name_changes": [
+      {
+        "variable": "room_8",
+        "source_name": "Pantry",
+        "text2mbl_name": "Pantry 2"
+      }
+    ],
+    "previous_coordinate_discrepancy": {
+      "UNIT": {
+        "max_listed_difference_mm": 277.78
+      }
+    },
+    "source_unit_coordinates": "[Planning Unit 1|x coordinate=24150|y coordinate=14850|length=5850|width=25000]\n[Planning Unit 2|x coordinate=10000|y coordinate=14850|length=5850|width=25000]\n[Planning Unit 3|x coordinate=16000|y coordinate=21125|length=8000|width=3750]\n[Planning Unit 4|x coordinate=16000|y coordinate=36125|length=8000|width=3750]"
+  }
+}

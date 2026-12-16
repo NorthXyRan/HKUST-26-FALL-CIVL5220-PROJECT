@@ -1,0 +1,95 @@
+{
+  "id": "HKUST-SHAW-BKC-AR__GBP-001__LGF",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 3280 mm east-west by 18000 mm north-south with its southwest corner at (0, 0) mm. Block 2 measures 7680 mm east-west by 18000 mm north-south with its southwest corner at (3280, 0) mm. Block 3 measures 2595 mm east-west by 2600 mm north-south with its southwest corner at (0, 18000) mm. Shaw LGF Planning Unit groups Block 1, Block 2, Block 3. Northwest lower-ground zone belongs to Shaw LGF Planning Unit. It measures 3279 mm east-west by 3429 mm north-south with its centre at (1639.5, 16265.5) mm. West lower-ground zone belongs to Shaw LGF Planning Unit. It measures 3279 mm east-west by 10499 mm north-south with its centre at (1639.5, 9000.5) mm. Southwest lower-ground zone belongs to Shaw LGF Planning Unit. It measures 3279 mm east-west by 3449 mm north-south with its centre at (1639.5, 1725.5) mm. Central lower-ground zone belongs to Shaw LGF Planning Unit. It measures 7679 mm east-west by 17999 mm north-south with its centre at (7119.5, 9000.5) mm.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(0, 0), length: 3280, width: 18000);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(3280, 0), length: 7680, width: 18000);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(0, 18000), length: 2595, width: 2600);\nUnit unit_1 = new Unit(name: \"Shaw LGF Planning Unit\", modules: new List<Module> { module_1, module_2, module_3 });\nRoom room_1 = new Room(name: \"Northwest lower-ground zone\", unit: unit_1, central_point: new UV(1639.5, 16265.5), length: 3279, width: 3429);\nRoom room_2 = new Room(name: \"West lower-ground zone\", unit: unit_1, central_point: new UV(1639.5, 9000.5), length: 3279, width: 10499);\nRoom room_3 = new Room(name: \"Southwest lower-ground zone\", unit: unit_1, central_point: new UV(1639.5, 1725.5), length: 3279, width: 3449);\nRoom room_4 = new Room(name: \"Central lower-ground zone\", unit: unit_1, central_point: new UV(7119.5, 9000.5), length: 7679, width: 17999);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=0.0|y coordinate=0.0|length=3280.0|width=18000.0]\n[Block 2|x coordinate=3280.0|y coordinate=0.0|length=7680.0|width=18000.0]\n[Block 3|x coordinate=0.0|y coordinate=18000.0|length=2595.0|width=2600.0]\nUNIT:\n[Shaw LGF Planning Unit|x coordinate=0.0|y coordinate=0.0|length=10960.0|width=20600.0]\nROOM:\n[Northwest lower-ground zone|x coordinate=0.0|y coordinate=14551.0|length=3279.0|width=3429.0]\n[West lower-ground zone|x coordinate=0.0|y coordinate=3751.0|length=3279.0|width=10499.0]\n[Southwest lower-ground zone|x coordinate=0.0|y coordinate=1.0|length=3279.0|width=3449.0]\n[Central lower-ground zone|x coordinate=3280.0|y coordinate=1.0|length=7679.0|width=17999.0]",
+  "source": {
+    "dataset": "shaw",
+    "pdf": "raw_pdfs/HKUST-SHAW-BKC-AR__GBP-001__LGF.pdf",
+    "page": 1,
+    "sha256": "76a4edb456694a18d2adcffdab8b90c6d504bcfeafc577e622f13b084fb1aa64",
+    "model": "raw_models/HKUST-SHAW-BKC-AR.rvt",
+    "revit_version": 2020,
+    "sheet_number": "1917/GBP/001",
+    "revit_sheet_id": 10513805,
+    "view_name": "GBP Layout Plan_LGF",
+    "revit_view_id": 10521130,
+    "level": "LGF",
+    "view_cut_elevation_m": 140.2
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "annotation_quality": "schematic",
+    "conversion_basis": "Rectangles from the central outline and visible divisions of the lower-ground reference drawing. No independent room or door schedule was associated with this view.",
+    "notes": [
+      "Module rectangles are analytical floor blocks, and the unit is the floor grouping.",
+      "The record omits detailed wall construction, curved boundaries, windows, and furnishings.",
+      "Room boundaries approximate named spaces. Represented door centres may be projected to the nearest supported room wall and use the Text2MBL 810 mm width.",
+      "The lower-ground zones use descriptive geometric labels. No room function or door placement is asserted for this view."
+    ],
+    "source_floor_elevation_m": null,
+    "drawing_axis_origin_mm": [
+      24377,
+      -67930
+    ],
+    "source_pdf_frame": {
+      "origin_pt": [
+        1352.003749,
+        912.844119
+      ],
+      "points_per_mm": 0.0283464596,
+      "axis_right": [
+        0.9999999999999942,
+        -1.078461289716337e-07,
+        -0.0
+      ],
+      "axis_up": [
+        1.078461289716337e-07,
+        0.9999999999999942,
+        0.0
+      ]
+    },
+    "floor_surface_m2": 204.03,
+    "floor_surface_coverage": 0.9999,
+    "native_slab_ids": [],
+    "unrecovered_slab_ids": [],
+    "source_rooms": [
+      {
+        "name": "Northwest lower-ground zone",
+        "source_name": "Northwest lower-ground zone",
+        "revit_element_id": 10618520,
+        "geometry_basis": "saved LGF drawing outline",
+        "represented_space_fraction": 0.994
+      },
+      {
+        "name": "West lower-ground zone",
+        "source_name": "West lower-ground zone",
+        "revit_element_id": 10618520,
+        "geometry_basis": "saved LGF drawing outline",
+        "represented_space_fraction": 1.0
+      },
+      {
+        "name": "Southwest lower-ground zone",
+        "source_name": "Southwest lower-ground zone",
+        "revit_element_id": 10618520,
+        "geometry_basis": "saved LGF drawing outline",
+        "represented_space_fraction": 0.999
+      },
+      {
+        "name": "Central lower-ground zone",
+        "source_name": "Central lower-ground zone",
+        "revit_element_id": 10618520,
+        "geometry_basis": "saved LGF drawing outline",
+        "represented_space_fraction": 1.0
+      }
+    ],
+    "unrepresented_source_rooms": [],
+    "source_doors": [],
+    "validation": {
+      "simulator": "passed",
+      "revit_validated": false
+    }
+  }
+}

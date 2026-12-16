@@ -1,0 +1,264 @@
+{
+  "id": "MBL183_floor03",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 17925 mm east-west by 4900 mm north-south with its southwest corner at (1612.5, 1600) mm. Block 2 measures 17925 mm east-west by 4900 mm north-south with its southwest corner at (1612.5, 26625) mm. Block 3 measures 2800 mm east-west by 16100 mm north-south with its southwest corner at (4237.5, 8425) mm. Block 4 measures 4200 mm east-west by 5600 mm north-south with its southwest corner at (37.5, 20675) mm. Block 5 measures 2625 mm east-west by 7700 mm north-south with its southwest corner at (1612.5, 6500) mm. Block 6 measures 1400 mm east-west by 5075 mm north-south with its southwest corner at (2837.5, 15600) mm. Block 7 measures 3850 mm east-west by 1575 mm north-south with its southwest corner at (2837.5, 25) mm. Block 8 measures 3850 mm east-west by 1575 mm north-south with its southwest corner at (9487.5, 25) mm. Block 9 measures 3850 mm east-west by 1575 mm north-south with its southwest corner at (13862.5, 25050) mm. Block 10 measures 3850 mm east-west by 1400 mm north-south with its southwest corner at (14037.5, 6500) mm. Block 11 measures 1225 mm east-west by 2100 mm north-south with its southwest corner at (4237.5, 24525) mm. Block 12 measures 1225 mm east-west by 1925 mm north-south with its southwest corner at (4237.5, 6500) mm. Block 13 measures 1750 mm east-west by 1225 mm north-south with its southwest corner at (37.5, 19450) mm. Planning Unit 1 groups Block 1, Block 2, Block 3, Block 4, Block 5, Block 6, Block 7, Block 8, Block 9, Block 10, Block 11, Block 12, Block 13. Bedroom-07 belongs to Planning Unit 1. It measures 3520 mm east-west by 4386.3 mm north-south with its centre at (14285, 29030.65) mm. Bath belongs to Planning Unit 1. It measures 2560 mm east-west by 1725 mm north-south with its centre at (17637.5, 27700) mm. Bedroom-06 belongs to Planning Unit 1. It measures 4096.8 mm east-west by 2272.5 mm north-south with its centre at (3898.4, 3293.75) mm. Bath 2 belongs to Planning Unit 1. It measures 1690 mm east-west by 2592.5 mm north-south with its centre at (7054.3, 3133.75) mm. Bath 3 belongs to Planning Unit 1. It measures 1665 mm east-west by 2592.5 mm north-south with its centre at (8994.3, 3133.75) mm. Bedroom-05 belongs to Planning Unit 1. It measures 3647 mm east-west by 2272.5 mm north-south with its centre at (11962.8, 3293.75) mm. Bedroom-04 belongs to Planning Unit 1. It measures 4880 mm east-west by 2400 mm north-south with its centre at (16488.8, 3037.5) mm. Bath 4 belongs to Planning Unit 1. It measures 2720 mm east-west by 1588.8 mm north-south with its centre at (17561.3, 5410.6) mm. Hallway belongs to Planning Unit 1. It measures 2633.89 mm east-west by 13959.61 mm north-south with its centre at (3562.03, 21417.69) mm. Place an 810 mm door on the north wall of Bedroom-04 with its centre 2707.45 mm from the west end. Place an 810 mm door on the north wall of Bedroom-05 with its centre 604.95 mm from the west end. Place an 810 mm door on the east wall of Bath 3 with its centre 575 mm from the south end. Place an 810 mm door on the north wall of Bedroom-06 with its centre 3505.6 mm from the west end. Place an 810 mm door on the west wall of Bath 2 with its centre 575 mm from the south end. Place an 810 mm door on the north wall of Bath with its centre 625 mm from the west end. Place an 810 mm door on the west wall of Bedroom-07 with its centre 645 mm from the south end. Place an 810 mm door on the east wall of Hallway with its centre 3802.115 mm from the south end. Place an 810 mm door on the south wall of Block 2 with its centre 13987.5 mm from the west end. Place an 810 mm door on the west wall of Hallway with its centre 8002.115 mm from the south end. Place an 810 mm door on the east wall of Hallway with its centre 991.2 mm from the south end. Place an 810 mm door on the north wall of Block 1 with its centre 13811.25 mm from the west end. Place an 810 mm door on the south wall of Block 1 with its centre 9081.75 mm from the west end. Place an 810 mm door on the south wall of Block 1 with its centre 2779.25 mm from the west end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(1612.5, 1600), length: 17925, width: 4900);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(1612.5, 26625), length: 17925, width: 4900);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(4237.5, 8425), length: 2800, width: 16100);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(37.5, 20675), length: 4200, width: 5600);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(1612.5, 6500), length: 2625, width: 7700);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(2837.5, 15600), length: 1400, width: 5075);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(2837.5, 25), length: 3850, width: 1575);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(9487.5, 25), length: 3850, width: 1575);\nModule module_9 = new Module(name: \"Block 9\", point: new UV(13862.5, 25050), length: 3850, width: 1575);\nModule module_10 = new Module(name: \"Block 10\", point: new UV(14037.5, 6500), length: 3850, width: 1400);\nModule module_11 = new Module(name: \"Block 11\", point: new UV(4237.5, 24525), length: 1225, width: 2100);\nModule module_12 = new Module(name: \"Block 12\", point: new UV(4237.5, 6500), length: 1225, width: 1925);\nModule module_13 = new Module(name: \"Block 13\", point: new UV(37.5, 19450), length: 1750, width: 1225);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1, module_2, module_3, module_4, module_5, module_6, module_7, module_8, module_9, module_10, module_11, module_12, module_13 });\nRoom room_1 = new Room(name: \"Bedroom-07\", unit: unit_1, central_point: new UV(14285, 29030.65), length: 3520, width: 4386.3);\nRoom room_2 = new Room(name: \"Bath\", unit: unit_1, central_point: new UV(17637.5, 27700), length: 2560, width: 1725);\nRoom room_3 = new Room(name: \"Bedroom-06\", unit: unit_1, central_point: new UV(3898.4, 3293.75), length: 4096.8, width: 2272.5);\nRoom room_4 = new Room(name: \"Bath 2\", unit: unit_1, central_point: new UV(7054.3, 3133.75), length: 1690, width: 2592.5);\nRoom room_5 = new Room(name: \"Bath 3\", unit: unit_1, central_point: new UV(8994.3, 3133.75), length: 1665, width: 2592.5);\nRoom room_6 = new Room(name: \"Bedroom-05\", unit: unit_1, central_point: new UV(11962.8, 3293.75), length: 3647, width: 2272.5);\nRoom room_7 = new Room(name: \"Bedroom-04\", unit: unit_1, central_point: new UV(16488.8, 3037.5), length: 4880, width: 2400);\nRoom room_8 = new Room(name: \"Bath 4\", unit: unit_1, central_point: new UV(17561.3, 5410.6), length: 2720, width: 1588.8);\nRoom room_9 = new Room(name: \"Hallway\", unit: unit_1, central_point: new UV(3562.03, 21417.69), length: 2633.89, width: 13959.61);\nUtils.CreateDoorForRoom(room: room_7, direction: \"north\", alignment: \"west\", offset: 2131.25, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_6, direction: \"north\", alignment: \"west\", offset: 28.75, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"east\", alignment: \"north\", offset: 1441.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_3, direction: \"north\", alignment: \"west\", offset: 2929.4, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_4, direction: \"west\", alignment: \"north\", offset: 1441.3, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_2, direction: \"north\", alignment: \"west\", offset: 48.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"west\", alignment: \"south\", offset: 68.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_9, direction: \"east\", alignment: \"south\", offset: 3225.915, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_2, direction: \"south\", alignment: \"west\", offset: 13407.5, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_9, direction: \"west\", alignment: \"south\", offset: 7425.915, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_9, direction: \"east\", alignment: \"south\", offset: 415, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"north\", alignment: \"west\", offset: 13231.25, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"south\", alignment: \"west\", offset: 8501.75, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"south\", alignment: \"west\", offset: 2199.25, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=1612.5|y coordinate=1600.0|length=17925.0|width=4900.0]\n[Block 2|x coordinate=1612.5|y coordinate=26625.0|length=17925.0|width=4900.0]\n[Block 3|x coordinate=4237.5|y coordinate=8425.0|length=2800.0|width=16100.0]\n[Block 4|x coordinate=37.5|y coordinate=20675.0|length=4200.0|width=5600.0]\n[Block 5|x coordinate=1612.5|y coordinate=6500.0|length=2625.0|width=7700.0]\n[Block 6|x coordinate=2837.5|y coordinate=15600.0|length=1400.0|width=5075.0]\n[Block 7|x coordinate=2837.5|y coordinate=25.0|length=3850.0|width=1575.0]\n[Block 8|x coordinate=9487.5|y coordinate=25.0|length=3850.0|width=1575.0]\n[Block 9|x coordinate=13862.5|y coordinate=25050.0|length=3850.0|width=1575.0]\n[Block 10|x coordinate=14037.5|y coordinate=6500.0|length=3850.0|width=1400.0]\n[Block 11|x coordinate=4237.5|y coordinate=24525.0|length=1225.0|width=2100.0]\n[Block 12|x coordinate=4237.5|y coordinate=6500.0|length=1225.0|width=1925.0]\n[Block 13|x coordinate=37.5|y coordinate=19450.0|length=1750.0|width=1225.0]\nUNIT:\n[Planning Unit 1|x coordinate=37.5|y coordinate=25.0|length=19500.0|width=31500.0]\nROOM:\n[Bedroom-07|x coordinate=12525.0|y coordinate=26837.5|length=3520.0|width=4386.3]\n[Bath|x coordinate=16357.5|y coordinate=26837.5|length=2560.0|width=1725.0]\n[Bedroom-06|x coordinate=1850.0|y coordinate=2157.5|length=4096.8|width=2272.5]\n[Bath 2|x coordinate=6209.3|y coordinate=1837.5|length=1690.0|width=2592.5]\n[Bath 3|x coordinate=8161.799999999999|y coordinate=1837.5|length=1665.0|width=2592.5]\n[Bedroom-05|x coordinate=10139.3|y coordinate=2157.5|length=3647.0|width=2272.5]\n[Bedroom-04|x coordinate=14048.8|y coordinate=1837.5|length=4880.0|width=2400.0]\n[Bath 4|x coordinate=16201.3|y coordinate=4616.200000000001|length=2720.0|width=1588.8]\n[Hallway|x coordinate=2245.085|y coordinate=14437.884999999998|length=2633.89|width=13959.61]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL183_floor03.pdf",
+    "source_description": "MBL183, source 2025_BIMfundamentals/model_174.ifc. Level Level 1, source elevation 4.7 metres. The corresponding figure-only PDF is MBL183_floor03.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by -0 degrees and then subtracts rotated origin (-14.386719, -11.284559) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 13 inferred rectangular block envelopes, 1 planning units and 9 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 15 source doors are represented by 14 nearby schematic hosts; 1 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2paw",
+        "host": "Bedroom-04",
+        "host_variable": "room_7",
+        "side": "north",
+        "source_anchor_mm": [
+          16756.25,
+          4426.5
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 16756.25,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2pe4",
+        "host": "Bedroom-05",
+        "host_variable": "room_6",
+        "side": "north",
+        "source_anchor_mm": [
+          10744.25,
+          4539.75
+        ],
+        "source_width_mm": 1010,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 10744.25,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2pfo",
+        "host": "Bath 3",
+        "host_variable": "room_5",
+        "side": "east",
+        "source_anchor_mm": [
+          9961.5,
+          2412.5
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 2412.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2plu",
+        "host": "Bedroom-06",
+        "host_variable": "room_3",
+        "side": "north",
+        "source_anchor_mm": [
+          5376.75,
+          4539.75
+        ],
+        "source_width_mm": 1010,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 5355.6,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2pkY",
+        "host": "Bath 2",
+        "host_variable": "room_4",
+        "side": "west",
+        "source_anchor_mm": [
+          6099.5,
+          2412.5
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 2412.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 6",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2m9A",
+        "host": "Bath",
+        "host_variable": "room_2",
+        "side": "north",
+        "source_anchor_mm": [
+          16982.5,
+          28672.25
+        ],
+        "source_width_mm": 1010,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 16982.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 7",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2mEk",
+        "host": "Bedroom-07",
+        "host_variable": "room_1",
+        "side": "west",
+        "source_anchor_mm": [
+          12415.25,
+          27482.5
+        ],
+        "source_width_mm": 1010,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 27482.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 8",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2n5l",
+        "host": "Hallway",
+        "host_variable": "room_9",
+        "side": "east",
+        "source_anchor_mm": [
+          5468.0,
+          18240.0
+        ],
+        "source_width_mm": 1810,
+        "source_height_mm": 2800,
+        "intended_centre_along_wall_mm": 18240.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 9",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2m_L",
+        "host": "Block 2",
+        "host_variable": "module_2",
+        "side": "south",
+        "source_anchor_mm": [
+          15600.0,
+          26702.75
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 15600.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 10",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2n_D",
+        "host": "Hallway",
+        "host_variable": "room_9",
+        "side": "west",
+        "source_anchor_mm": [
+          1607.0,
+          22440.0
+        ],
+        "source_width_mm": 1810,
+        "source_height_mm": 2800,
+        "intended_centre_along_wall_mm": 22440.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 11",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2nBY",
+        "host": "Hallway",
+        "host_variable": "room_9",
+        "side": "east",
+        "source_anchor_mm": [
+          5468.0,
+          14630.0
+        ],
+        "source_width_mm": 1810,
+        "source_height_mm": 2800,
+        "intended_centre_along_wall_mm": 15429.085,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 12",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2nfK",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "north",
+        "source_anchor_mm": [
+          15423.75,
+          6339.75
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 15423.75,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 13",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2nkm",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "south",
+        "source_anchor_mm": [
+          10694.25,
+          1702.75
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 10694.25,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 14",
+        "source_ifc_guid": "0UXw4detn0veKUD3yT2nlW",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "south",
+        "source_anchor_mm": [
+          4391.75,
+          1702.75
+        ],
+        "source_width_mm": 910,
+        "source_height_mm": 2110,
+        "intended_centre_along_wall_mm": 4391.75,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [
+      "Source door 0UXw4detn0veKUD3yT2pg8: (13939, 5520), 1010 x 2110 mm. No reliable rectangular host was inferred."
+    ],
+    "name_changes": [
+      {
+        "variable": "room_4",
+        "source_name": "Bath",
+        "text2mbl_name": "Bath 2"
+      },
+      {
+        "variable": "room_5",
+        "source_name": "Bath",
+        "text2mbl_name": "Bath 3"
+      },
+      {
+        "variable": "room_8",
+        "source_name": "Bath",
+        "text2mbl_name": "Bath 4"
+      }
+    ]
+  }
+}

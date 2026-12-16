@@ -1,0 +1,16 @@
+{
+  "id": "MBL150_floor04",
+  "description": "MBL150, source model_141.ifc, level Foundation, source elevation -0.381 m. The figure MBL150_floor04.pdf contains source geometry, but this level supplies no area suitable for inferring rectangular modules or rooms. No layout objects are invented. Source: GNI BIM Dataset, Wang et al. (2026), https://zenodo.org/records/19722012, CC BY 4.0. License: https://creativecommons.org/licenses/by/4.0/.",
+  "code": "// No supported module, unit or room geometry is available for this view.",
+  "coordinate": "MODULE:\nUNIT:\nROOM:",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL150_floor04.pdf",
+    "source_description": "MBL150, source model_141.ifc, level Foundation, source elevation -0.381 m. The figure MBL150_floor04.pdf contains source geometry, but this level supplies no area suitable for inferring rectangular modules or rooms. No layout objects are invented. Source: GNI BIM Dataset, Wang et al. (2026), https://zenodo.org/records/19722012, CC BY 4.0. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "completeness": "partial",
+    "evaluation_eligible": false,
+    "reason": "The source MBL has no floor-area rectangles."
+  }
+}

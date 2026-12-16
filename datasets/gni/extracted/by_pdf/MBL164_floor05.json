@@ -1,0 +1,59 @@
+{
+  "id": "MBL164_floor05",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 3777.78 mm east-west by 30411.11 mm north-south with its southwest corner at (391.39, 388.89) mm. Block 2 measures 755.56 mm east-west by 3400 mm north-south with its southwest corner at (3413.61, 30800) mm. Block 3 measures 3022.22 mm east-west by 566.67 mm north-south with its southwest corner at (391.39, 33633.33) mm. Block 4 measures 1133.33 mm east-west by 1322.22 mm north-south with its southwest corner at (2280.28, 30800) mm. Block 5 measures 3777.78 mm east-west by 29655.56 mm north-south with its southwest corner at (19391.39, 4544.44) mm. Block 6 measures 2644.44 mm east-west by 4155.56 mm north-south with its southwest corner at (20524.72, 388.89) mm. Planning Unit 1 groups Block 1, Block 2, Block 3, Block 4. Planning Unit 2 groups Block 5, Block 6. WC belongs to Planning Unit 2. It measures 2200 mm east-west by 3780 mm north-south with its centre at (21802.5, 2390) mm. Penthouse belongs to Planning Unit 1. It measures 3072.78 mm east-west by 33400 mm north-south with its centre at (2366.11, 17200) mm. Treppenhaus belongs to Planning Unit 2. It measures 960 mm east-west by 4930 mm north-south with its centre at (19982.5, 2965) mm. Grossraumbüro belongs to Planning Unit 2. It measures 3400 mm east-west by 28220 mm north-south with its centre at (21202.5, 19790) mm. Place an 810 mm door on the north wall of WC with its centre 1671.3 mm from the west end. Place an 810 mm door on the south wall of Grossraumbüro with its centre 1700 mm from the west end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(391.39, 388.89), length: 3777.78, width: 30411.11);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(3413.61, 30800), length: 755.56, width: 3400);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(391.39, 33633.33), length: 3022.22, width: 566.67);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(2280.28, 30800), length: 1133.33, width: 1322.22);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(19391.39, 4544.44), length: 3777.78, width: 29655.56);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(20524.72, 388.89), length: 2644.44, width: 4155.56);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1, module_2, module_3, module_4 });\nUnit unit_2 = new Unit(name: \"Planning Unit 2\", modules: new List<Module> { module_5, module_6 });\nRoom room_1 = new Room(name: \"WC\", unit: unit_2, central_point: new UV(21802.5, 2390), length: 2200, width: 3780);\nRoom room_2 = new Room(name: \"Penthouse\", unit: unit_1, central_point: new UV(2366.11, 17200), length: 3072.78, width: 33400);\nRoom room_3 = new Room(name: \"Treppenhaus\", unit: unit_2, central_point: new UV(19982.5, 2965), length: 960, width: 4930);\nRoom room_4 = new Room(name: \"Grossraumb\\u00fcro\", unit: unit_2, central_point: new UV(21202.5, 19790), length: 3400, width: 28220);\nUtils.CreateDoorForRoom(room: room_1, direction: \"north\", alignment: \"west\", offset: 1095.1, set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_4, direction: \"south\", set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=391.39|y coordinate=388.89|length=3777.78|width=30411.11]\n[Block 2|x coordinate=3413.61|y coordinate=30800.0|length=755.56|width=3400.0]\n[Block 3|x coordinate=391.39|y coordinate=33633.33|length=3022.22|width=566.67]\n[Block 4|x coordinate=2280.28|y coordinate=30800.0|length=1133.33|width=1322.22]\n[Block 5|x coordinate=19391.39|y coordinate=4544.44|length=3777.78|width=29655.56]\n[Block 6|x coordinate=20524.72|y coordinate=388.89|length=2644.44|width=4155.56]\nUNIT:\n[Planning Unit 1|x coordinate=391.39|y coordinate=388.89|length=3777.78|width=33811.11]\n[Planning Unit 2|x coordinate=19391.39|y coordinate=388.89|length=3777.779999999999|width=33811.11]\nROOM:\n[WC|x coordinate=20702.5|y coordinate=500.0|length=2200.0|width=3780.0]\n[Penthouse|x coordinate=829.72|y coordinate=500.0|length=3072.78|width=33400.0]\n[Treppenhaus|x coordinate=19502.5|y coordinate=500.0|length=960.0|width=4930.0]\n[Grossraumbüro|x coordinate=19502.5|y coordinate=5680.0|length=3400.0|width=28220.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL164_floor05.pdf",
+    "source_description": "MBL164, source 2025_BIMfundamentals/model_155.ifc. Level Ebene 4, source elevation 19.2 metres. The corresponding figure-only PDF is MBL164_floor05.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 1.07781e-14 degrees and then subtracts rotated origin (22.176093, 9.123028) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 6 inferred rectangular block envelopes, 2 planning units and 4 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 2 source doors are represented by 2 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "1kPdn8KCDFzAegLiKyZX47",
+        "host": "WC",
+        "host_variable": "room_1",
+        "side": "north",
+        "source_anchor_mm": [
+          22402.5,
+          4350.0
+        ],
+        "source_width_mm": 885,
+        "source_height_mm": 2315,
+        "intended_centre_along_wall_mm": 22373.8,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "1kPdn8KCDFzAegLiKyZX40",
+        "host": "Grossraumbüro",
+        "host_variable": "room_4",
+        "side": "south",
+        "source_anchor_mm": [
+          21202.5,
+          5635.12
+        ],
+        "source_width_mm": 1050,
+        "source_height_mm": 2430,
+        "intended_centre_along_wall_mm": 21202.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [],
+    "previous_coordinate_discrepancy": {
+      "UNIT": {
+        "max_listed_difference_mm": 222.22
+      }
+    },
+    "source_unit_coordinates": "[Planning Unit 1|x coordinate=202.5|y coordinate=200|length=4000|width=34000]\n[Planning Unit 2|x coordinate=19202.5|y coordinate=200|length=4000|width=34000]"
+  }
+}

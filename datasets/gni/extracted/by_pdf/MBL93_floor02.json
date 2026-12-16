@@ -1,0 +1,101 @@
+{
+  "id": "MBL93_floor02",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 2755.56 mm east-west by 16877.78 mm north-south with its southwest corner at (14122.22, 2066.67) mm. Block 2 measures 14122.22 mm east-west by 2755.56 mm north-south with its southwest corner at (0, 0) mm. Block 3 measures 14122.22 mm east-west by 2744.44 mm north-south with its southwest corner at (16877.78, 18255.56) mm. Block 4 measures 13433.33 mm east-west by 2755.56 mm north-south with its southwest corner at (17566.67, 0) mm. Block 5 measures 13433.33 mm east-west by 2744.44 mm north-south with its southwest corner at (0, 18255.56) mm. Block 6 measures 1800 mm east-west by 1800 mm north-south with its southwest corner at (28720, 5150) mm. Block 7 measures 1800 mm east-west by 1800 mm north-south with its southwest corner at (28720, 8116) mm. Block 8 measures 1800 mm east-west by 1800 mm north-south with its southwest corner at (28720, 11082) mm. Block 9 measures 1800 mm east-west by 1800 mm north-south with its southwest corner at (28720, 14048) mm. Planning Unit 1 groups Block 1, Block 2, Block 3, Block 4, Block 5. Planning Unit 2 groups Block 6. Planning Unit 3 groups Block 7. Planning Unit 4 groups Block 8. Planning Unit 5 groups Block 9. Living room Apartment 1 belongs to Planning Unit 1. It measures 6750 mm east-west by 2360 mm north-south with its centre at (3615, 19580) mm. Kitchen Apartment 1 belongs to Planning Unit 1. It measures 4080 mm east-west by 2360 mm north-south with its centre at (9030, 19580) mm. Entrance area Apartment 1 belongs to Planning Unit 1. It measures 1982.5 mm east-west by 2360 mm north-south with its centre at (12233.65, 19580) mm. Staircase 1 belongs to Planning Unit 1. It measures 3314.7 mm east-west by 2360 mm north-south with its centre at (15122.25, 19580) mm. Staircase 2 belongs to Planning Unit 1. It measures 3315 mm east-west by 2360 mm north-south with its centre at (15877.5, 1420) mm. Entrance area Apartment 2 belongs to Planning Unit 1. It measures 1840 mm east-west by 2360 mm north-south with its centre at (17939.6, 19580) mm. Kitchen Apartment 2 belongs to Planning Unit 1. It measures 4982.5 mm east-west by 2360 mm north-south with its centre at (21571.25, 19580) mm. Foyer belongs to Planning Unit 1. It measures 2212.89 mm east-west by 15320 mm north-south with its centre at (15396.67, 10500) mm. Living room Apartment 2 belongs to Planning Unit 1. It measures 6697.5 mm east-west by 2360 mm north-south with its centre at (27411.25, 19580) mm. Living room Apartment 3 belongs to Planning Unit 1. It measures 6700 mm east-west by 2360 mm north-south with its centre at (3590, 1420) mm. Kitchen Apartment 3 belongs to Planning Unit 1. It measures 4960 mm east-west by 2360 mm north-south with its centre at (9420, 1420) mm. Entrance area Apartment 3 belongs to Planning Unit 1. It measures 1900 mm east-west by 2360 mm north-south with its centre at (13030, 1420) mm. Entrance area Apartment 4 belongs to Planning Unit 1. It measures 1920 mm east-west by 2360 mm north-south with its centre at (18735, 1420) mm. Kitchen Apartment 4 belongs to Planning Unit 1. It measures 4092.5 mm east-west by 2360 mm north-south with its centre at (21901.25, 1420) mm. Living room Apartment 4 belongs to Planning Unit 1. It measures 6812.5 mm east-west by 2360 mm north-south with its centre at (27353.75, 1420) mm. Place an 810 mm door on the east wall of Block 5 with its centre 666.94 mm from the south end. Place an 810 mm door on the west wall of Block 4 with its centre 2077.5 mm from the south end. Place an 810 mm door on the east wall of Staircase 1 with its centre 611.2 mm from the south end. Place an 810 mm door on the west wall of Staircase 2 with its centre 1748.8 mm from the south end. Place an 810 mm door on the west wall of Block 1 with its centre 8433.33 mm from the south end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(14122.22, 2066.67), length: 2755.56, width: 16877.78);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(0, 0), length: 14122.22, width: 2755.56);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(16877.78, 18255.56), length: 14122.22, width: 2744.44);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(17566.67, 0), length: 13433.33, width: 2755.56);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(0, 18255.56), length: 13433.33, width: 2744.44);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(28720, 5150), length: 1800, width: 1800);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(28720, 8116), length: 1800, width: 1800);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(28720, 11082), length: 1800, width: 1800);\nModule module_9 = new Module(name: \"Block 9\", point: new UV(28720, 14048), length: 1800, width: 1800);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1, module_2, module_3, module_4, module_5 });\nUnit unit_2 = new Unit(name: \"Planning Unit 2\", modules: new List<Module> { module_6 });\nUnit unit_3 = new Unit(name: \"Planning Unit 3\", modules: new List<Module> { module_7 });\nUnit unit_4 = new Unit(name: \"Planning Unit 4\", modules: new List<Module> { module_8 });\nUnit unit_5 = new Unit(name: \"Planning Unit 5\", modules: new List<Module> { module_9 });\nRoom room_1 = new Room(name: \"Living room Apartment 1\", unit: unit_1, central_point: new UV(3615, 19580), length: 6750, width: 2360);\nRoom room_2 = new Room(name: \"Kitchen Apartment 1\", unit: unit_1, central_point: new UV(9030, 19580), length: 4080, width: 2360);\nRoom room_3 = new Room(name: \"Entrance area Apartment 1\", unit: unit_1, central_point: new UV(12233.65, 19580), length: 1982.5, width: 2360);\nRoom room_4 = new Room(name: \"Staircase 1\", unit: unit_1, central_point: new UV(15122.25, 19580), length: 3314.7, width: 2360);\nRoom room_5 = new Room(name: \"Staircase 2\", unit: unit_1, central_point: new UV(15877.5, 1420), length: 3315, width: 2360);\nRoom room_6 = new Room(name: \"Entrance area Apartment 2\", unit: unit_1, central_point: new UV(17939.6, 19580), length: 1840, width: 2360);\nRoom room_7 = new Room(name: \"Kitchen Apartment 2\", unit: unit_1, central_point: new UV(21571.25, 19580), length: 4982.5, width: 2360);\nRoom room_8 = new Room(name: \"Foyer\", unit: unit_1, central_point: new UV(15396.67, 10500), length: 2212.89, width: 15320);\nRoom room_9 = new Room(name: \"Living room Apartment 2\", unit: unit_1, central_point: new UV(27411.25, 19580), length: 6697.5, width: 2360);\nRoom room_10 = new Room(name: \"Living room Apartment 3\", unit: unit_1, central_point: new UV(3590, 1420), length: 6700, width: 2360);\nRoom room_11 = new Room(name: \"Kitchen Apartment 3\", unit: unit_1, central_point: new UV(9420, 1420), length: 4960, width: 2360);\nRoom room_12 = new Room(name: \"Entrance area Apartment 3\", unit: unit_1, central_point: new UV(13030, 1420), length: 1900, width: 2360);\nRoom room_13 = new Room(name: \"Entrance area Apartment 4\", unit: unit_1, central_point: new UV(18735, 1420), length: 1920, width: 2360);\nRoom room_14 = new Room(name: \"Kitchen Apartment 4\", unit: unit_1, central_point: new UV(21901.25, 1420), length: 4092.5, width: 2360);\nRoom room_15 = new Room(name: \"Living room Apartment 4\", unit: unit_1, central_point: new UV(27353.75, 1420), length: 6812.5, width: 2360);\nUtils.CreateDoorForModule(module: module_5, direction: \"east\", alignment: \"south\", offset: 86.94, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_4, direction: \"west\", alignment: \"south\", offset: 1497.5, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_4, direction: \"east\", alignment: \"south\", offset: 35, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_5, direction: \"west\", alignment: \"south\", offset: 1172.6, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_1, direction: \"west\", alignment: \"south\", offset: 7853.33, set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=14122.22|y coordinate=2066.67|length=2755.56|width=16877.78]\n[Block 2|x coordinate=0.0|y coordinate=0.0|length=14122.22|width=2755.56]\n[Block 3|x coordinate=16877.78|y coordinate=18255.56|length=14122.22|width=2744.44]\n[Block 4|x coordinate=17566.67|y coordinate=0.0|length=13433.33|width=2755.56]\n[Block 5|x coordinate=0.0|y coordinate=18255.56|length=13433.33|width=2744.44]\n[Block 6|x coordinate=28720.0|y coordinate=5150.0|length=1800.0|width=1800.0]\n[Block 7|x coordinate=28720.0|y coordinate=8116.0|length=1800.0|width=1800.0]\n[Block 8|x coordinate=28720.0|y coordinate=11082.0|length=1800.0|width=1800.0]\n[Block 9|x coordinate=28720.0|y coordinate=14048.0|length=1800.0|width=1800.0]\nUNIT:\n[Planning Unit 1|x coordinate=0.0|y coordinate=0.0|length=31000.0|width=21000.0]\n[Planning Unit 2|x coordinate=28720.0|y coordinate=5150.0|length=1800.0|width=1800.0]\n[Planning Unit 3|x coordinate=28720.0|y coordinate=8116.0|length=1800.0|width=1800.0]\n[Planning Unit 4|x coordinate=28720.0|y coordinate=11082.0|length=1800.0|width=1800.0]\n[Planning Unit 5|x coordinate=28720.0|y coordinate=14048.0|length=1800.0|width=1800.0]\nROOM:\n[Living room Apartment 1|x coordinate=240.0|y coordinate=18400.0|length=6750.0|width=2360.0]\n[Kitchen Apartment 1|x coordinate=6990.0|y coordinate=18400.0|length=4080.0|width=2360.0]\n[Entrance area Apartment 1|x coordinate=11242.4|y coordinate=18400.0|length=1982.5|width=2360.0]\n[Staircase 1|x coordinate=13464.9|y coordinate=18400.0|length=3314.7|width=2360.0]\n[Staircase 2|x coordinate=14220.0|y coordinate=240.0|length=3315.0|width=2360.0]\n[Entrance area Apartment 2|x coordinate=17019.6|y coordinate=18400.0|length=1840.0|width=2360.0]\n[Kitchen Apartment 2|x coordinate=19080.0|y coordinate=18400.0|length=4982.5|width=2360.0]\n[Foyer|x coordinate=14290.225|y coordinate=2840.0|length=2212.89|width=15320.0]\n[Living room Apartment 2|x coordinate=24062.5|y coordinate=18400.0|length=6697.5|width=2360.0]\n[Living room Apartment 3|x coordinate=240.0|y coordinate=240.0|length=6700.0|width=2360.0]\n[Kitchen Apartment 3|x coordinate=6940.0|y coordinate=240.0|length=4960.0|width=2360.0]\n[Entrance area Apartment 3|x coordinate=12080.0|y coordinate=240.0|length=1900.0|width=2360.0]\n[Entrance area Apartment 4|x coordinate=17775.0|y coordinate=240.0|length=1920.0|width=2360.0]\n[Kitchen Apartment 4|x coordinate=19855.0|y coordinate=240.0|length=4092.5|width=2360.0]\n[Living room Apartment 4|x coordinate=23947.5|y coordinate=240.0|length=6812.5|width=2360.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL93_floor02.pdf",
+    "source_description": "MBL93, source 2025_BIMfundamentals/model_84.ifc. Level EG, source elevation 0 metres. The corresponding figure-only PDF is MBL93_floor02.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by 2.81841e-14 degrees and then subtracts rotated origin (1.956177, 0.826791) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 9 inferred rectangular block envelopes, 5 planning units and 15 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 5 source doors are represented by 5 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 0 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "3HLstm4X1FweZQL9yhwlEO",
+        "host": "Block 5",
+        "host_variable": "module_5",
+        "side": "east",
+        "source_anchor_mm": [
+          13419.91,
+          18922.5
+        ],
+        "source_width_mm": 1050,
+        "source_height_mm": 2430,
+        "intended_centre_along_wall_mm": 18922.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "3HLstm4X1FweZQL9yhwlFm",
+        "host": "Block 4",
+        "host_variable": "module_4",
+        "side": "west",
+        "source_anchor_mm": [
+          17580.0,
+          2077.5
+        ],
+        "source_width_mm": 1050,
+        "source_height_mm": 2430,
+        "intended_centre_along_wall_mm": 2077.5,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "3HLstm4X1FweZQL9yhwinp",
+        "host": "Staircase 1",
+        "host_variable": "room_4",
+        "side": "east",
+        "source_anchor_mm": [
+          16824.58,
+          18922.5
+        ],
+        "source_width_mm": 1050,
+        "source_height_mm": 2430,
+        "intended_centre_along_wall_mm": 19011.2,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "3HLstm4X1FweZQL9yhwl9e",
+        "host": "Staircase 2",
+        "host_variable": "room_5",
+        "side": "west",
+        "source_anchor_mm": [
+          14175.0,
+          2077.5
+        ],
+        "source_width_mm": 1050,
+        "source_height_mm": 2430,
+        "intended_centre_along_wall_mm": 1988.8,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "3VQC0dx3PBxuWFAz48zSB0",
+        "host": "Block 1",
+        "host_variable": "module_1",
+        "side": "west",
+        "source_anchor_mm": [
+          14195.0,
+          10500.0
+        ],
+        "source_width_mm": 2800,
+        "source_height_mm": 2430,
+        "intended_centre_along_wall_mm": 10500.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": []
+  }
+}

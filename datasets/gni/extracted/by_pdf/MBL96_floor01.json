@@ -1,0 +1,641 @@
+{
+  "id": "MBL96_floor01",
+  "description": "Use the drawing axes and millimetres for this schematic floor layout. Block 1 measures 5040 mm east-west by 2925 mm north-south with its southwest corner at (690, 200) mm. Block 2 measures 5040 mm east-west by 2925 mm north-south with its southwest corner at (22430, 200) mm. Block 3 measures 420 mm east-west by 2525 mm north-south with its southwest corner at (27470, 600) mm. Block 4 measures 3640 mm east-west by 3920 mm north-south with its southwest corner at (290, 3225) mm. Block 5 measures 1940 mm east-west by 3920 mm north-south with its southwest corner at (4050, 3225) mm. Block 6 measures 1940 mm east-west by 3920 mm north-south with its southwest corner at (22190, 3225) mm. Block 7 measures 3640 mm east-west by 3920 mm north-south with its southwest corner at (24250, 3225) mm. Block 8 measures 5800 mm east-west by 6880 mm north-south with its southwest corner at (290, 7800) mm. Block 9 measures 5700 mm east-west by 6880 mm north-south with its southwest corner at (22190, 7800) mm. Block 10 measures 5120 mm east-west by 4880 mm north-south with its southwest corner at (690, 15060) mm. Block 11 measures 15880 mm east-west by 4058.22 mm north-south with its southwest corner at (6150, 15501.11) mm. Block 12 measures 5740 mm east-west by 4320 mm north-south with its southwest corner at (22150, 15300) mm. Block 13 measures 5800 mm east-west by 6800 mm north-south with its southwest corner at (290, 20380) mm. Block 14 measures 5700 mm east-west by 6800 mm north-south with its southwest corner at (22190, 20380) mm. Block 15 measures 3640 mm east-west by 3945 mm north-south with its southwest corner at (290, 27880) mm. Block 16 measures 1940 mm east-west by 3945 mm north-south with its southwest corner at (4050, 27880) mm. Block 17 measures 1940 mm east-west by 3945 mm north-south with its southwest corner at (22190, 27880) mm. Block 18 measures 3640 mm east-west by 3945 mm north-south with its southwest corner at (24250, 27880) mm. Block 19 measures 5040 mm east-west by 2875 mm north-south with its southwest corner at (690, 31925) mm. Block 20 measures 5040 mm east-west by 2875 mm north-south with its southwest corner at (22430, 31925) mm. Block 21 measures 420 mm east-west by 2400 mm north-south with its southwest corner at (27470, 31925) mm. Planning Unit 1 groups Block 1. Planning Unit 2 groups Block 2, Block 3. Planning Unit 3 groups Block 4. Planning Unit 4 groups Block 5. Planning Unit 5 groups Block 6. Planning Unit 6 groups Block 7. Planning Unit 7 groups Block 8. Planning Unit 8 groups Block 9. Planning Unit 9 groups Block 10. Planning Unit 10 groups Block 11. Planning Unit 11 groups Block 12. Planning Unit 12 groups Block 13. Planning Unit 13 groups Block 14. Planning Unit 14 groups Block 15. Planning Unit 15 groups Block 16. Planning Unit 16 groups Block 17. Planning Unit 17 groups Block 18. Planning Unit 18 groups Block 19. Planning Unit 19 groups Block 20, Block 21. Corridor belongs to Planning Unit 15. It measures 2040 mm east-west by 3945 mm north-south with its centre at (5070, 29852.5) mm. Printing Room belongs to Planning Unit 14. It measures 3640 mm east-west by 3945 mm north-south with its centre at (2110, 29852.5) mm. Toilet belongs to Planning Unit 18. It measures 4880 mm east-west by 1115 mm north-south with its centre at (3130, 34242.5) mm. Toilet 2 belongs to Planning Unit 18. It measures 1280 mm east-west by 1615 mm north-south with its centre at (3690, 32732.5) mm. Toilet 3 belongs to Planning Unit 18. It measures 1280 mm east-west by 1615 mm north-south with its centre at (2290, 32732.5) mm. Toilet 4 belongs to Planning Unit 18. It measures 1240 mm east-west by 1615 mm north-south with its centre at (910, 32732.5) mm. Office area 2 belongs to Planning Unit 12. It measures 5800 mm east-west by 6800 mm north-south with its centre at (3190, 23780) mm. Office area 5 belongs to Planning Unit 10. It measures 7440 mm east-west by 5000 mm north-south with its centre at (10110, 17500) mm. Office area 6 belongs to Planning Unit 10. It measures 7440 mm east-west by 5000 mm north-south with its centre at (18070, 17500) mm. Office area 1 belongs to Planning Unit 7. It measures 5800 mm east-west by 6880 mm north-south with its centre at (3190, 11240) mm. Pantry 1 belongs to Planning Unit 3. It measures 3640 mm east-west by 3920 mm north-south with its centre at (2110, 5185) mm. Corridor 2 belongs to Planning Unit 4. It measures 2040 mm east-west by 3920 mm north-south with its centre at (5070, 5185) mm. Toilet 5 belongs to Planning Unit 1. It measures 1280 mm east-west by 1665 mm north-south with its centre at (3690, 2292.5) mm. Toilet 6 belongs to Planning Unit 1. It measures 1280 mm east-west by 1665 mm north-south with its centre at (2290, 2292.5) mm. Toilet 7 belongs to Planning Unit 1. It measures 1240 mm east-west by 1665 mm north-south with its centre at (910, 2292.5) mm. Toilet 8 belongs to Planning Unit 1. It measures 4880 mm east-west by 1120 mm north-south with its centre at (3130, 760) mm. Stairwell belongs to Planning Unit 9. It measures 5120 mm east-west by 4880 mm north-south with its centre at (3250, 17500) mm. Stairwell 2 belongs to Planning Unit 11. It measures 5740 mm east-west by 4320 mm north-south with its centre at (25020, 17460) mm. Office area 3 belongs to Planning Unit 8. It measures 5800 mm east-west by 6880 mm north-south with its centre at (24990, 11240) mm. Office area 4 belongs to Planning Unit 13. It measures 5800 mm east-west by 6800 mm north-south with its centre at (24990, 23780) mm. Pantry 2 belongs to Planning Unit 6. It measures 3640 mm east-west by 3920 mm north-south with its centre at (26070, 5185) mm. Corridor 3 belongs to Planning Unit 5. It measures 2040 mm east-west by 3920 mm north-south with its centre at (23110, 5185) mm. Toilet 9 belongs to Planning Unit 2. It measures 4800 mm east-west by 1120 mm north-south with its centre at (25070, 760) mm. Toilet 10 belongs to Planning Unit 2. It measures 1280 mm east-west by 1665 mm north-south with its centre at (24490, 2292.5) mm. Toilet 11 belongs to Planning Unit 2. It measures 1280 mm east-west by 1665 mm north-south with its centre at (25890, 2292.5) mm. Toilet 12 belongs to Planning Unit 2. It measures 1240 mm east-west by 1665 mm north-south with its centre at (27270, 2292.5) mm. Printing Room 2 belongs to Planning Unit 17. It measures 3640 mm east-west by 3945 mm north-south with its centre at (26070, 29852.5) mm. Corridor 4 belongs to Planning Unit 16. It measures 2040 mm east-west by 3945 mm north-south with its centre at (23110, 29852.5) mm. Toilet 13 belongs to Planning Unit 19. It measures 4800 mm east-west by 1115 mm north-south with its centre at (25070, 34242.5) mm. Toilet 14 belongs to Planning Unit 19. It measures 1280 mm east-west by 1615 mm north-south with its centre at (24490, 32732.5) mm. Toilet 15 belongs to Planning Unit 19. It measures 1280 mm east-west by 1615 mm north-south with its centre at (25890, 32732.5) mm. Toilet 16 belongs to Planning Unit 19. It measures 1240 mm east-west by 1615 mm north-south with its centre at (27270, 32732.5) mm. Place an 810 mm door on the west wall of Stairwell with its centre 2440 mm from the south end. Place an 810 mm door on the east wall of Stairwell 2 with its centre 2200 mm from the south end. Place an 810 mm door on the west wall of Block 11 with its centre 1998.89 mm from the south end. Place an 810 mm door on the west wall of Stairwell 2 with its centre 2200 mm from the south end. Place an 810 mm door on the north wall of Stairwell with its centre 4250 mm from the west end. Place an 810 mm door on the south wall of Stairwell with its centre 4250 mm from the west end. Place an 810 mm door on the north wall of Office area 2 with its centre 4800 mm from the west end. Place an 810 mm door on the west wall of Corridor with its centre 3145 mm from the south end. Place an 810 mm door on the north wall of Corridor with its centre 1240 mm from the west end. Place an 810 mm door on the west wall of Corridor 2 with its centre 700 mm from the south end. Place an 810 mm door on the south wall of Office area 1 with its centre 4800 mm from the west end. Place an 810 mm door on the south wall of Corridor 2 with its centre 1240 mm from the west end. Place an 810 mm door on the south wall of Office area 4 with its centre 1150 mm from the west end. Place an 810 mm door on the south wall of Stairwell 2 with its centre 1090 mm from the west end. Place an 810 mm door on the north wall of Office area 4 with its centre 1000 mm from the west end. Place an 810 mm door on the west wall of Printing Room 2 with its centre 3145 mm from the south end. Place an 810 mm door on the north wall of Corridor 4 with its centre 800 mm from the west end. Place an 810 mm door on the south wall of Office area 3 with its centre 1000 mm from the west end. Place an 810 mm door on the west wall of Pantry 2 with its centre 700 mm from the south end. Place an 810 mm door on the south wall of Corridor 3 with its centre 800 mm from the west end. Place an 810 mm door on the south wall of Toilet 7 with its centre 620 mm from the west end. Place an 810 mm door on the south wall of Toilet 6 with its centre 640 mm from the west end. Place an 810 mm door on the south wall of Toilet 5 with its centre 640 mm from the west end. Place an 810 mm door on the north wall of Toilet 4 with its centre 620 mm from the west end. Place an 810 mm door on the north wall of Toilet 3 with its centre 640 mm from the west end. Place an 810 mm door on the north wall of Toilet 2 with its centre 640 mm from the west end. Place an 810 mm door on the south wall of Toilet 12 with its centre 620 mm from the west end. Place an 810 mm door on the south wall of Toilet 11 with its centre 640 mm from the west end. Place an 810 mm door on the south wall of Toilet 10 with its centre 640 mm from the west end. Place an 810 mm door on the north wall of Toilet 16 with its centre 620 mm from the west end. Place an 810 mm door on the north wall of Toilet 15 with its centre 640 mm from the west end. Place an 810 mm door on the north wall of Toilet 14 with its centre 640 mm from the west end.",
+  "code": "Module module_1 = new Module(name: \"Block 1\", point: new UV(690, 200), length: 5040, width: 2925);\nModule module_2 = new Module(name: \"Block 2\", point: new UV(22430, 200), length: 5040, width: 2925);\nModule module_3 = new Module(name: \"Block 3\", point: new UV(27470, 600), length: 420, width: 2525);\nModule module_4 = new Module(name: \"Block 4\", point: new UV(290, 3225), length: 3640, width: 3920);\nModule module_5 = new Module(name: \"Block 5\", point: new UV(4050, 3225), length: 1940, width: 3920);\nModule module_6 = new Module(name: \"Block 6\", point: new UV(22190, 3225), length: 1940, width: 3920);\nModule module_7 = new Module(name: \"Block 7\", point: new UV(24250, 3225), length: 3640, width: 3920);\nModule module_8 = new Module(name: \"Block 8\", point: new UV(290, 7800), length: 5800, width: 6880);\nModule module_9 = new Module(name: \"Block 9\", point: new UV(22190, 7800), length: 5700, width: 6880);\nModule module_10 = new Module(name: \"Block 10\", point: new UV(690, 15060), length: 5120, width: 4880);\nModule module_11 = new Module(name: \"Block 11\", point: new UV(6150, 15501.11), length: 15880, width: 4058.22);\nModule module_12 = new Module(name: \"Block 12\", point: new UV(22150, 15300), length: 5740, width: 4320);\nModule module_13 = new Module(name: \"Block 13\", point: new UV(290, 20380), length: 5800, width: 6800);\nModule module_14 = new Module(name: \"Block 14\", point: new UV(22190, 20380), length: 5700, width: 6800);\nModule module_15 = new Module(name: \"Block 15\", point: new UV(290, 27880), length: 3640, width: 3945);\nModule module_16 = new Module(name: \"Block 16\", point: new UV(4050, 27880), length: 1940, width: 3945);\nModule module_17 = new Module(name: \"Block 17\", point: new UV(22190, 27880), length: 1940, width: 3945);\nModule module_18 = new Module(name: \"Block 18\", point: new UV(24250, 27880), length: 3640, width: 3945);\nModule module_19 = new Module(name: \"Block 19\", point: new UV(690, 31925), length: 5040, width: 2875);\nModule module_20 = new Module(name: \"Block 20\", point: new UV(22430, 31925), length: 5040, width: 2875);\nModule module_21 = new Module(name: \"Block 21\", point: new UV(27470, 31925), length: 420, width: 2400);\nUnit unit_1 = new Unit(name: \"Planning Unit 1\", modules: new List<Module> { module_1 });\nUnit unit_2 = new Unit(name: \"Planning Unit 2\", modules: new List<Module> { module_2, module_3 });\nUnit unit_3 = new Unit(name: \"Planning Unit 3\", modules: new List<Module> { module_4 });\nUnit unit_4 = new Unit(name: \"Planning Unit 4\", modules: new List<Module> { module_5 });\nUnit unit_5 = new Unit(name: \"Planning Unit 5\", modules: new List<Module> { module_6 });\nUnit unit_6 = new Unit(name: \"Planning Unit 6\", modules: new List<Module> { module_7 });\nUnit unit_7 = new Unit(name: \"Planning Unit 7\", modules: new List<Module> { module_8 });\nUnit unit_8 = new Unit(name: \"Planning Unit 8\", modules: new List<Module> { module_9 });\nUnit unit_9 = new Unit(name: \"Planning Unit 9\", modules: new List<Module> { module_10 });\nUnit unit_10 = new Unit(name: \"Planning Unit 10\", modules: new List<Module> { module_11 });\nUnit unit_11 = new Unit(name: \"Planning Unit 11\", modules: new List<Module> { module_12 });\nUnit unit_12 = new Unit(name: \"Planning Unit 12\", modules: new List<Module> { module_13 });\nUnit unit_13 = new Unit(name: \"Planning Unit 13\", modules: new List<Module> { module_14 });\nUnit unit_14 = new Unit(name: \"Planning Unit 14\", modules: new List<Module> { module_15 });\nUnit unit_15 = new Unit(name: \"Planning Unit 15\", modules: new List<Module> { module_16 });\nUnit unit_16 = new Unit(name: \"Planning Unit 16\", modules: new List<Module> { module_17 });\nUnit unit_17 = new Unit(name: \"Planning Unit 17\", modules: new List<Module> { module_18 });\nUnit unit_18 = new Unit(name: \"Planning Unit 18\", modules: new List<Module> { module_19 });\nUnit unit_19 = new Unit(name: \"Planning Unit 19\", modules: new List<Module> { module_20, module_21 });\nRoom room_1 = new Room(name: \"Corridor\", unit: unit_15, central_point: new UV(5070, 29852.5), length: 2040, width: 3945);\nRoom room_2 = new Room(name: \"Printing Room\", unit: unit_14, central_point: new UV(2110, 29852.5), length: 3640, width: 3945);\nRoom room_3 = new Room(name: \"Toilet\", unit: unit_18, central_point: new UV(3130, 34242.5), length: 4880, width: 1115);\nRoom room_4 = new Room(name: \"Toilet 2\", unit: unit_18, central_point: new UV(3690, 32732.5), length: 1280, width: 1615);\nRoom room_5 = new Room(name: \"Toilet 3\", unit: unit_18, central_point: new UV(2290, 32732.5), length: 1280, width: 1615);\nRoom room_6 = new Room(name: \"Toilet 4\", unit: unit_18, central_point: new UV(910, 32732.5), length: 1240, width: 1615);\nRoom room_7 = new Room(name: \"Office area 2\", unit: unit_12, central_point: new UV(3190, 23780), length: 5800, width: 6800);\nRoom room_8 = new Room(name: \"Office area 5\", unit: unit_10, central_point: new UV(10110, 17500), length: 7440, width: 5000);\nRoom room_9 = new Room(name: \"Office area 6\", unit: unit_10, central_point: new UV(18070, 17500), length: 7440, width: 5000);\nRoom room_10 = new Room(name: \"Office area 1\", unit: unit_7, central_point: new UV(3190, 11240), length: 5800, width: 6880);\nRoom room_11 = new Room(name: \"Pantry 1\", unit: unit_3, central_point: new UV(2110, 5185), length: 3640, width: 3920);\nRoom room_12 = new Room(name: \"Corridor 2\", unit: unit_4, central_point: new UV(5070, 5185), length: 2040, width: 3920);\nRoom room_13 = new Room(name: \"Toilet 5\", unit: unit_1, central_point: new UV(3690, 2292.5), length: 1280, width: 1665);\nRoom room_14 = new Room(name: \"Toilet 6\", unit: unit_1, central_point: new UV(2290, 2292.5), length: 1280, width: 1665);\nRoom room_15 = new Room(name: \"Toilet 7\", unit: unit_1, central_point: new UV(910, 2292.5), length: 1240, width: 1665);\nRoom room_16 = new Room(name: \"Toilet 8\", unit: unit_1, central_point: new UV(3130, 760), length: 4880, width: 1120);\nRoom room_17 = new Room(name: \"Stairwell\", unit: unit_9, central_point: new UV(3250, 17500), length: 5120, width: 4880);\nRoom room_18 = new Room(name: \"Stairwell 2\", unit: unit_11, central_point: new UV(25020, 17460), length: 5740, width: 4320);\nRoom room_19 = new Room(name: \"Office area 3\", unit: unit_8, central_point: new UV(24990, 11240), length: 5800, width: 6880);\nRoom room_20 = new Room(name: \"Office area 4\", unit: unit_13, central_point: new UV(24990, 23780), length: 5800, width: 6800);\nRoom room_21 = new Room(name: \"Pantry 2\", unit: unit_6, central_point: new UV(26070, 5185), length: 3640, width: 3920);\nRoom room_22 = new Room(name: \"Corridor 3\", unit: unit_5, central_point: new UV(23110, 5185), length: 2040, width: 3920);\nRoom room_23 = new Room(name: \"Toilet 9\", unit: unit_2, central_point: new UV(25070, 760), length: 4800, width: 1120);\nRoom room_24 = new Room(name: \"Toilet 10\", unit: unit_2, central_point: new UV(24490, 2292.5), length: 1280, width: 1665);\nRoom room_25 = new Room(name: \"Toilet 11\", unit: unit_2, central_point: new UV(25890, 2292.5), length: 1280, width: 1665);\nRoom room_26 = new Room(name: \"Toilet 12\", unit: unit_2, central_point: new UV(27270, 2292.5), length: 1240, width: 1665);\nRoom room_27 = new Room(name: \"Printing Room 2\", unit: unit_17, central_point: new UV(26070, 29852.5), length: 3640, width: 3945);\nRoom room_28 = new Room(name: \"Corridor 4\", unit: unit_16, central_point: new UV(23110, 29852.5), length: 2040, width: 3945);\nRoom room_29 = new Room(name: \"Toilet 13\", unit: unit_19, central_point: new UV(25070, 34242.5), length: 4800, width: 1115);\nRoom room_30 = new Room(name: \"Toilet 14\", unit: unit_19, central_point: new UV(24490, 32732.5), length: 1280, width: 1615);\nRoom room_31 = new Room(name: \"Toilet 15\", unit: unit_19, central_point: new UV(25890, 32732.5), length: 1280, width: 1615);\nRoom room_32 = new Room(name: \"Toilet 16\", unit: unit_19, central_point: new UV(27270, 32732.5), length: 1240, width: 1615);\nUtils.CreateDoorOnMidpointForRoom(room: room_17, direction: \"west\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_18, direction: \"east\", alignment: \"south\", offset: 1623.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForModule(module: module_11, direction: \"west\", alignment: \"south\", offset: 1418.89, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_18, direction: \"west\", alignment: \"south\", offset: 1623.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_17, direction: \"north\", alignment: \"west\", offset: 3673.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_17, direction: \"south\", alignment: \"west\", offset: 3673.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_7, direction: \"north\", alignment: \"west\", offset: 4223.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"west\", alignment: \"south\", offset: 2568.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_1, direction: \"north\", alignment: \"west\", offset: 663.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_12, direction: \"west\", alignment: \"south\", offset: 123.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_10, direction: \"south\", alignment: \"west\", offset: 4223.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_12, direction: \"south\", alignment: \"west\", offset: 663.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_20, direction: \"south\", alignment: \"west\", offset: 573.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_18, direction: \"south\", alignment: \"west\", offset: 513.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_20, direction: \"north\", alignment: \"west\", offset: 423.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_27, direction: \"west\", alignment: \"south\", offset: 2568.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_28, direction: \"north\", alignment: \"west\", offset: 223.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_19, direction: \"south\", alignment: \"west\", offset: 423.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_21, direction: \"west\", alignment: \"south\", offset: 123.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorForRoom(room: room_22, direction: \"south\", alignment: \"west\", offset: 223.8, set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_15, direction: \"south\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_14, direction: \"south\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_13, direction: \"south\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_6, direction: \"north\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_5, direction: \"north\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_4, direction: \"north\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_26, direction: \"south\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_25, direction: \"south\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_24, direction: \"south\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_32, direction: \"north\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_31, direction: \"north\", set: \"none\", set_dimension: 0);\nUtils.CreateDoorOnMidpointForRoom(room: room_30, direction: \"north\", set: \"none\", set_dimension: 0);",
+  "coordinate": "MODULE:\n[Block 1|x coordinate=690.0|y coordinate=200.0|length=5040.0|width=2925.0]\n[Block 2|x coordinate=22430.0|y coordinate=200.0|length=5040.0|width=2925.0]\n[Block 3|x coordinate=27470.0|y coordinate=600.0|length=420.0|width=2525.0]\n[Block 4|x coordinate=290.0|y coordinate=3225.0|length=3640.0|width=3920.0]\n[Block 5|x coordinate=4050.0|y coordinate=3225.0|length=1940.0|width=3920.0]\n[Block 6|x coordinate=22190.0|y coordinate=3225.0|length=1940.0|width=3920.0]\n[Block 7|x coordinate=24250.0|y coordinate=3225.0|length=3640.0|width=3920.0]\n[Block 8|x coordinate=290.0|y coordinate=7800.0|length=5800.0|width=6880.0]\n[Block 9|x coordinate=22190.0|y coordinate=7800.0|length=5700.0|width=6880.0]\n[Block 10|x coordinate=690.0|y coordinate=15060.0|length=5120.0|width=4880.0]\n[Block 11|x coordinate=6150.0|y coordinate=15501.11|length=15880.0|width=4058.22]\n[Block 12|x coordinate=22150.0|y coordinate=15300.0|length=5740.0|width=4320.0]\n[Block 13|x coordinate=290.0|y coordinate=20380.0|length=5800.0|width=6800.0]\n[Block 14|x coordinate=22190.0|y coordinate=20380.0|length=5700.0|width=6800.0]\n[Block 15|x coordinate=290.0|y coordinate=27880.0|length=3640.0|width=3945.0]\n[Block 16|x coordinate=4050.0|y coordinate=27880.0|length=1940.0|width=3945.0]\n[Block 17|x coordinate=22190.0|y coordinate=27880.0|length=1940.0|width=3945.0]\n[Block 18|x coordinate=24250.0|y coordinate=27880.0|length=3640.0|width=3945.0]\n[Block 19|x coordinate=690.0|y coordinate=31925.0|length=5040.0|width=2875.0]\n[Block 20|x coordinate=22430.0|y coordinate=31925.0|length=5040.0|width=2875.0]\n[Block 21|x coordinate=27470.0|y coordinate=31925.0|length=420.0|width=2400.0]\nUNIT:\n[Planning Unit 1|x coordinate=690.0|y coordinate=200.0|length=5040.0|width=2925.0]\n[Planning Unit 2|x coordinate=22430.0|y coordinate=200.0|length=5460.0|width=2925.0]\n[Planning Unit 3|x coordinate=290.0|y coordinate=3225.0|length=3640.0|width=3920.0]\n[Planning Unit 4|x coordinate=4050.0|y coordinate=3225.0|length=1940.0|width=3920.0]\n[Planning Unit 5|x coordinate=22190.0|y coordinate=3225.0|length=1940.0|width=3920.0]\n[Planning Unit 6|x coordinate=24250.0|y coordinate=3225.0|length=3640.0|width=3920.0]\n[Planning Unit 7|x coordinate=290.0|y coordinate=7800.0|length=5800.0|width=6880.0]\n[Planning Unit 8|x coordinate=22190.0|y coordinate=7800.0|length=5700.0|width=6880.0]\n[Planning Unit 9|x coordinate=690.0|y coordinate=15060.0|length=5120.0|width=4880.0]\n[Planning Unit 10|x coordinate=6150.0|y coordinate=15501.11|length=15880.0|width=4058.220000000001]\n[Planning Unit 11|x coordinate=22150.0|y coordinate=15300.0|length=5740.0|width=4320.0]\n[Planning Unit 12|x coordinate=290.0|y coordinate=20380.0|length=5800.0|width=6800.0]\n[Planning Unit 13|x coordinate=22190.0|y coordinate=20380.0|length=5700.0|width=6800.0]\n[Planning Unit 14|x coordinate=290.0|y coordinate=27880.0|length=3640.0|width=3945.0]\n[Planning Unit 15|x coordinate=4050.0|y coordinate=27880.0|length=1940.0|width=3945.0]\n[Planning Unit 16|x coordinate=22190.0|y coordinate=27880.0|length=1940.0|width=3945.0]\n[Planning Unit 17|x coordinate=24250.0|y coordinate=27880.0|length=3640.0|width=3945.0]\n[Planning Unit 18|x coordinate=690.0|y coordinate=31925.0|length=5040.0|width=2875.0]\n[Planning Unit 19|x coordinate=22430.0|y coordinate=31925.0|length=5460.0|width=2875.0]\nROOM:\n[Corridor|x coordinate=4050.0|y coordinate=27880.0|length=2040.0|width=3945.0]\n[Printing Room|x coordinate=290.0|y coordinate=27880.0|length=3640.0|width=3945.0]\n[Toilet|x coordinate=690.0|y coordinate=33685.0|length=4880.0|width=1115.0]\n[Toilet 2|x coordinate=3050.0|y coordinate=31925.0|length=1280.0|width=1615.0]\n[Toilet 3|x coordinate=1650.0|y coordinate=31925.0|length=1280.0|width=1615.0]\n[Toilet 4|x coordinate=290.0|y coordinate=31925.0|length=1240.0|width=1615.0]\n[Office area 2|x coordinate=290.0|y coordinate=20380.0|length=5800.0|width=6800.0]\n[Office area 5|x coordinate=6390.0|y coordinate=15000.0|length=7440.0|width=5000.0]\n[Office area 6|x coordinate=14350.0|y coordinate=15000.0|length=7440.0|width=5000.0]\n[Office area 1|x coordinate=290.0|y coordinate=7800.0|length=5800.0|width=6880.0]\n[Pantry 1|x coordinate=290.0|y coordinate=3225.0|length=3640.0|width=3920.0]\n[Corridor 2|x coordinate=4050.0|y coordinate=3225.0|length=2040.0|width=3920.0]\n[Toilet 5|x coordinate=3050.0|y coordinate=1460.0|length=1280.0|width=1665.0]\n[Toilet 6|x coordinate=1650.0|y coordinate=1460.0|length=1280.0|width=1665.0]\n[Toilet 7|x coordinate=290.0|y coordinate=1460.0|length=1240.0|width=1665.0]\n[Toilet 8|x coordinate=690.0|y coordinate=200.0|length=4880.0|width=1120.0]\n[Stairwell|x coordinate=690.0|y coordinate=15060.0|length=5120.0|width=4880.0]\n[Stairwell 2|x coordinate=22150.0|y coordinate=15300.0|length=5740.0|width=4320.0]\n[Office area 3|x coordinate=22090.0|y coordinate=7800.0|length=5800.0|width=6880.0]\n[Office area 4|x coordinate=22090.0|y coordinate=20380.0|length=5800.0|width=6800.0]\n[Pantry 2|x coordinate=24250.0|y coordinate=3225.0|length=3640.0|width=3920.0]\n[Corridor 3|x coordinate=22090.0|y coordinate=3225.0|length=2040.0|width=3920.0]\n[Toilet 9|x coordinate=22670.0|y coordinate=200.0|length=4800.0|width=1120.0]\n[Toilet 10|x coordinate=23850.0|y coordinate=1460.0|length=1280.0|width=1665.0]\n[Toilet 11|x coordinate=25250.0|y coordinate=1460.0|length=1280.0|width=1665.0]\n[Toilet 12|x coordinate=26650.0|y coordinate=1460.0|length=1240.0|width=1665.0]\n[Printing Room 2|x coordinate=24250.0|y coordinate=27880.0|length=3640.0|width=3945.0]\n[Corridor 4|x coordinate=22090.0|y coordinate=27880.0|length=2040.0|width=3945.0]\n[Toilet 13|x coordinate=22670.0|y coordinate=33685.0|length=4800.0|width=1115.0]\n[Toilet 14|x coordinate=23850.0|y coordinate=31925.0|length=1280.0|width=1615.0]\n[Toilet 15|x coordinate=25250.0|y coordinate=31925.0|length=1280.0|width=1615.0]\n[Toilet 16|x coordinate=26650.0|y coordinate=31925.0|length=1240.0|width=1615.0]",
+  "source": {
+    "dataset": "gni",
+    "pdf": "panels/MBL96_floor01.pdf",
+    "source_description": "MBL96, source 2025_BIMfundamentals/model_87.ifc. Level EG, source elevation 0 metres. The corresponding figure-only PDF is MBL96_floor01.pdf. Floor selection: original IFC storey containment, with uncontained elements assigned by nearest base height. The 2D frame rotates source XY by -1.84655e-14 degrees and then subtracts rotated origin (-9.920479, -5.390878) metres. Coordinates and dimensions are in millimetres. Drawing up follows the local Y axis, not surveyed north. Each floor code runs independently at zero-elevation Level 0. There are 21 inferred rectangular block envelopes, 19 planning units and 32 room zones. Room names and regions use source IfcSpace geometry where available, with a contained rectangle used to simplify nonrectangular shapes. Remaining irregular areas and circulation outside the selected rectangles are unassigned. Module and unit groupings are analytical and are not verified prefabricated modules or dwellings. 32 source doors are represented by 32 nearby schematic hosts; 0 unmatched anchors remain recorded as code comments. Source door nominal sizes are retained when supplied by the IFC. Door anchors project onto the schematic host and may shift along it to fit. The code uses published NL2CMBL Module/Unit/Room constructors with Document arguments. Its local door helpers are included. It requires the original library and matching Revit template types. Wall heights are assumed to be 3000 mm. Source wall thicknesses, curved/angled boundaries, glazing, detailed stairs, lifts, structure, terrain and exact door swings are simplified or omitted. 10 represented source products could not be meshed for this building; no geometry was fabricated for them. The PDF is a geometry-derived view with small curved fixtures simplified. Wall openings are applied in the plan plane. The MBL code is a schematic rectangular layout interpretation. It has not been compiled or executed in Revit. Source: GNI BIM Dataset, Wang, Fuchs, Wu, Esser, Wrabel and Borrmann, Technical University of Munich (2026), https://zenodo.org/records/19722012, CC BY 4.0. Changes: geometry floor views and schematic MBL records generated, visible annotations omitted. License: https://creativecommons.org/licenses/by/4.0/."
+  },
+  "extras": {
+    "description_variant": "d1",
+    "omitted": [],
+    "evaluation_eligible": true,
+    "conversion_basis": "Schematic source MBL constructors. Coordinates regenerated by the Text2MBL simulator.",
+    "source_wall_height_mm": 3000,
+    "source_doors": [
+      {
+        "source_label": "Door 1",
+        "source_ifc_guid": "2iJbwt9XjAJ9PqjEQmu6Vj",
+        "host": "Stairwell",
+        "host_variable": "room_17",
+        "side": "west",
+        "source_anchor_mm": [
+          110.0,
+          17500.0
+        ],
+        "source_width_mm": 1800,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 17500.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 2",
+        "source_ifc_guid": "2iJbwt9XjAJ9PqjEQmu6Sa",
+        "host": "Stairwell 2",
+        "host_variable": "room_18",
+        "side": "east",
+        "source_anchor_mm": [
+          28070.0,
+          17500.0
+        ],
+        "source_width_mm": 1800,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 17500.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 3",
+        "source_ifc_guid": "2CWtc7e_v0RufQNO$XO$yi",
+        "host": "Block 11",
+        "host_variable": "module_11",
+        "side": "west",
+        "source_anchor_mm": [
+          6090.0,
+          17500.0
+        ],
+        "source_width_mm": 1800,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 17500.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 4",
+        "source_ifc_guid": "32D$aF20vCavGXQ_uKbek1",
+        "host": "Stairwell 2",
+        "host_variable": "room_18",
+        "side": "west",
+        "source_anchor_mm": [
+          22090.0,
+          17500.0
+        ],
+        "source_width_mm": 1800,
+        "source_height_mm": 2100,
+        "intended_centre_along_wall_mm": 17500.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 5",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbi0",
+        "host": "Stairwell",
+        "host_variable": "room_17",
+        "side": "north",
+        "source_anchor_mm": [
+          4940.0,
+          20000.0
+        ],
+        "source_width_mm": 800,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 4940.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 6",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbln",
+        "host": "Stairwell",
+        "host_variable": "room_17",
+        "side": "south",
+        "source_anchor_mm": [
+          4940.0,
+          15000.0
+        ],
+        "source_width_mm": 800,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 4940.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 7",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbgy",
+        "host": "Office area 2",
+        "host_variable": "room_7",
+        "side": "north",
+        "source_anchor_mm": [
+          5090.0,
+          27500.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 5090.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 8",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbbR",
+        "host": "Corridor",
+        "host_variable": "room_1",
+        "side": "west",
+        "source_anchor_mm": [
+          3990.0,
+          31025.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 31025.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 9",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbdF",
+        "host": "Corridor",
+        "host_variable": "room_1",
+        "side": "north",
+        "source_anchor_mm": [
+          5290.0,
+          31875.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 5290.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 10",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbys",
+        "host": "Corridor 2",
+        "host_variable": "room_12",
+        "side": "west",
+        "source_anchor_mm": [
+          3990.0,
+          3925.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 3925.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 11",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbYO",
+        "host": "Office area 1",
+        "host_variable": "room_10",
+        "side": "south",
+        "source_anchor_mm": [
+          5090.0,
+          7500.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 5090.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 12",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNb$7",
+        "host": "Corridor 2",
+        "host_variable": "room_12",
+        "side": "south",
+        "source_anchor_mm": [
+          5290.0,
+          3175.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 5290.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 13",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbwD",
+        "host": "Office area 4",
+        "host_variable": "room_20",
+        "side": "south",
+        "source_anchor_mm": [
+          23240.0,
+          20000.0
+        ],
+        "source_width_mm": 800,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 23240.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 14",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbwC",
+        "host": "Stairwell 2",
+        "host_variable": "room_18",
+        "side": "south",
+        "source_anchor_mm": [
+          23240.0,
+          15000.0
+        ],
+        "source_width_mm": 800,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 23240.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 15",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbwB",
+        "host": "Office area 4",
+        "host_variable": "room_20",
+        "side": "north",
+        "source_anchor_mm": [
+          23090.0,
+          27500.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 23090.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 16",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbwA",
+        "host": "Printing Room 2",
+        "host_variable": "room_27",
+        "side": "west",
+        "source_anchor_mm": [
+          24190.0,
+          31025.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 31025.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 17",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbw9",
+        "host": "Corridor 4",
+        "host_variable": "room_28",
+        "side": "north",
+        "source_anchor_mm": [
+          22890.0,
+          31875.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 22890.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 18",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbw8",
+        "host": "Office area 3",
+        "host_variable": "room_19",
+        "side": "south",
+        "source_anchor_mm": [
+          23090.0,
+          7500.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 23090.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 19",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbw7",
+        "host": "Pantry 2",
+        "host_variable": "room_21",
+        "side": "west",
+        "source_anchor_mm": [
+          24190.0,
+          3925.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 3925.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 20",
+        "source_ifc_guid": "1vga731oX0c89GNxZvNbw6",
+        "host": "Corridor 3",
+        "host_variable": "room_22",
+        "side": "south",
+        "source_anchor_mm": [
+          22890.0,
+          3175.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 2000,
+        "intended_centre_along_wall_mm": 22890.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 21",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qPqC",
+        "host": "Toilet 7",
+        "host_variable": "room_15",
+        "side": "south",
+        "source_anchor_mm": [
+          910.0,
+          1400.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 910.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 22",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qPsR",
+        "host": "Toilet 6",
+        "host_variable": "room_14",
+        "side": "south",
+        "source_anchor_mm": [
+          2290.0,
+          1400.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 2290.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 23",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qPvh",
+        "host": "Toilet 5",
+        "host_variable": "room_13",
+        "side": "south",
+        "source_anchor_mm": [
+          3690.0,
+          1400.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 3690.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 24",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qOil",
+        "host": "Toilet 4",
+        "host_variable": "room_6",
+        "side": "north",
+        "source_anchor_mm": [
+          910.0,
+          33600.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 910.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 25",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qOik",
+        "host": "Toilet 3",
+        "host_variable": "room_5",
+        "side": "north",
+        "source_anchor_mm": [
+          2290.0,
+          33600.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 2290.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 26",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qOij",
+        "host": "Toilet 2",
+        "host_variable": "room_4",
+        "side": "north",
+        "source_anchor_mm": [
+          3690.0,
+          33600.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 3690.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 27",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qOJS",
+        "host": "Toilet 12",
+        "host_variable": "room_26",
+        "side": "south",
+        "source_anchor_mm": [
+          27270.0,
+          1400.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 27270.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 28",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qOJJ",
+        "host": "Toilet 11",
+        "host_variable": "room_25",
+        "side": "south",
+        "source_anchor_mm": [
+          25890.0,
+          1400.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 25890.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 29",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qOJI",
+        "host": "Toilet 10",
+        "host_variable": "room_24",
+        "side": "south",
+        "source_anchor_mm": [
+          24490.0,
+          1400.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 24490.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 30",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qOLo",
+        "host": "Toilet 16",
+        "host_variable": "room_32",
+        "side": "north",
+        "source_anchor_mm": [
+          27270.0,
+          33600.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 27270.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 31",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qOLn",
+        "host": "Toilet 15",
+        "host_variable": "room_31",
+        "side": "north",
+        "source_anchor_mm": [
+          25890.0,
+          33600.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 25890.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      },
+      {
+        "source_label": "Door 32",
+        "source_ifc_guid": "1Dw0A6XPb25R80WTO_qOLm",
+        "host": "Toilet 14",
+        "host_variable": "room_30",
+        "side": "north",
+        "source_anchor_mm": [
+          24490.0,
+          33600.0
+        ],
+        "source_width_mm": 600,
+        "source_height_mm": 1800,
+        "intended_centre_along_wall_mm": 24490.0,
+        "status": "represented",
+        "text2mbl_width_mm": 810.0
+      }
+    ],
+    "unplaced_source_door_notes": [],
+    "name_changes": [
+      {
+        "variable": "room_4",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 2"
+      },
+      {
+        "variable": "room_5",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 3"
+      },
+      {
+        "variable": "room_6",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 4"
+      },
+      {
+        "variable": "room_12",
+        "source_name": "Corridor",
+        "text2mbl_name": "Corridor 2"
+      },
+      {
+        "variable": "room_13",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 5"
+      },
+      {
+        "variable": "room_14",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 6"
+      },
+      {
+        "variable": "room_15",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 7"
+      },
+      {
+        "variable": "room_16",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 8"
+      },
+      {
+        "variable": "room_18",
+        "source_name": "Stairwell",
+        "text2mbl_name": "Stairwell 2"
+      },
+      {
+        "variable": "room_22",
+        "source_name": "Corridor",
+        "text2mbl_name": "Corridor 3"
+      },
+      {
+        "variable": "room_23",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 9"
+      },
+      {
+        "variable": "room_24",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 10"
+      },
+      {
+        "variable": "room_25",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 11"
+      },
+      {
+        "variable": "room_26",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 12"
+      },
+      {
+        "variable": "room_27",
+        "source_name": "Printing Room",
+        "text2mbl_name": "Printing Room 2"
+      },
+      {
+        "variable": "room_28",
+        "source_name": "Corridor",
+        "text2mbl_name": "Corridor 4"
+      },
+      {
+        "variable": "room_29",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 13"
+      },
+      {
+        "variable": "room_30",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 14"
+      },
+      {
+        "variable": "room_31",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 15"
+      },
+      {
+        "variable": "room_32",
+        "source_name": "Toilet",
+        "text2mbl_name": "Toilet 16"
+      }
+    ],
+    "previous_coordinate_discrepancy": {
+      "UNIT": {
+        "max_listed_difference_mm": 821.78
+      }
+    },
+    "source_unit_coordinates": "[Planning Unit 1|x coordinate=290|y coordinate=200|length=5700|width=2925]\n[Planning Unit 2|x coordinate=22190|y coordinate=200|length=5700|width=2925]\n[Planning Unit 3|x coordinate=290|y coordinate=3225|length=3640|width=4215]\n[Planning Unit 4|x coordinate=4050|y coordinate=3225|length=1940|width=4215]\n[Planning Unit 5|x coordinate=22190|y coordinate=3225|length=1940|width=4215]\n[Planning Unit 6|x coordinate=24250|y coordinate=3225|length=3640|width=4215]\n[Planning Unit 7|x coordinate=290|y coordinate=7560|length=5800|width=7380]\n[Planning Unit 8|x coordinate=22190|y coordinate=7560|length=5700|width=7380]\n[Planning Unit 9|x coordinate=290|y coordinate=15060|length=5740|width=4880]\n[Planning Unit 10|x coordinate=6150|y coordinate=15060|length=15880|width=4880]\n[Planning Unit 11|x coordinate=22150|y coordinate=15060|length=5740|width=4880]\n[Planning Unit 12|x coordinate=290|y coordinate=20060|length=5800|width=7380]\n[Planning Unit 13|x coordinate=22190|y coordinate=20060|length=5700|width=7380]\n[Planning Unit 14|x coordinate=290|y coordinate=27560|length=3640|width=4265]\n[Planning Unit 15|x coordinate=4050|y coordinate=27560|length=1940|width=4265]\n[Planning Unit 16|x coordinate=22190|y coordinate=27560|length=1940|width=4265]\n[Planning Unit 17|x coordinate=24250|y coordinate=27560|length=3640|width=4265]\n[Planning Unit 18|x coordinate=290|y coordinate=31925|length=5700|width=2875]\n[Planning Unit 19|x coordinate=22190|y coordinate=31925|length=5700|width=2875]"
+  }
+}
