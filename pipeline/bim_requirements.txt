@@ -1,0 +1,14 @@
+ifcopenshell==0.9.0.post1
+numpy>=2
+shapely>=2.1
+reportlab>=4
+pypdf>=5
+# Shaw, in addition to the two source checkouts and Cairo described in BIM.md
+CairoSVG
+olefile
+scipy
+ezdxf
+mapbox-earcut
+fonttools
+Pillow
+numba

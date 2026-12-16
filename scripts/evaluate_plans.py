@@ -135,7 +135,7 @@ def box_scores(reference, predicted, threshold):
         for name, *coords in rows:
             group[norm(name)].append(tuple(coords))
     area = sum(row[3] * row[4] for rows in (reference, predicted) for row in rows)
-    intersection = matched_union = 0.0
+    intersection = matched_union = matched_iou_sum = 0.0
     matches = paired = 0
     center_errors = []
     for name in groups[0].keys() & groups[1].keys():
@@ -154,6 +154,7 @@ def box_scores(reference, predicted, threshold):
             used_pred.add(j)
             intersection += overlap
             matched_union += pair_union
+            matched_iou_sum += iou
             paired += 1
             matches += iou >= threshold
             x, y, length, width = ref[i]
@@ -164,6 +165,7 @@ def box_scores(reference, predicted, threshold):
     union = area - intersection
     score.update(iou=fraction(intersection, union), intersection_mm2=intersection, union_mm2=union,
                  matched_iou=fraction(intersection, matched_union), matched_union_mm2=matched_union,
+                 matched_iou_sum=matched_iou_sum,
                  name_matched=paired, mean_center_error_mm=fraction(sum(center_errors), paired),
                  iou_match_threshold=threshold)
     if score["f1"] is not None:

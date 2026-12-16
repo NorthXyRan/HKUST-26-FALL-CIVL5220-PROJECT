@@ -1,0 +1,1087 @@
+[
+  {
+    "index": 0,
+    "source": "2026_BIMprojects/model_0_arc.ifc",
+    "paired": "2026_BIMprojects/model_0_structure.ifc"
+  },
+  {
+    "index": 1,
+    "source": "2026_BIMprojects/model_1_arc.ifc",
+    "paired": "2026_BIMprojects/model_1_structure.ifc"
+  },
+  {
+    "index": 2,
+    "source": "2026_BIMprojects/model_2_arc.ifc",
+    "paired": null
+  },
+  {
+    "index": 3,
+    "source": "2026_BIMprojects/model_3_arc.ifc",
+    "paired": "2026_BIMprojects/model_3_structure.ifc"
+  },
+  {
+    "index": 4,
+    "source": "2026_BIMprojects/model_4_arc.ifc",
+    "paired": "2026_BIMprojects/model_4_structure.ifc"
+  },
+  {
+    "index": 5,
+    "source": "2026_BIMprojects/model_5_arc.ifc",
+    "paired": "2026_BIMprojects/model_5_structure.ifc"
+  },
+  {
+    "index": 6,
+    "source": "2026_BIMprojects/model_6_arc.ifc",
+    "paired": null
+  },
+  {
+    "index": 7,
+    "source": "2026_BIMprojects/model_7_arc.ifc",
+    "paired": "2026_BIMprojects/model_7_structure.ifc"
+  },
+  {
+    "index": 8,
+    "source": "2026_BIMprojects/model_8_arc.ifc",
+    "paired": "2026_BIMprojects/model_8_structure.ifc"
+  },
+  {
+    "index": 9,
+    "source": "2025_BIMfundamentals/model_0.ifc",
+    "paired": null
+  },
+  {
+    "index": 10,
+    "source": "2025_BIMfundamentals/model_1.ifc",
+    "paired": null
+  },
+  {
+    "index": 11,
+    "source": "2025_BIMfundamentals/model_2.ifc",
+    "paired": null
+  },
+  {
+    "index": 12,
+    "source": "2025_BIMfundamentals/model_3.ifc",
+    "paired": null
+  },
+  {
+    "index": 13,
+    "source": "2025_BIMfundamentals/model_4.ifc",
+    "paired": null
+  },
+  {
+    "index": 14,
+    "source": "2025_BIMfundamentals/model_5.ifc",
+    "paired": null
+  },
+  {
+    "index": 15,
+    "source": "2025_BIMfundamentals/model_6.ifc",
+    "paired": null
+  },
+  {
+    "index": 16,
+    "source": "2025_BIMfundamentals/model_7.ifc",
+    "paired": null
+  },
+  {
+    "index": 17,
+    "source": "2025_BIMfundamentals/model_8.ifc",
+    "paired": null
+  },
+  {
+    "index": 18,
+    "source": "2025_BIMfundamentals/model_9.ifc",
+    "paired": null
+  },
+  {
+    "index": 19,
+    "source": "2025_BIMfundamentals/model_10.ifc",
+    "paired": null
+  },
+  {
+    "index": 20,
+    "source": "2025_BIMfundamentals/model_11.ifc",
+    "paired": null
+  },
+  {
+    "index": 21,
+    "source": "2025_BIMfundamentals/model_12.ifc",
+    "paired": null
+  },
+  {
+    "index": 22,
+    "source": "2025_BIMfundamentals/model_13.ifc",
+    "paired": null
+  },
+  {
+    "index": 23,
+    "source": "2025_BIMfundamentals/model_14.ifc",
+    "paired": null
+  },
+  {
+    "index": 24,
+    "source": "2025_BIMfundamentals/model_15.ifc",
+    "paired": null
+  },
+  {
+    "index": 25,
+    "source": "2025_BIMfundamentals/model_16.ifc",
+    "paired": null
+  },
+  {
+    "index": 26,
+    "source": "2025_BIMfundamentals/model_17.ifc",
+    "paired": null
+  },
+  {
+    "index": 27,
+    "source": "2025_BIMfundamentals/model_18.ifc",
+    "paired": null
+  },
+  {
+    "index": 28,
+    "source": "2025_BIMfundamentals/model_19.ifc",
+    "paired": null
+  },
+  {
+    "index": 29,
+    "source": "2025_BIMfundamentals/model_20.ifc",
+    "paired": null
+  },
+  {
+    "index": 30,
+    "source": "2025_BIMfundamentals/model_21.ifc",
+    "paired": null
+  },
+  {
+    "index": 31,
+    "source": "2025_BIMfundamentals/model_22.ifc",
+    "paired": null
+  },
+  {
+    "index": 32,
+    "source": "2025_BIMfundamentals/model_23.ifc",
+    "paired": null
+  },
+  {
+    "index": 33,
+    "source": "2025_BIMfundamentals/model_24.ifc",
+    "paired": null
+  },
+  {
+    "index": 34,
+    "source": "2025_BIMfundamentals/model_25.ifc",
+    "paired": null
+  },
+  {
+    "index": 35,
+    "source": "2025_BIMfundamentals/model_26.ifc",
+    "paired": null
+  },
+  {
+    "index": 36,
+    "source": "2025_BIMfundamentals/model_27.ifc",
+    "paired": null
+  },
+  {
+    "index": 37,
+    "source": "2025_BIMfundamentals/model_28.ifc",
+    "paired": null
+  },
+  {
+    "index": 38,
+    "source": "2025_BIMfundamentals/model_29.ifc",
+    "paired": null
+  },
+  {
+    "index": 39,
+    "source": "2025_BIMfundamentals/model_30.ifc",
+    "paired": null
+  },
+  {
+    "index": 40,
+    "source": "2025_BIMfundamentals/model_31.ifc",
+    "paired": null
+  },
+  {
+    "index": 41,
+    "source": "2025_BIMfundamentals/model_32.ifc",
+    "paired": null
+  },
+  {
+    "index": 42,
+    "source": "2025_BIMfundamentals/model_33.ifc",
+    "paired": null
+  },
+  {
+    "index": 43,
+    "source": "2025_BIMfundamentals/model_34.ifc",
+    "paired": null
+  },
+  {
+    "index": 44,
+    "source": "2025_BIMfundamentals/model_35.ifc",
+    "paired": null
+  },
+  {
+    "index": 45,
+    "source": "2025_BIMfundamentals/model_36.ifc",
+    "paired": null
+  },
+  {
+    "index": 46,
+    "source": "2025_BIMfundamentals/model_37.ifc",
+    "paired": null
+  },
+  {
+    "index": 47,
+    "source": "2025_BIMfundamentals/model_38.ifc",
+    "paired": null
+  },
+  {
+    "index": 48,
+    "source": "2025_BIMfundamentals/model_39.ifc",
+    "paired": null
+  },
+  {
+    "index": 49,
+    "source": "2025_BIMfundamentals/model_40.ifc",
+    "paired": null
+  },
+  {
+    "index": 50,
+    "source": "2025_BIMfundamentals/model_41.ifc",
+    "paired": null
+  },
+  {
+    "index": 51,
+    "source": "2025_BIMfundamentals/model_42.ifc",
+    "paired": null
+  },
+  {
+    "index": 52,
+    "source": "2025_BIMfundamentals/model_43.ifc",
+    "paired": null
+  },
+  {
+    "index": 53,
+    "source": "2025_BIMfundamentals/model_44.ifc",
+    "paired": null
+  },
+  {
+    "index": 54,
+    "source": "2025_BIMfundamentals/model_45.ifc",
+    "paired": null
+  },
+  {
+    "index": 55,
+    "source": "2025_BIMfundamentals/model_46.ifc",
+    "paired": null
+  },
+  {
+    "index": 56,
+    "source": "2025_BIMfundamentals/model_47.ifc",
+    "paired": null
+  },
+  {
+    "index": 57,
+    "source": "2025_BIMfundamentals/model_48.ifc",
+    "paired": null
+  },
+  {
+    "index": 58,
+    "source": "2025_BIMfundamentals/model_49.ifc",
+    "paired": null
+  },
+  {
+    "index": 59,
+    "source": "2025_BIMfundamentals/model_50.ifc",
+    "paired": null
+  },
+  {
+    "index": 60,
+    "source": "2025_BIMfundamentals/model_51.ifc",
+    "paired": null
+  },
+  {
+    "index": 61,
+    "source": "2025_BIMfundamentals/model_52.ifc",
+    "paired": null
+  },
+  {
+    "index": 62,
+    "source": "2025_BIMfundamentals/model_53.ifc",
+    "paired": null
+  },
+  {
+    "index": 63,
+    "source": "2025_BIMfundamentals/model_54.ifc",
+    "paired": null
+  },
+  {
+    "index": 64,
+    "source": "2025_BIMfundamentals/model_55.ifc",
+    "paired": null
+  },
+  {
+    "index": 65,
+    "source": "2025_BIMfundamentals/model_56.ifc",
+    "paired": null
+  },
+  {
+    "index": 66,
+    "source": "2025_BIMfundamentals/model_57.ifc",
+    "paired": null
+  },
+  {
+    "index": 67,
+    "source": "2025_BIMfundamentals/model_58.ifc",
+    "paired": null
+  },
+  {
+    "index": 68,
+    "source": "2025_BIMfundamentals/model_59.ifc",
+    "paired": null
+  },
+  {
+    "index": 69,
+    "source": "2025_BIMfundamentals/model_60.ifc",
+    "paired": null
+  },
+  {
+    "index": 70,
+    "source": "2025_BIMfundamentals/model_61.ifc",
+    "paired": null
+  },
+  {
+    "index": 71,
+    "source": "2025_BIMfundamentals/model_62.ifc",
+    "paired": null
+  },
+  {
+    "index": 72,
+    "source": "2025_BIMfundamentals/model_63.ifc",
+    "paired": null
+  },
+  {
+    "index": 73,
+    "source": "2025_BIMfundamentals/model_64.ifc",
+    "paired": null
+  },
+  {
+    "index": 74,
+    "source": "2025_BIMfundamentals/model_65.ifc",
+    "paired": null
+  },
+  {
+    "index": 75,
+    "source": "2025_BIMfundamentals/model_66.ifc",
+    "paired": null
+  },
+  {
+    "index": 76,
+    "source": "2025_BIMfundamentals/model_67.ifc",
+    "paired": null
+  },
+  {
+    "index": 77,
+    "source": "2025_BIMfundamentals/model_68.ifc",
+    "paired": null
+  },
+  {
+    "index": 78,
+    "source": "2025_BIMfundamentals/model_69.ifc",
+    "paired": null
+  },
+  {
+    "index": 79,
+    "source": "2025_BIMfundamentals/model_70.ifc",
+    "paired": null
+  },
+  {
+    "index": 80,
+    "source": "2025_BIMfundamentals/model_71.ifc",
+    "paired": null
+  },
+  {
+    "index": 81,
+    "source": "2025_BIMfundamentals/model_72.ifc",
+    "paired": null
+  },
+  {
+    "index": 82,
+    "source": "2025_BIMfundamentals/model_73.ifc",
+    "paired": null
+  },
+  {
+    "index": 83,
+    "source": "2025_BIMfundamentals/model_74.ifc",
+    "paired": null
+  },
+  {
+    "index": 84,
+    "source": "2025_BIMfundamentals/model_75.ifc",
+    "paired": null
+  },
+  {
+    "index": 85,
+    "source": "2025_BIMfundamentals/model_76.ifc",
+    "paired": null
+  },
+  {
+    "index": 86,
+    "source": "2025_BIMfundamentals/model_77.ifc",
+    "paired": null
+  },
+  {
+    "index": 87,
+    "source": "2025_BIMfundamentals/model_78.ifc",
+    "paired": null
+  },
+  {
+    "index": 88,
+    "source": "2025_BIMfundamentals/model_79.ifc",
+    "paired": null
+  },
+  {
+    "index": 89,
+    "source": "2025_BIMfundamentals/model_80.ifc",
+    "paired": null
+  },
+  {
+    "index": 90,
+    "source": "2025_BIMfundamentals/model_81.ifc",
+    "paired": null
+  },
+  {
+    "index": 91,
+    "source": "2025_BIMfundamentals/model_82.ifc",
+    "paired": null
+  },
+  {
+    "index": 92,
+    "source": "2025_BIMfundamentals/model_83.ifc",
+    "paired": null
+  },
+  {
+    "index": 93,
+    "source": "2025_BIMfundamentals/model_84.ifc",
+    "paired": null
+  },
+  {
+    "index": 94,
+    "source": "2025_BIMfundamentals/model_85.ifc",
+    "paired": null
+  },
+  {
+    "index": 95,
+    "source": "2025_BIMfundamentals/model_86.ifc",
+    "paired": null
+  },
+  {
+    "index": 96,
+    "source": "2025_BIMfundamentals/model_87.ifc",
+    "paired": null
+  },
+  {
+    "index": 97,
+    "source": "2025_BIMfundamentals/model_88.ifc",
+    "paired": null
+  },
+  {
+    "index": 98,
+    "source": "2025_BIMfundamentals/model_89.ifc",
+    "paired": null
+  },
+  {
+    "index": 99,
+    "source": "2025_BIMfundamentals/model_90.ifc",
+    "paired": null
+  },
+  {
+    "index": 100,
+    "source": "2025_BIMfundamentals/model_91.ifc",
+    "paired": null
+  },
+  {
+    "index": 101,
+    "source": "2025_BIMfundamentals/model_92.ifc",
+    "paired": null
+  },
+  {
+    "index": 102,
+    "source": "2025_BIMfundamentals/model_93.ifc",
+    "paired": null
+  },
+  {
+    "index": 103,
+    "source": "2025_BIMfundamentals/model_94.ifc",
+    "paired": null
+  },
+  {
+    "index": 104,
+    "source": "2025_BIMfundamentals/model_95.ifc",
+    "paired": null
+  },
+  {
+    "index": 105,
+    "source": "2025_BIMfundamentals/model_96.ifc",
+    "paired": null
+  },
+  {
+    "index": 106,
+    "source": "2025_BIMfundamentals/model_97.ifc",
+    "paired": null
+  },
+  {
+    "index": 107,
+    "source": "2025_BIMfundamentals/model_98.ifc",
+    "paired": null
+  },
+  {
+    "index": 108,
+    "source": "2025_BIMfundamentals/model_99.ifc",
+    "paired": null
+  },
+  {
+    "index": 109,
+    "source": "2025_BIMfundamentals/model_100.ifc",
+    "paired": null
+  },
+  {
+    "index": 110,
+    "source": "2025_BIMfundamentals/model_101.ifc",
+    "paired": null
+  },
+  {
+    "index": 111,
+    "source": "2025_BIMfundamentals/model_102.ifc",
+    "paired": null
+  },
+  {
+    "index": 112,
+    "source": "2025_BIMfundamentals/model_103.ifc",
+    "paired": null
+  },
+  {
+    "index": 113,
+    "source": "2025_BIMfundamentals/model_104.ifc",
+    "paired": null
+  },
+  {
+    "index": 114,
+    "source": "2025_BIMfundamentals/model_105.ifc",
+    "paired": null
+  },
+  {
+    "index": 115,
+    "source": "2025_BIMfundamentals/model_106.ifc",
+    "paired": null
+  },
+  {
+    "index": 116,
+    "source": "2025_BIMfundamentals/model_107.ifc",
+    "paired": null
+  },
+  {
+    "index": 117,
+    "source": "2025_BIMfundamentals/model_108.ifc",
+    "paired": null
+  },
+  {
+    "index": 118,
+    "source": "2025_BIMfundamentals/model_109.ifc",
+    "paired": null
+  },
+  {
+    "index": 119,
+    "source": "2025_BIMfundamentals/model_110.ifc",
+    "paired": null
+  },
+  {
+    "index": 120,
+    "source": "2025_BIMfundamentals/model_111.ifc",
+    "paired": null
+  },
+  {
+    "index": 121,
+    "source": "2025_BIMfundamentals/model_112.ifc",
+    "paired": null
+  },
+  {
+    "index": 122,
+    "source": "2025_BIMfundamentals/model_113.ifc",
+    "paired": null
+  },
+  {
+    "index": 123,
+    "source": "2025_BIMfundamentals/model_114.ifc",
+    "paired": null
+  },
+  {
+    "index": 124,
+    "source": "2025_BIMfundamentals/model_115.ifc",
+    "paired": null
+  },
+  {
+    "index": 125,
+    "source": "2025_BIMfundamentals/model_116.ifc",
+    "paired": null
+  },
+  {
+    "index": 126,
+    "source": "2025_BIMfundamentals/model_117.ifc",
+    "paired": null
+  },
+  {
+    "index": 127,
+    "source": "2025_BIMfundamentals/model_118.ifc",
+    "paired": null
+  },
+  {
+    "index": 128,
+    "source": "2025_BIMfundamentals/model_119.ifc",
+    "paired": null
+  },
+  {
+    "index": 129,
+    "source": "2025_BIMfundamentals/model_120.ifc",
+    "paired": null
+  },
+  {
+    "index": 130,
+    "source": "2025_BIMfundamentals/model_121.ifc",
+    "paired": null
+  },
+  {
+    "index": 131,
+    "source": "2025_BIMfundamentals/model_122.ifc",
+    "paired": null
+  },
+  {
+    "index": 132,
+    "source": "2025_BIMfundamentals/model_123.ifc",
+    "paired": null
+  },
+  {
+    "index": 133,
+    "source": "2025_BIMfundamentals/model_124.ifc",
+    "paired": null
+  },
+  {
+    "index": 134,
+    "source": "2025_BIMfundamentals/model_125.ifc",
+    "paired": null
+  },
+  {
+    "index": 135,
+    "source": "2025_BIMfundamentals/model_126.ifc",
+    "paired": null
+  },
+  {
+    "index": 136,
+    "source": "2025_BIMfundamentals/model_127.ifc",
+    "paired": null
+  },
+  {
+    "index": 137,
+    "source": "2025_BIMfundamentals/model_128.ifc",
+    "paired": null
+  },
+  {
+    "index": 138,
+    "source": "2025_BIMfundamentals/model_129.ifc",
+    "paired": null
+  },
+  {
+    "index": 139,
+    "source": "2025_BIMfundamentals/model_130.ifc",
+    "paired": null
+  },
+  {
+    "index": 140,
+    "source": "2025_BIMfundamentals/model_131.ifc",
+    "paired": null
+  },
+  {
+    "index": 141,
+    "source": "2025_BIMfundamentals/model_132.ifc",
+    "paired": null
+  },
+  {
+    "index": 142,
+    "source": "2025_BIMfundamentals/model_133.ifc",
+    "paired": null
+  },
+  {
+    "index": 143,
+    "source": "2025_BIMfundamentals/model_134.ifc",
+    "paired": null
+  },
+  {
+    "index": 144,
+    "source": "2025_BIMfundamentals/model_135.ifc",
+    "paired": null
+  },
+  {
+    "index": 145,
+    "source": "2025_BIMfundamentals/model_136.ifc",
+    "paired": null
+  },
+  {
+    "index": 146,
+    "source": "2025_BIMfundamentals/model_137.ifc",
+    "paired": null
+  },
+  {
+    "index": 147,
+    "source": "2025_BIMfundamentals/model_138.ifc",
+    "paired": null
+  },
+  {
+    "index": 148,
+    "source": "2025_BIMfundamentals/model_139.ifc",
+    "paired": null
+  },
+  {
+    "index": 149,
+    "source": "2025_BIMfundamentals/model_140.ifc",
+    "paired": null
+  },
+  {
+    "index": 150,
+    "source": "2025_BIMfundamentals/model_141.ifc",
+    "paired": null
+  },
+  {
+    "index": 151,
+    "source": "2025_BIMfundamentals/model_142.ifc",
+    "paired": null
+  },
+  {
+    "index": 152,
+    "source": "2025_BIMfundamentals/model_143.ifc",
+    "paired": null
+  },
+  {
+    "index": 153,
+    "source": "2025_BIMfundamentals/model_144.ifc",
+    "paired": null
+  },
+  {
+    "index": 154,
+    "source": "2025_BIMfundamentals/model_145.ifc",
+    "paired": null
+  },
+  {
+    "index": 155,
+    "source": "2025_BIMfundamentals/model_146.ifc",
+    "paired": null
+  },
+  {
+    "index": 156,
+    "source": "2025_BIMfundamentals/model_147.ifc",
+    "paired": null
+  },
+  {
+    "index": 157,
+    "source": "2025_BIMfundamentals/model_148.ifc",
+    "paired": null
+  },
+  {
+    "index": 158,
+    "source": "2025_BIMfundamentals/model_149.ifc",
+    "paired": null
+  },
+  {
+    "index": 159,
+    "source": "2025_BIMfundamentals/model_150.ifc",
+    "paired": null
+  },
+  {
+    "index": 160,
+    "source": "2025_BIMfundamentals/model_151.ifc",
+    "paired": null
+  },
+  {
+    "index": 161,
+    "source": "2025_BIMfundamentals/model_152.ifc",
+    "paired": null
+  },
+  {
+    "index": 162,
+    "source": "2025_BIMfundamentals/model_153.ifc",
+    "paired": null
+  },
+  {
+    "index": 163,
+    "source": "2025_BIMfundamentals/model_154.ifc",
+    "paired": null
+  },
+  {
+    "index": 164,
+    "source": "2025_BIMfundamentals/model_155.ifc",
+    "paired": null
+  },
+  {
+    "index": 165,
+    "source": "2025_BIMfundamentals/model_156.ifc",
+    "paired": null
+  },
+  {
+    "index": 166,
+    "source": "2025_BIMfundamentals/model_157.ifc",
+    "paired": null
+  },
+  {
+    "index": 167,
+    "source": "2025_BIMfundamentals/model_158.ifc",
+    "paired": null
+  },
+  {
+    "index": 168,
+    "source": "2025_BIMfundamentals/model_159.ifc",
+    "paired": null
+  },
+  {
+    "index": 169,
+    "source": "2025_BIMfundamentals/model_160.ifc",
+    "paired": null
+  },
+  {
+    "index": 170,
+    "source": "2025_BIMfundamentals/model_161.ifc",
+    "paired": null
+  },
+  {
+    "index": 171,
+    "source": "2025_BIMfundamentals/model_162.ifc",
+    "paired": null
+  },
+  {
+    "index": 172,
+    "source": "2025_BIMfundamentals/model_163.ifc",
+    "paired": null
+  },
+  {
+    "index": 173,
+    "source": "2025_BIMfundamentals/model_164.ifc",
+    "paired": null
+  },
+  {
+    "index": 174,
+    "source": "2025_BIMfundamentals/model_165.ifc",
+    "paired": null
+  },
+  {
+    "index": 175,
+    "source": "2025_BIMfundamentals/model_166.ifc",
+    "paired": null
+  },
+  {
+    "index": 176,
+    "source": "2025_BIMfundamentals/model_167.ifc",
+    "paired": null
+  },
+  {
+    "index": 177,
+    "source": "2025_BIMfundamentals/model_168.ifc",
+    "paired": null
+  },
+  {
+    "index": 178,
+    "source": "2025_BIMfundamentals/model_169.ifc",
+    "paired": null
+  },
+  {
+    "index": 179,
+    "source": "2025_BIMfundamentals/model_170.ifc",
+    "paired": null
+  },
+  {
+    "index": 180,
+    "source": "2025_BIMfundamentals/model_171.ifc",
+    "paired": null
+  },
+  {
+    "index": 181,
+    "source": "2025_BIMfundamentals/model_172.ifc",
+    "paired": null
+  },
+  {
+    "index": 182,
+    "source": "2025_BIMfundamentals/model_173.ifc",
+    "paired": null
+  },
+  {
+    "index": 183,
+    "source": "2025_BIMfundamentals/model_174.ifc",
+    "paired": null
+  },
+  {
+    "index": 184,
+    "source": "2025_BIMfundamentals/model_175.ifc",
+    "paired": null
+  },
+  {
+    "index": 185,
+    "source": "2025_BIMfundamentals/model_176.ifc",
+    "paired": null
+  },
+  {
+    "index": 186,
+    "source": "2025_BIMfundamentals/model_177.ifc",
+    "paired": null
+  },
+  {
+    "index": 187,
+    "source": "2025_BIMfundamentals/model_178.ifc",
+    "paired": null
+  },
+  {
+    "index": 188,
+    "source": "2025_BIMfundamentals/model_179.ifc",
+    "paired": null
+  },
+  {
+    "index": 189,
+    "source": "2025_BIMfundamentals/model_180.ifc",
+    "paired": null
+  },
+  {
+    "index": 190,
+    "source": "2025_BIMfundamentals/model_181.ifc",
+    "paired": null
+  },
+  {
+    "index": 191,
+    "source": "2025_BIMfundamentals/model_182.ifc",
+    "paired": null
+  },
+  {
+    "index": 192,
+    "source": "2025_BIMfundamentals/model_183.ifc",
+    "paired": null
+  },
+  {
+    "index": 193,
+    "source": "2025_BIMfundamentals/model_184.ifc",
+    "paired": null
+  },
+  {
+    "index": 194,
+    "source": "2025_BIMfundamentals/model_185.ifc",
+    "paired": null
+  },
+  {
+    "index": 195,
+    "source": "2025_BIMfundamentals/model_186.ifc",
+    "paired": null
+  },
+  {
+    "index": 196,
+    "source": "2025_BIMfundamentals/model_187.ifc",
+    "paired": null
+  },
+  {
+    "index": 197,
+    "source": "2025_BIMfundamentals/model_188.ifc",
+    "paired": null
+  },
+  {
+    "index": 198,
+    "source": "2025_BIMfundamentals/model_189.ifc",
+    "paired": null
+  },
+  {
+    "index": 199,
+    "source": "2025_BIMfundamentals/model_190.ifc",
+    "paired": null
+  },
+  {
+    "index": 200,
+    "source": "2025_BIMfundamentals/model_191.ifc",
+    "paired": null
+  },
+  {
+    "index": 201,
+    "source": "2025_BIMfundamentals/model_192.ifc",
+    "paired": null
+  },
+  {
+    "index": 202,
+    "source": "2025_BIMfundamentals/model_193.ifc",
+    "paired": null
+  },
+  {
+    "index": 203,
+    "source": "2025_BIMfundamentals/model_194.ifc",
+    "paired": null
+  },
+  {
+    "index": 204,
+    "source": "2025_BIMfundamentals/model_195.ifc",
+    "paired": null
+  },
+  {
+    "index": 205,
+    "source": "2025_BIMfundamentals/model_196.ifc",
+    "paired": null
+  },
+  {
+    "index": 206,
+    "source": "2025_BIMfundamentals/model_197.ifc",
+    "paired": null
+  },
+  {
+    "index": 207,
+    "source": "2025_BIMfundamentals/model_198.ifc",
+    "paired": null
+  },
+  {
+    "index": 208,
+    "source": "2025_BIMfundamentals/model_199.ifc",
+    "paired": null
+  },
+  {
+    "index": 209,
+    "source": "2025_BIMfundamentals/model_200.ifc",
+    "paired": null
+  },
+  {
+    "index": 210,
+    "source": "2025_BIMfundamentals/model_201.ifc",
+    "paired": null
+  },
+  {
+    "index": 211,
+    "source": "2025_BIMfundamentals/model_202.ifc",
+    "paired": null
+  },
+  {
+    "index": 212,
+    "source": "2025_BIMfundamentals/model_203.ifc",
+    "paired": null
+  },
+  {
+    "index": 213,
+    "source": "2025_BIMfundamentals/model_204.ifc",
+    "paired": null
+  },
+  {
+    "index": 214,
+    "source": "2025_BIMfundamentals/model_205.ifc",
+    "paired": null
+  },
+  {
+    "index": 215,
+    "source": "2025_BIMfundamentals/model_206.ifc",
+    "paired": null
+  },
+  {
+    "index": 216,
+    "source": "2025_BIMfundamentals/model_207.ifc",
+    "paired": null
+  }
+]
