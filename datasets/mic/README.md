@@ -1,10 +1,18 @@
 # Our MiC drawings (Proposal Part 1)
 
+## Source
+
+The Hong Kong Buildings Department publishes the general layout drawings in its [List of Steel MiC Systems](https://www.bd.gov.hk/en/resources/codes-and-references/modular-integrated-construction/mic_steelList.html) and [List of Concrete MiC Systems](https://www.bd.gov.hk/en/resources/codes-and-references/modular-integrated-construction/mic_concreteList.html). The [96 source PDFs](raw_pdfs/) comprise 55 steel and 41 concrete drawings collected with [get_mic.py](../../pipeline/get_mic.py). No Revit models accompanied these drawings.
+
+We reviewed 28 pages from seven PDFs and annotated 45 residential plans. After accounting for repeated and rotated plans, 39 distinct layouts remained.
+
+## Project data
+
 The completed handoff is **`extracted/unseen.json`: 78 records, representing 39 deduplicated layout programs**.
 Each layout has a detailed d1 and deliberately incomplete d2, sharing the same Text2MBL code and simulated
 coordinates. It is the new-project evaluation set; keep these MIC groups separate from training.
 
-The user authorized estimates on 2026-11-18 after the initial strict transcription. Printed/derived module
+We added estimates after the initial transcription on 18 November 2026. Printed/derived module
 values, seven dimensioned bathroom rectangles and two dimensioned entrance openings are preserved.
 Unmeasured room envelopes, module depths and opening geometry are labelled estimates, with source evidence
 and the original incomplete transcription retained. These are schematic layout targets, without a measured

@@ -12,9 +12,11 @@ Omit `--model 18` to process all 217 GNI groups. Choose a new path for each run.
 
 ## Inputs
 
+See [Dataset sources](../README.md#dataset-sources) for all four datasets. Hong Kong MiC consists of [PDF drawings](../datasets/mic/raw_pdfs/) and skips the model export step.
+
 * GNI has 224 IFC files under `datasets/gni/raw`. The 217 primary models drive the drawings. The seven companion structural files are retained for reference. `gni_models.json` preserves the mapping to MBL numbers. The exporter projects geometry onto storeys, cuts openings and skips empty levels. The expected set has 1,228 views. Source: [Wang et al., GNI BIM Dataset](https://zenodo.org/records/19722012), CC BY 4.0.
 * Mendeley has three IFC files under `datasets/mendeley/raw`. MBL0, MBL1 and MBL2 produce 1, 13 and 3 plans respectively. Matching architectural and structural storeys are grouped. Roof views are excluded. Source: [Zhengtao Wang, Mendeley Data, version 1](https://data.mendeley.com/datasets/fm9myphk9g/1), CC BY 4.0.
-* Shaw has six supplied RVT files and one coordination NWD under `datasets/shaw/raw`. Only HKUST-SHAW-BKC-AR.rvt supplies the four architectural GBP sheets. The renderer reads the saved drawing data locally. Grid text comes from the source specific mapping in shaw_grids.json. Rendering may differ from Autodesk Revit. Keep these files local.
+* Shaw has six supplied RVT files and one coordination NWD under `datasets/shaw/raw`. Only HKUST-SHAW-BKC-AR.rvt supplies the four architectural GBP sheets. The renderer reads the saved drawing data locally. Grid text comes from the source specific mapping in shaw_grids.json. Rendering may differ from Autodesk Revit. The [Shaw README](../datasets/shaw/) identifies the provided files and their roles.
 
 Each dataset includes a bim_sha256.json inventory. The plan_names.json list preserves the expected project filenames. No MBL or JSON annotations are needed to draw geometry.
 

@@ -1,5 +1,13 @@
 # GNI BIM Dataset
 
+## Source
+
+Zijian Wang, Stefan Fuchs, Jiabin Wu, Sebastian Esser, Tamira Wrabel and André Borrmann (2026). [GNI BIM Dataset](https://doi.org/10.5281/zenodo.19722012), version 1.0.0. Georg Nemetschek Institute, Technical University of Munich. Zenodo. Licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The [source archives](raw/) contain 224 IFC files. We projected 217 primary models into 1,228 floor plans. Seven companion structural files are retained for reference. The [model index](../../pipeline/gni_models.json) maps each group to its source files.
+
+## Project data
+
 This dataset contains 1,228 PDF–JSON pairs across 217 source model groups. The `panels/` folder holds the generated floor-plan PDFs. Each PDF has one same-named Text2MBL JSON in `extracted/by_pdf/`.
 
 Each JSON contains a single Text2MBL record. The source layout uses schematic module and room rectangles in millimetres. Unit envelopes come from the simulator's module grouping. When a previously listed unit envelope differs, the original coordinates are retained in `extras.source_unit_coordinates`. Text2MBL represents eligible doors at a fixed width of 810 mm. Door source dimensions and the status of doors that do not fit are recorded in `extras.source_doors`.
@@ -23,8 +31,6 @@ Run the repository's offline evaluator with:
 ```sh
 python3 -m framework.eval --data datasets/gni/extracted --split unseen --method one_shot --coder oracle:0 --planner gold
 ```
-
-The original IFC geometry was projected into floor views and interpreted as schematic MBL. Source attribution: Wang, Fuchs, Wu, Esser, Wrabel and Borrmann (2026), Technical University of Munich. [GNI BIM Dataset](https://zenodo.org/records/19722012). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Restore the models
 

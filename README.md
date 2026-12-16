@@ -21,6 +21,15 @@ Our system turns a written housing brief into a modular building layout (MBL) pr
 | [`revit/`](revit/) | The original Text2MBL C# library, for reference |
 | [`tests/`](tests/), [`docs/`](docs/) | Tests and data format notes |
 
+## Dataset sources
+
+| Dataset | Original source | Files used in this project |
+|---|---|---|
+| [Hong Kong MiC](datasets/mic/) | Hong Kong Buildings Department lists of [steel](https://www.bd.gov.hk/en/resources/codes-and-references/modular-integrated-construction/mic_steelList.html) and [concrete](https://www.bd.gov.hk/en/resources/codes-and-references/modular-integrated-construction/mic_concreteList.html) MiC systems | 96 general layout PDFs. No Revit models were supplied. |
+| [GNI](datasets/gni/) | Wang et al. (2026), [GNI BIM Dataset](https://doi.org/10.5281/zenodo.19722012), Zenodo, version 1.0.0 | 224 IFC files across 217 model groups |
+| [Mendeley](datasets/mendeley/) | Zhengtao Wang (2025), [BIM Spatial Models for Construction Dependency Inference and Scheduling Optimization](https://doi.org/10.17632/fm9myphk9g.1), Mendeley Data, version 1 | Three IFC models covering a meeting room, a residential building and a sample project |
+| [HKUST Shaw Auditorium](datasets/shaw/) | Provided `.rvt` files for HKUST Shaw Auditorium | Six Revit models and one Navisworks coordination file. The architectural model supplied the four floor plans. |
+
 ## Restore the original BIM models
 
 Run `python3 pipeline/restore_bim.py` from the repository root with Python 3.9 or later. Allow 6 GiB of free space after cloning. The script joins split archives and verifies all 234 models using SHA256. Existing files are preserved. To restore just one dataset, append `gni`, `mendeley` or `shaw` to the command. See [BIM export instructions](pipeline/BIM.md) for generating floor plans.
@@ -70,4 +79,4 @@ None of these experiments calls a language model.
 
 ## Data
 
-Text2MBL belongs to its authors. Do not redistribute it. Sources and licenses for the other datasets are listed in their README files.
+Text2MBL belongs to its authors. Do not redistribute it. See [Dataset sources](#dataset-sources) and each dataset README for attribution and available license information.

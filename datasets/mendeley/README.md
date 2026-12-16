@@ -1,5 +1,13 @@
 # Mendeley BIM Spatial Models
 
+## Source
+
+Zhengtao Wang (2025). [BIM Spatial Models for Construction Dependency Inference and Scheduling Optimization](https://doi.org/10.17632/fm9myphk9g.1), version 1. Mendeley Data. Licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The [source archive](raw/) contains three IFC models. We derived one plan from the meeting room, thirteen from the residential building and three from the sample project. We combined architectural and structural levels for the same storey and excluded roof and upper slab views.
+
+## Project data
+
 This dataset contains 17 PDF–JSON pairs across three source model groups. The `panels/` folder holds the generated floor-plan PDFs. Each PDF has one same-named Text2MBL JSON in `extracted/by_pdf/`.
 
 Each JSON contains a single Text2MBL record. The source layout uses schematic module and room rectangles in millimetres. Unit envelopes come from the simulator's module grouping. When a previously listed unit envelope differs, the original coordinates are retained in `extras.source_unit_coordinates`. Text2MBL represents doors at a fixed width of 810 mm. Original door dimensions are recorded in `extras.source_doors`.
@@ -17,10 +25,6 @@ Run the repository's offline evaluator with:
 ```sh
 python3 -m framework.eval --data datasets/mendeley/extracted --split unseen --method one_shot --coder oracle:0 --planner gold
 ```
-
-The original IFC geometry was projected into floor views and interpreted as schematic MBL. Residential architecture and structure levels for the same storey were grouped. The floor set excludes roof and upper slab views.
-
-Source attribution: Zhengtao Wang (2025). [BIM Spatial Models for Construction Dependency Inference and Scheduling Optimization](https://data.mendeley.com/datasets/fm9myphk9g/1), version 1, DOI 10.17632/fm9myphk9g.1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Restore the models
 
