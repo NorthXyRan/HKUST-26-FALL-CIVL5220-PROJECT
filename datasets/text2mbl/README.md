@@ -11,7 +11,7 @@
 - **Record:** `{"id", "description", "code", "coordinate"}`. `coordinate` lists the module, unit and room rectangles
   (x, y = south-west corner, mm).
 
-## Known issues (found 2026-11-11, see docs/PROJECT_LOG.md)
+## Known issues (found 2026-11-11)
 
 | Records | Problem |
 |---|---|

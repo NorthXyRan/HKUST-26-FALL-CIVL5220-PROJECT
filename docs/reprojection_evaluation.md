@@ -140,8 +140,8 @@ at the frozen pilot tolerance are:
 
 These numbers validate the scoring pipeline, **not reconstruction quality**.
 The nominal distances are not identically zero; 25 mm is only a provisional
-tracing tolerance. Full numerical results and source overlays are in
-`docs/results/reprojection_pilot/`.
+tracing tolerance. Run `scripts/evaluate_reprojection.py` to rebuild the
+full numerical results and source overlays in `runs/reprojection_pilot/`.
 
 ## Next data work
 

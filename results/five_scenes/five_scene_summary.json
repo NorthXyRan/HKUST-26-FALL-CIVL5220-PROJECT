@@ -1,0 +1,3924 @@
+{
+  "status": "completed",
+  "method": "Actual triangular mesh cuts and visible surfaces compared to original PDF ink with fixed sheet calibration.",
+  "plan_drawing": "Horizontal cut with visible component surfaces below that plane. Each scene keeps the same cut, camera and tolerance across revisions.",
+  "plan_score": "F1 based on bidirectional pixel matches within 25 mm. Reference ink includes unmatched drawing symbols and fittings. Text and area outside the fixed region are excluded.",
+  "vertical_drawing": "Concrete has north elevation views. Steel has flat sections clipped to the printed line 2 callouts. Physical walls occlude geometry behind the cut.",
+  "review_scope": "Source-used reconstructions with schematic estimates and no independent human review. Full PDF agreement is incomplete.",
+  "tolerance_mm": 25,
+  "source_readings": {
+    "datasets/mic/five_scene_readings/steel_MIC0142025_GL.json": "ece8f18b9c635188d91e58dd457bedbdb3726e2e1d87042536863ab0ba56d406",
+    "datasets/mic/reprojection_pilot/annotations.json": "c3ced1e0ad79bab2d21cd424cd6020802b374254f4f711659bcf9a10f7f056da"
+  },
+  "scenes": [
+    {
+      "id": "concrete0182025_A",
+      "title": "Concrete Type A",
+      "source_pdf": "datasets/mic/raw_pdfs/concrete_MIC0182025_GL.pdf",
+      "source_sha256": "97a131479cbec138a3ed3053d341eeabef800c5300007be6137208270d3dba1f",
+      "page": 1,
+      "width_mm": 2985,
+      "depth_mm": 6000,
+      "height_mm": 3140,
+      "height_status": "printed elevation dimension chain",
+      "module_count": 1,
+      "assumptions": [
+        "Fixture heights, profiles and wall clearances are estimates from a plan-only sheet; no matching manufacturer BIM families or independent 3D GT.",
+        "AC/exhaust equipment, some plumbing accessories, door-swing arcs, dashed window opening symbols and construction joints remain absent.",
+        "The source says DO NOT SCALE; these additions improve schematic completeness, not engineering certification."
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "model": "results/five_scenes/concrete0182025_A/round_1/model.json",
+          "model_sha256": "6234923c73076edfa8a711b591ab49bfe4ab43e623e10e31d1cd3ba9942ba422",
+          "physical_meshes": 40,
+          "changes": [
+            "Build base walls, openings and glazing from the initial PDF reading."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.6227390180878553,
+            "recall": 0.38457488812845486,
+            "f1": 0.4755018008516063,
+            "predicted_pixels": 6192,
+            "reference_pixels": 11397,
+            "tolerance_px": 2.8391959798994977,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                139,
+                922
+              ],
+              "source_origin_pt": [
+                619.5,
+                701.0
+              ],
+              "image_px_per_mm": 0.1135678391959799,
+              "pdf_pt_per_mm": 0.05678391959798995,
+              "dimension_anchors_pt": [
+                [
+                  619.5,
+                  701.0
+                ],
+                [
+                  789.0,
+                  701.0
+                ]
+              ],
+              "printed_width_mm": 2985,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 681,
+                  "printed_mm": 6000,
+                  "traced_mm": 5996.416,
+                  "residual_mm": -3.584
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1290,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_A/round_1/plan/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_A/round_1/plan/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_A/round_1/plan/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_A/round_1/plan/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_A/round_1/plan/valid_region.png"
+          },
+          "plan_f1": 0.4755018008516063,
+          "elevation": {
+            "type": "elevation",
+            "precision": 1.0,
+            "recall": 0.5226352594773648,
+            "f1": 0.686487793086778,
+            "predicted_pixels": 6416,
+            "reference_pixels": 10868,
+            "tolerance_px": 2.8391959798994977,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                149,
+                509
+              ],
+              "source_origin_pt": [
+                619.5,
+                1214.5
+              ],
+              "image_px_per_mm": 0.1135678391959799,
+              "pdf_pt_per_mm": 0.05678391959798995,
+              "dimension_anchors_pt": [
+                [
+                  619.5,
+                  1214.5
+                ],
+                [
+                  789.0,
+                  1214.5
+                ]
+              ],
+              "printed_width_mm": 2985,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 356,
+                  "printed_mm": 3140,
+                  "traced_mm": 3134.69,
+                  "residual_mm": -5.31
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                2985,
+                6000,
+                0
+              ],
+              "u": [
+                -1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_A/round_1/elevation/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_A/round_1/elevation/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_A/round_1/elevation/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_A/round_1/elevation/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_A/round_1/elevation/valid_region.png"
+          },
+          "elevation_f1": 0.686487793086778
+        },
+        {
+          "round": 2,
+          "model": "results/five_scenes/concrete0182025_A/round_2/model.json",
+          "model_sha256": "f79552e5bb07734857658b7968b2de78aab53d020d87bbfab9f04eb7ddb2eb56",
+          "physical_meshes": 40,
+          "changes": [
+            "Use different exterior wall thicknesses by side",
+            "Separate wet-area partition from the open washbasin vestibule",
+            "Open the entry leaf inward; approximate the wet-area folding leaves"
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.8425405742821473,
+            "recall": 0.6319206808809336,
+            "f1": 0.7221875942902275,
+            "predicted_pixels": 6408,
+            "reference_pixels": 11397,
+            "tolerance_px": 2.8391959798994977,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                139,
+                922
+              ],
+              "source_origin_pt": [
+                619.5,
+                701.0
+              ],
+              "image_px_per_mm": 0.1135678391959799,
+              "pdf_pt_per_mm": 0.05678391959798995,
+              "dimension_anchors_pt": [
+                [
+                  619.5,
+                  701.0
+                ],
+                [
+                  789.0,
+                  701.0
+                ]
+              ],
+              "printed_width_mm": 2985,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 681,
+                  "printed_mm": 6000,
+                  "traced_mm": 5996.416,
+                  "residual_mm": -3.584
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1290,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_A/round_2/plan/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_A/round_2/plan/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_A/round_2/plan/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_A/round_2/plan/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_A/round_2/plan/valid_region.png"
+          },
+          "plan_f1": 0.7221875942902275,
+          "elevation": {
+            "type": "elevation",
+            "precision": 1.0,
+            "recall": 0.5226352594773648,
+            "f1": 0.686487793086778,
+            "predicted_pixels": 6416,
+            "reference_pixels": 10868,
+            "tolerance_px": 2.8391959798994977,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                149,
+                509
+              ],
+              "source_origin_pt": [
+                619.5,
+                1214.5
+              ],
+              "image_px_per_mm": 0.1135678391959799,
+              "pdf_pt_per_mm": 0.05678391959798995,
+              "dimension_anchors_pt": [
+                [
+                  619.5,
+                  1214.5
+                ],
+                [
+                  789.0,
+                  1214.5
+                ]
+              ],
+              "printed_width_mm": 2985,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 356,
+                  "printed_mm": 3140,
+                  "traced_mm": 3134.69,
+                  "residual_mm": -5.31
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                2985,
+                6000,
+                0
+              ],
+              "u": [
+                -1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_A/round_2/elevation/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_A/round_2/elevation/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_A/round_2/elevation/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_A/round_2/elevation/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_A/round_2/elevation/valid_region.png"
+          },
+          "elevation_f1": 0.686487793086778
+        },
+        {
+          "round": 3,
+          "model": "results/five_scenes/concrete0182025_A/round_3/model.json",
+          "model_sha256": "facd925f1dd2fb74144db8c97d4b0a203379a7cf73d3203b50a9e61e5415ccc4",
+          "physical_meshes": 84,
+          "changes": [
+            "Add the dimensioned window upper/lower transom",
+            "Split lower sash groups into 2 and 4 panes and upper groups into 1 and 2 panes",
+            "Add physical sash frames",
+            "Add the Type A architectural fin"
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.8454855724480298,
+            "recall": 0.6327981047644117,
+            "f1": 0.7238416768013599,
+            "predicted_pixels": 6446,
+            "reference_pixels": 11397,
+            "tolerance_px": 2.8391959798994977,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                139,
+                922
+              ],
+              "source_origin_pt": [
+                619.5,
+                701.0
+              ],
+              "image_px_per_mm": 0.1135678391959799,
+              "pdf_pt_per_mm": 0.05678391959798995,
+              "dimension_anchors_pt": [
+                [
+                  619.5,
+                  701.0
+                ],
+                [
+                  789.0,
+                  701.0
+                ]
+              ],
+              "printed_width_mm": 2985,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 681,
+                  "printed_mm": 6000,
+                  "traced_mm": 5996.416,
+                  "residual_mm": -3.584
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1290,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_A/round_3/plan/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_A/round_3/plan/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_A/round_3/plan/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_A/round_3/plan/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_A/round_3/plan/valid_region.png"
+          },
+          "plan_f1": 0.7238416768013599,
+          "elevation": {
+            "type": "elevation",
+            "precision": 0.9406473594548552,
+            "recall": 0.8856275303643725,
+            "f1": 0.9123086590543131,
+            "predicted_pixels": 14675,
+            "reference_pixels": 10868,
+            "tolerance_px": 2.8391959798994977,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                149,
+                509
+              ],
+              "source_origin_pt": [
+                619.5,
+                1214.5
+              ],
+              "image_px_per_mm": 0.1135678391959799,
+              "pdf_pt_per_mm": 0.05678391959798995,
+              "dimension_anchors_pt": [
+                [
+                  619.5,
+                  1214.5
+                ],
+                [
+                  789.0,
+                  1214.5
+                ]
+              ],
+              "printed_width_mm": 2985,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 356,
+                  "printed_mm": 3140,
+                  "traced_mm": 3134.69,
+                  "residual_mm": -5.31
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                2985,
+                6000,
+                0
+              ],
+              "u": [
+                -1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_A/round_3/elevation/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_A/round_3/elevation/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_A/round_3/elevation/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_A/round_3/elevation/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_A/round_3/elevation/valid_region.png"
+          },
+          "elevation_f1": 0.9123086590543131
+        },
+        {
+          "round": 4,
+          "model": "results/five_scenes/concrete0182025_A/round_4/model.json",
+          "model_sha256": "0167a0ed6a8f0bd43a3c03f42558c8355392767717354523348dffec44714f89",
+          "physical_meshes": 95,
+          "changes": [
+            "Physical toilet pedestal, hollow bowl, seat ring, cistern and flush button",
+            "Physical washbasin with cavity, pedestal, drain and faucet"
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.8276427205681508,
+            "recall": 0.6983416688602264,
+            "f1": 0.7575141694838525,
+            "predicted_pixels": 7322,
+            "reference_pixels": 11397,
+            "tolerance_px": 2.8391959798994977,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                139,
+                922
+              ],
+              "source_origin_pt": [
+                619.5,
+                701.0
+              ],
+              "image_px_per_mm": 0.1135678391959799,
+              "pdf_pt_per_mm": 0.05678391959798995,
+              "dimension_anchors_pt": [
+                [
+                  619.5,
+                  701.0
+                ],
+                [
+                  789.0,
+                  701.0
+                ]
+              ],
+              "printed_width_mm": 2985,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 681,
+                  "printed_mm": 6000,
+                  "traced_mm": 5996.416,
+                  "residual_mm": -3.584
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1290,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_A/round_4/plan/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_A/round_4/plan/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_A/round_4/plan/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_A/round_4/plan/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_A/round_4/plan/valid_region.png"
+          },
+          "plan_f1": 0.7575141694838525,
+          "elevation": {
+            "type": "elevation",
+            "precision": 0.9406473594548552,
+            "recall": 0.8856275303643725,
+            "f1": 0.9123086590543131,
+            "predicted_pixels": 14675,
+            "reference_pixels": 10868,
+            "tolerance_px": 2.8391959798994977,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                149,
+                509
+              ],
+              "source_origin_pt": [
+                619.5,
+                1214.5
+              ],
+              "image_px_per_mm": 0.1135678391959799,
+              "pdf_pt_per_mm": 0.05678391959798995,
+              "dimension_anchors_pt": [
+                [
+                  619.5,
+                  1214.5
+                ],
+                [
+                  789.0,
+                  1214.5
+                ]
+              ],
+              "printed_width_mm": 2985,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 356,
+                  "printed_mm": 3140,
+                  "traced_mm": 3134.69,
+                  "residual_mm": -5.31
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                2985,
+                6000,
+                0
+              ],
+              "u": [
+                -1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_A/round_4/elevation/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_A/round_4/elevation/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_A/round_4/elevation/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_A/round_4/elevation/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_A/round_4/elevation/valid_region.png"
+          },
+          "elevation_f1": 0.9123086590543131
+        },
+        {
+          "round": 5,
+          "model": "results/five_scenes/concrete0182025_A/round_5/model.json",
+          "model_sha256": "6fcaff21032e07af8e9826db4126234d7133fda29ebd296f4a84a7e5afc7b87b",
+          "physical_meshes": 119,
+          "changes": [
+            "L-shaped base cabinets and countertop with actual sink opening",
+            "Recessed kitchen sink with a real cavity, drain and faucet",
+            "Single hob, burner ring and control"
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.8315845824411134,
+            "recall": 0.8258313591295955,
+            "f1": 0.8286979854890744,
+            "predicted_pixels": 9340,
+            "reference_pixels": 11397,
+            "tolerance_px": 2.8391959798994977,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                139,
+                922
+              ],
+              "source_origin_pt": [
+                619.5,
+                701.0
+              ],
+              "image_px_per_mm": 0.1135678391959799,
+              "pdf_pt_per_mm": 0.05678391959798995,
+              "dimension_anchors_pt": [
+                [
+                  619.5,
+                  701.0
+                ],
+                [
+                  789.0,
+                  701.0
+                ]
+              ],
+              "printed_width_mm": 2985,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 681,
+                  "printed_mm": 6000,
+                  "traced_mm": 5996.416,
+                  "residual_mm": -3.584
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1290,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_A/round_5/plan/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_A/round_5/plan/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_A/round_5/plan/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_A/round_5/plan/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_A/round_5/plan/valid_region.png"
+          },
+          "plan_f1": 0.8286979854890744,
+          "elevation": {
+            "type": "elevation",
+            "precision": 0.9406473594548552,
+            "recall": 0.8856275303643725,
+            "f1": 0.9123086590543131,
+            "predicted_pixels": 14675,
+            "reference_pixels": 10868,
+            "tolerance_px": 2.8391959798994977,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                149,
+                509
+              ],
+              "source_origin_pt": [
+                619.5,
+                1214.5
+              ],
+              "image_px_per_mm": 0.1135678391959799,
+              "pdf_pt_per_mm": 0.05678391959798995,
+              "dimension_anchors_pt": [
+                [
+                  619.5,
+                  1214.5
+                ],
+                [
+                  789.0,
+                  1214.5
+                ]
+              ],
+              "printed_width_mm": 2985,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 356,
+                  "printed_mm": 3140,
+                  "traced_mm": 3134.69,
+                  "residual_mm": -5.31
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                2985,
+                6000,
+                0
+              ],
+              "u": [
+                -1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_A/round_5/elevation/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_A/round_5/elevation/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_A/round_5/elevation/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_A/round_5/elevation/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_A/round_5/elevation/valid_region.png"
+          },
+          "elevation_f1": 0.9123086590543131
+        }
+      ],
+      "source_plan": "results/five_scenes/concrete0182025_A/source_plan.png",
+      "final_gate": {
+        "checks": [
+          {
+            "name": "overall plan width",
+            "mesh_mm": 2985,
+            "printed_mm": 2985,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true
+          },
+          {
+            "name": "overall plan depth",
+            "mesh_mm": 6000,
+            "printed_mm": 6000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 5996.416,
+            "drawing_reading_residual_mm": 3.584
+          },
+          {
+            "name": "overall structural height",
+            "mesh_mm": 3140,
+            "printed_mm": 3140,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 3134.69,
+            "drawing_reading_residual_mm": 5.31
+          },
+          {
+            "name": "window_1 group width",
+            "mesh_mm": 700,
+            "printed_mm": 700,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 704.424,
+            "drawing_reading_residual_mm": 4.424
+          },
+          {
+            "name": "window_1 group height",
+            "mesh_mm": 1625,
+            "printed_mm": 1625,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1620.177,
+            "drawing_reading_residual_mm": 4.823
+          },
+          {
+            "name": "window_1 sill above module base",
+            "mesh_mm": 1190,
+            "printed_mm": 1190,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1188.717,
+            "drawing_reading_residual_mm": 1.283
+          },
+          {
+            "name": "window_2 group width",
+            "mesh_mm": 1760,
+            "printed_mm": 1760,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1761.062,
+            "drawing_reading_residual_mm": 1.062
+          },
+          {
+            "name": "window_2 group height",
+            "mesh_mm": 1625,
+            "printed_mm": 1625,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1620.177,
+            "drawing_reading_residual_mm": 4.823
+          },
+          {
+            "name": "window_2 sill above module base",
+            "mesh_mm": 1190,
+            "printed_mm": 1190,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1188.717,
+            "drawing_reading_residual_mm": 1.283
+          }
+        ],
+        "tolerance_mm": 25,
+        "mesh_structural_height_mm": 3140,
+        "overall_structural_height_from_printed_dimension": true,
+        "all_selected_printed_dimensions_within_tolerance": true,
+        "all_recorded_drawing_readings_within_tolerance": true,
+        "full_pdf_agreement": "incomplete",
+        "independent_review": "pending"
+      },
+      "verification_status": "selected printed dimensions checked and original PDF ink compared; full agreement incomplete"
+    },
+    {
+      "id": "concrete0182025_B",
+      "title": "Concrete Type B",
+      "source_pdf": "datasets/mic/raw_pdfs/concrete_MIC0182025_GL.pdf",
+      "source_sha256": "97a131479cbec138a3ed3053d341eeabef800c5300007be6137208270d3dba1f",
+      "page": 1,
+      "width_mm": 3000,
+      "depth_mm": 6000,
+      "height_mm": 3140,
+      "height_status": "printed elevation dimension chain",
+      "module_count": 1,
+      "assumptions": [
+        "Fixture heights, profiles and wall clearances are estimates from a plan-only sheet; no matching manufacturer BIM families or independent 3D GT.",
+        "AC/exhaust equipment, some plumbing accessories, door-swing arcs, dashed window opening symbols and construction joints remain absent.",
+        "The source says DO NOT SCALE; these additions improve schematic completeness, not engineering certification."
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "model": "results/five_scenes/concrete0182025_B/round_1/model.json",
+          "model_sha256": "a4510c97e46ec676e8659f631e291c5aab9cec042993fcc6d21de7601129d51b",
+          "physical_meshes": 40,
+          "changes": [
+            "Build base walls, openings and glazing from the initial PDF reading."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.6963420744947386,
+            "recall": 0.43147076604197254,
+            "f1": 0.532803382813979,
+            "predicted_pixels": 5987,
+            "reference_pixels": 11579,
+            "tolerance_px": 2.833333333333333,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                228,
+                922
+              ],
+              "source_origin_pt": [
+                1334.0,
+                701.0
+              ],
+              "image_px_per_mm": 0.11333333333333333,
+              "pdf_pt_per_mm": 0.056666666666666664,
+              "dimension_anchors_pt": [
+                [
+                  1334.0,
+                  701.0
+                ],
+                [
+                  1504.0,
+                  701.0
+                ]
+              ],
+              "printed_width_mm": 3000,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 681,
+                  "printed_mm": 6000,
+                  "traced_mm": 6008.824,
+                  "residual_mm": 8.824
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1290,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_B/round_1/plan/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_B/round_1/plan/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_B/round_1/plan/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_B/round_1/plan/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_B/round_1/plan/valid_region.png"
+          },
+          "plan_f1": 0.532803382813979,
+          "elevation": {
+            "type": "elevation",
+            "precision": 1.0,
+            "recall": 0.5600637845499645,
+            "f1": 0.7180011357183418,
+            "predicted_pixels": 6456,
+            "reference_pixels": 11288,
+            "tolerance_px": 2.833333333333333,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                218,
+                509
+              ],
+              "source_origin_pt": [
+                1334.0,
+                1214.5
+              ],
+              "image_px_per_mm": 0.11333333333333333,
+              "pdf_pt_per_mm": 0.056666666666666664,
+              "dimension_anchors_pt": [
+                [
+                  1334.0,
+                  1214.5
+                ],
+                [
+                  1504.0,
+                  1214.5
+                ]
+              ],
+              "printed_width_mm": 3000,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 356,
+                  "printed_mm": 3140,
+                  "traced_mm": 3141.176,
+                  "residual_mm": 1.176
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                3000,
+                6000,
+                0
+              ],
+              "u": [
+                -1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_B/round_1/elevation/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_B/round_1/elevation/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_B/round_1/elevation/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_B/round_1/elevation/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_B/round_1/elevation/valid_region.png"
+          },
+          "elevation_f1": 0.7180011357183418
+        },
+        {
+          "round": 2,
+          "model": "results/five_scenes/concrete0182025_B/round_2/model.json",
+          "model_sha256": "722f56a2af630910a5a2650ef7ca29fce3fc6acba39f887f64a88c2ec63749b8",
+          "physical_meshes": 37,
+          "changes": [
+            "Use different exterior wall thicknesses by side",
+            "Separate wet-area partition from the open washbasin vestibule",
+            "Open the entry leaf inward; approximate the wet-area folding leaves"
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9193899782135077,
+            "recall": 0.6547197512738578,
+            "f1": 0.7648040877755806,
+            "predicted_pixels": 6426,
+            "reference_pixels": 11579,
+            "tolerance_px": 2.833333333333333,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                228,
+                922
+              ],
+              "source_origin_pt": [
+                1334.0,
+                701.0
+              ],
+              "image_px_per_mm": 0.11333333333333333,
+              "pdf_pt_per_mm": 0.056666666666666664,
+              "dimension_anchors_pt": [
+                [
+                  1334.0,
+                  701.0
+                ],
+                [
+                  1504.0,
+                  701.0
+                ]
+              ],
+              "printed_width_mm": 3000,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 681,
+                  "printed_mm": 6000,
+                  "traced_mm": 6008.824,
+                  "residual_mm": 8.824
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1290,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_B/round_2/plan/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_B/round_2/plan/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_B/round_2/plan/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_B/round_2/plan/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_B/round_2/plan/valid_region.png"
+          },
+          "plan_f1": 0.7648040877755806,
+          "elevation": {
+            "type": "elevation",
+            "precision": 1.0,
+            "recall": 0.5600637845499645,
+            "f1": 0.7180011357183418,
+            "predicted_pixels": 6456,
+            "reference_pixels": 11288,
+            "tolerance_px": 2.833333333333333,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                218,
+                509
+              ],
+              "source_origin_pt": [
+                1334.0,
+                1214.5
+              ],
+              "image_px_per_mm": 0.11333333333333333,
+              "pdf_pt_per_mm": 0.056666666666666664,
+              "dimension_anchors_pt": [
+                [
+                  1334.0,
+                  1214.5
+                ],
+                [
+                  1504.0,
+                  1214.5
+                ]
+              ],
+              "printed_width_mm": 3000,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 356,
+                  "printed_mm": 3140,
+                  "traced_mm": 3141.176,
+                  "residual_mm": 1.176
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                3000,
+                6000,
+                0
+              ],
+              "u": [
+                -1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_B/round_2/elevation/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_B/round_2/elevation/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_B/round_2/elevation/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_B/round_2/elevation/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_B/round_2/elevation/valid_region.png"
+          },
+          "elevation_f1": 0.7180011357183418
+        },
+        {
+          "round": 3,
+          "model": "results/five_scenes/concrete0182025_B/round_3/model.json",
+          "model_sha256": "327082b670fdbfe538d57a53583d02d7c1f9b153bfacfffbc66457b52be63df4",
+          "physical_meshes": 80,
+          "changes": [
+            "Add the dimensioned window upper/lower transom",
+            "Split lower sash groups into 2 and 4 panes and upper groups into 1 and 2 panes",
+            "Add physical sash frames",
+            "Add the Type A architectural fin"
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9204281060958586,
+            "recall": 0.6547197512738578,
+            "f1": 0.7651630389731747,
+            "predicted_pixels": 6447,
+            "reference_pixels": 11579,
+            "tolerance_px": 2.833333333333333,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                228,
+                922
+              ],
+              "source_origin_pt": [
+                1334.0,
+                701.0
+              ],
+              "image_px_per_mm": 0.11333333333333333,
+              "pdf_pt_per_mm": 0.056666666666666664,
+              "dimension_anchors_pt": [
+                [
+                  1334.0,
+                  701.0
+                ],
+                [
+                  1504.0,
+                  701.0
+                ]
+              ],
+              "printed_width_mm": 3000,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 681,
+                  "printed_mm": 6000,
+                  "traced_mm": 6008.824,
+                  "residual_mm": 8.824
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1290,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_B/round_3/plan/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_B/round_3/plan/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_B/round_3/plan/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_B/round_3/plan/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_B/round_3/plan/valid_region.png"
+          },
+          "plan_f1": 0.7651630389731747,
+          "elevation": {
+            "type": "elevation",
+            "precision": 0.9299653979238754,
+            "recall": 0.8840361445783133,
+            "f1": 0.9064193229271941,
+            "predicted_pixels": 14450,
+            "reference_pixels": 11288,
+            "tolerance_px": 2.833333333333333,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                218,
+                509
+              ],
+              "source_origin_pt": [
+                1334.0,
+                1214.5
+              ],
+              "image_px_per_mm": 0.11333333333333333,
+              "pdf_pt_per_mm": 0.056666666666666664,
+              "dimension_anchors_pt": [
+                [
+                  1334.0,
+                  1214.5
+                ],
+                [
+                  1504.0,
+                  1214.5
+                ]
+              ],
+              "printed_width_mm": 3000,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 356,
+                  "printed_mm": 3140,
+                  "traced_mm": 3141.176,
+                  "residual_mm": 1.176
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                3000,
+                6000,
+                0
+              ],
+              "u": [
+                -1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_B/round_3/elevation/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_B/round_3/elevation/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_B/round_3/elevation/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_B/round_3/elevation/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_B/round_3/elevation/valid_region.png"
+          },
+          "elevation_f1": 0.9064193229271941
+        },
+        {
+          "round": 4,
+          "model": "results/five_scenes/concrete0182025_B/round_4/model.json",
+          "model_sha256": "e877d4ba969c92b80ca05731064b57997a6d39bcf1e780b8a41c47cfa71ed407",
+          "physical_meshes": 91,
+          "changes": [
+            "Physical toilet pedestal, hollow bowl, seat ring, cistern and flush button",
+            "Physical washbasin with cavity, pedestal, drain and faucet"
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.8950253528847472,
+            "recall": 0.7231194403661801,
+            "f1": 0.7999410621237253,
+            "predicted_pixels": 7297,
+            "reference_pixels": 11579,
+            "tolerance_px": 2.833333333333333,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                228,
+                922
+              ],
+              "source_origin_pt": [
+                1334.0,
+                701.0
+              ],
+              "image_px_per_mm": 0.11333333333333333,
+              "pdf_pt_per_mm": 0.056666666666666664,
+              "dimension_anchors_pt": [
+                [
+                  1334.0,
+                  701.0
+                ],
+                [
+                  1504.0,
+                  701.0
+                ]
+              ],
+              "printed_width_mm": 3000,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 681,
+                  "printed_mm": 6000,
+                  "traced_mm": 6008.824,
+                  "residual_mm": 8.824
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1290,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_B/round_4/plan/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_B/round_4/plan/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_B/round_4/plan/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_B/round_4/plan/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_B/round_4/plan/valid_region.png"
+          },
+          "plan_f1": 0.7999410621237253,
+          "elevation": {
+            "type": "elevation",
+            "precision": 0.9299653979238754,
+            "recall": 0.8840361445783133,
+            "f1": 0.9064193229271941,
+            "predicted_pixels": 14450,
+            "reference_pixels": 11288,
+            "tolerance_px": 2.833333333333333,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                218,
+                509
+              ],
+              "source_origin_pt": [
+                1334.0,
+                1214.5
+              ],
+              "image_px_per_mm": 0.11333333333333333,
+              "pdf_pt_per_mm": 0.056666666666666664,
+              "dimension_anchors_pt": [
+                [
+                  1334.0,
+                  1214.5
+                ],
+                [
+                  1504.0,
+                  1214.5
+                ]
+              ],
+              "printed_width_mm": 3000,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 356,
+                  "printed_mm": 3140,
+                  "traced_mm": 3141.176,
+                  "residual_mm": 1.176
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                3000,
+                6000,
+                0
+              ],
+              "u": [
+                -1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_B/round_4/elevation/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_B/round_4/elevation/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_B/round_4/elevation/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_B/round_4/elevation/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_B/round_4/elevation/valid_region.png"
+          },
+          "elevation_f1": 0.9064193229271941
+        },
+        {
+          "round": 5,
+          "model": "results/five_scenes/concrete0182025_B/round_5/model.json",
+          "model_sha256": "dde8b6a840c97e9da8a9c09b71763ebb7393de6ea60963c0b389b183f4eb02c6",
+          "physical_meshes": 115,
+          "changes": [
+            "L-shaped base cabinets and countertop with actual sink opening",
+            "Recessed kitchen sink with a real cavity, drain and faucet",
+            "Single hob, burner ring and control"
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.8823212747631353,
+            "recall": 0.835478020554452,
+            "f1": 0.85826095532994,
+            "predicted_pixels": 9288,
+            "reference_pixels": 11579,
+            "tolerance_px": 2.833333333333333,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                228,
+                922
+              ],
+              "source_origin_pt": [
+                1334.0,
+                701.0
+              ],
+              "image_px_per_mm": 0.11333333333333333,
+              "pdf_pt_per_mm": 0.056666666666666664,
+              "dimension_anchors_pt": [
+                [
+                  1334.0,
+                  701.0
+                ],
+                [
+                  1504.0,
+                  701.0
+                ]
+              ],
+              "printed_width_mm": 3000,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 681,
+                  "printed_mm": 6000,
+                  "traced_mm": 6008.824,
+                  "residual_mm": 8.824
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1290,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_B/round_5/plan/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_B/round_5/plan/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_B/round_5/plan/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_B/round_5/plan/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_B/round_5/plan/valid_region.png"
+          },
+          "plan_f1": 0.85826095532994,
+          "elevation": {
+            "type": "elevation",
+            "precision": 0.9299653979238754,
+            "recall": 0.8840361445783133,
+            "f1": 0.9064193229271941,
+            "predicted_pixels": 14450,
+            "reference_pixels": 11288,
+            "tolerance_px": 2.833333333333333,
+            "calibration": {
+              "method": "printed_horizontal_dimension_uniform_scale",
+              "image_origin_px": [
+                218,
+                509
+              ],
+              "source_origin_pt": [
+                1334.0,
+                1214.5
+              ],
+              "image_px_per_mm": 0.11333333333333333,
+              "pdf_pt_per_mm": 0.056666666666666664,
+              "dimension_anchors_pt": [
+                [
+                  1334.0,
+                  1214.5
+                ],
+                [
+                  1504.0,
+                  1214.5
+                ]
+              ],
+              "printed_width_mm": 3000,
+              "vertical_checks": [
+                {
+                  "axis": "v",
+                  "source_span_px_at_2x": 356,
+                  "printed_mm": 3140,
+                  "traced_mm": 3141.176,
+                  "residual_mm": 1.176
+                }
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                3000,
+                6000,
+                0
+              ],
+              "u": [
+                -1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/concrete0182025_B/round_5/elevation/pdf.png",
+            "projection": "results/five_scenes/concrete0182025_B/round_5/elevation/projection.png",
+            "overlay": "results/five_scenes/concrete0182025_B/round_5/elevation/overlay.png",
+            "difference": "results/five_scenes/concrete0182025_B/round_5/elevation/difference.png",
+            "valid_region": "results/five_scenes/concrete0182025_B/round_5/elevation/valid_region.png"
+          },
+          "elevation_f1": 0.9064193229271941
+        }
+      ],
+      "source_plan": "results/five_scenes/concrete0182025_B/source_plan.png",
+      "final_gate": {
+        "checks": [
+          {
+            "name": "overall plan width",
+            "mesh_mm": 3000,
+            "printed_mm": 3000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true
+          },
+          {
+            "name": "overall plan depth",
+            "mesh_mm": 6000,
+            "printed_mm": 6000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 6008.824,
+            "drawing_reading_residual_mm": 8.824
+          },
+          {
+            "name": "overall structural height",
+            "mesh_mm": 3140,
+            "printed_mm": 3140,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 3141.176,
+            "drawing_reading_residual_mm": 1.176
+          },
+          {
+            "name": "window_1 group width",
+            "mesh_mm": 860,
+            "printed_mm": 860,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 864.706,
+            "drawing_reading_residual_mm": 4.706
+          },
+          {
+            "name": "window_1 group height",
+            "mesh_mm": 1625,
+            "printed_mm": 1625,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1623.53,
+            "drawing_reading_residual_mm": 1.47
+          },
+          {
+            "name": "window_1 sill above module base",
+            "mesh_mm": 1190,
+            "printed_mm": 1190,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1191.176,
+            "drawing_reading_residual_mm": 1.176
+          },
+          {
+            "name": "window_2 group width",
+            "mesh_mm": 1660,
+            "printed_mm": 1660,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1658.824,
+            "drawing_reading_residual_mm": 1.176
+          },
+          {
+            "name": "window_2 group height",
+            "mesh_mm": 1625,
+            "printed_mm": 1625,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1623.53,
+            "drawing_reading_residual_mm": 1.47
+          },
+          {
+            "name": "window_2 sill above module base",
+            "mesh_mm": 1190,
+            "printed_mm": 1190,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1191.176,
+            "drawing_reading_residual_mm": 1.176
+          }
+        ],
+        "tolerance_mm": 25,
+        "mesh_structural_height_mm": 3140,
+        "overall_structural_height_from_printed_dimension": true,
+        "all_selected_printed_dimensions_within_tolerance": true,
+        "all_recorded_drawing_readings_within_tolerance": true,
+        "full_pdf_agreement": "incomplete",
+        "independent_review": "pending"
+      },
+      "verification_status": "selected printed dimensions checked and original PDF ink compared; full agreement incomplete"
+    },
+    {
+      "id": "steel0142025_A",
+      "title": "Steel Type A",
+      "sheet": "UN-01",
+      "page": 1,
+      "width_mm": 2800,
+      "depth_mm": 4600,
+      "module_count": 1,
+      "height_mm": 3101,
+      "height_status": "schematic estimate from section including drawn supports",
+      "source_pdf": "datasets/mic/raw_pdfs/steel_MIC0142025_GL.pdf",
+      "source_sha256": "2911f10c0f9689d143d0c3fda8d790b1eb1b8e09b12fd9863888d1edb233dd37",
+      "assumptions": [
+        "Overall structural height of 3,101 mm includes the drawn supports. Their underside, slab thickness and roof thickness are inferred from the section.",
+        "The displayed kitchen and sanitary models follow source footprints. Fixture vertical sizes, frame stock and door heights are schematic assumptions.",
+        "Window offsets, door openings, posts and undimensioned wall runs use visual reads from the plan or section. Printed dimensions govern wherever available.",
+        "Source drawing symbols, tile patterns, hidden service routes, ceiling hatches and A/C equipment are unresolved. The section ink diagnostic includes their visible marks.",
+        "Steel post and shell components meet at shared interfaces. Toilet pedestals leave 2 mm mesh clearance beneath the bowl cavity."
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "model": "results/five_scenes/steel0142025_A/round_1/model.json",
+          "model_sha256": "a04ace893b57d3105daec65c321efe056aa9ef45f53518ca91eae6f468679898",
+          "physical_meshes": 31,
+          "changes": [
+            "Build dimensioned envelope, floor and roof, full-height partitions, and clear door and window openings."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9480340940335441,
+            "recall": 0.42089082183563287,
+            "f1": 0.5829667417699492,
+            "predicted_pixels": 3637,
+            "reference_pixels": 13336,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12,
+                587.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                433,
+                591.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_A/round_1/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_A/round_1/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_A/round_1/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_A/round_1/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_A/round_1/plan/valid_region.png"
+          },
+          "plan_f1": 0.5829667417699492,
+          "section": {
+            "type": "section",
+            "precision": 0.9768203577727387,
+            "recall": 0.2598229706390328,
+            "f1": 0.41046656106276525,
+            "predicted_pixels": 3969,
+            "reference_pixels": 18528,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12,
+                321.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                433,
+                591.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 3606.9291338582675,
+            "pdf": "results/five_scenes/steel0142025_A/round_1/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_A/round_1/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_A/round_1/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_A/round_1/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_A/round_1/section/valid_region.png"
+          },
+          "section_f1": 0.41046656106276525
+        },
+        {
+          "round": 2,
+          "model": "results/five_scenes/steel0142025_A/round_2/model.json",
+          "model_sha256": "67303c86c3e5156955f75c22991f9e2ff2c4dd5c75fbaf949300a989f2aecf73",
+          "physical_meshes": 50,
+          "changes": [
+            "Add sheet-derived steel posts and physical entry and folding bathroom door leaves in their drawn open positions."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9750889679715302,
+            "recall": 0.5019496100779844,
+            "f1": 0.6627389894053887,
+            "predicted_pixels": 4215,
+            "reference_pixels": 13336,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12,
+                587.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                433,
+                591.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_A/round_2/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_A/round_2/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_A/round_2/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_A/round_2/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_A/round_2/plan/valid_region.png"
+          },
+          "plan_f1": 0.6627389894053887,
+          "section": {
+            "type": "section",
+            "precision": 0.9435908229846348,
+            "recall": 0.27423359240069084,
+            "f1": 0.4249615919574522,
+            "predicted_pixels": 4751,
+            "reference_pixels": 18528,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12,
+                321.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                433,
+                591.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 3606.9291338582675,
+            "pdf": "results/five_scenes/steel0142025_A/round_2/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_A/round_2/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_A/round_2/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_A/round_2/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_A/round_2/section/valid_region.png"
+          },
+          "section_f1": 0.4249615919574522
+        },
+        {
+          "round": 3,
+          "model": "results/five_scenes/steel0142025_A/round_3/model.json",
+          "model_sha256": "7597f34308516af3be7b23283ebf587380552d6b23c4338832bf416b8a11e3ea",
+          "physical_meshes": 110,
+          "changes": [
+            "Fit physical window frames, mullions, transoms, glazing and opaque service panels from the flat section."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9498868975117453,
+            "recall": 0.5887822435512897,
+            "f1": 0.7269614028270518,
+            "predicted_pixels": 5747,
+            "reference_pixels": 13336,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12,
+                587.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                433,
+                591.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_A/round_3/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_A/round_3/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_A/round_3/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_A/round_3/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_A/round_3/plan/valid_region.png"
+          },
+          "plan_f1": 0.7269614028270518,
+          "section": {
+            "type": "section",
+            "precision": 0.9207633892885692,
+            "recall": 0.48030008635578586,
+            "f1": 0.6312957879158995,
+            "predicted_pixels": 10008,
+            "reference_pixels": 18528,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12,
+                321.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                433,
+                591.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 3606.9291338582675,
+            "pdf": "results/five_scenes/steel0142025_A/round_3/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_A/round_3/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_A/round_3/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_A/round_3/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_A/round_3/section/valid_region.png"
+          },
+          "section_f1": 0.6312957879158995
+        },
+        {
+          "round": 4,
+          "model": "results/five_scenes/steel0142025_A/round_4/model.json",
+          "model_sha256": "8d1993715c2f4966f62e19c23cd4efdc58b2cf0d9df09e2ad3e11a4bdbbc6bd3",
+          "physical_meshes": 121,
+          "changes": [
+            "Add sanitary fixtures with recessed basins and toilet bowls, plus the drawn Type E grab rails."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9041585929348637,
+            "recall": 0.6435212957408518,
+            "f1": 0.7518936099615915,
+            "predicted_pixels": 6709,
+            "reference_pixels": 13336,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12,
+                587.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                433,
+                591.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_A/round_4/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_A/round_4/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_A/round_4/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_A/round_4/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_A/round_4/plan/valid_region.png"
+          },
+          "plan_f1": 0.7518936099615915,
+          "section": {
+            "type": "section",
+            "precision": 0.8905974988420565,
+            "recall": 0.49195811744386875,
+            "f1": 0.6338069351706217,
+            "predicted_pixels": 10795,
+            "reference_pixels": 18528,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12,
+                321.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                433,
+                591.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 3606.9291338582675,
+            "pdf": "results/five_scenes/steel0142025_A/round_4/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_A/round_4/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_A/round_4/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_A/round_4/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_A/round_4/section/valid_region.png"
+          },
+          "section_f1": 0.6338069351706217
+        },
+        {
+          "round": 5,
+          "model": "results/five_scenes/steel0142025_A/round_5/model.json",
+          "model_sha256": "c008de6601294f984f5f473a6968ffc79b4eeca2d698b45676d6bf889dd77e66",
+          "physical_meshes": 134,
+          "changes": [
+            "Add the open-kitchen counter and cabinet with a cutout and recessed sink."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.8964220897070262,
+            "recall": 0.6995350929814037,
+            "f1": 0.7858340019090724,
+            "predicted_pixels": 7714,
+            "reference_pixels": 13336,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12,
+                587.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                433,
+                591.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_A/round_5/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_A/round_5/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_A/round_5/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_A/round_5/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_A/round_5/plan/valid_region.png"
+          },
+          "plan_f1": 0.7858340019090724,
+          "section": {
+            "type": "section",
+            "precision": 0.8767158544955388,
+            "recall": 0.5098229706390328,
+            "f1": 0.6447275377259957,
+            "predicted_pixels": 11656,
+            "reference_pixels": 18528,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12,
+                321.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                433,
+                591.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 3606.9291338582675,
+            "pdf": "results/five_scenes/steel0142025_A/round_5/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_A/round_5/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_A/round_5/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_A/round_5/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_A/round_5/section/valid_region.png"
+          },
+          "section_f1": 0.6447275377259957
+        }
+      ],
+      "source_plan": "results/five_scenes/steel0142025_A/source_plan.png",
+      "final_gate": {
+        "checks": [
+          {
+            "name": "overall plan width",
+            "mesh_mm": 2800,
+            "printed_mm": 2800,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true
+          },
+          {
+            "name": "overall plan depth",
+            "mesh_mm": 4600,
+            "printed_mm": 4600,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 4603.465,
+            "drawing_reading_residual_mm": 3.465
+          },
+          {
+            "name": "SFL to flat-section overhead",
+            "mesh_mm": 2648,
+            "printed_mm": 2648,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 2645.669,
+            "drawing_reading_residual_mm": 2.331
+          },
+          {
+            "name": "bath_window group width",
+            "mesh_mm": 734.0,
+            "printed_mm": 734,
+            "absolute_residual_mm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "name": "bath_window group height",
+            "mesh_mm": 1600,
+            "printed_mm": 1600,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1600.63,
+            "drawing_reading_residual_mm": 0.63
+          },
+          {
+            "name": "bath_window sill height above SFL",
+            "mesh_mm": 1000,
+            "printed_mm": 1000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 998.74,
+            "drawing_reading_residual_mm": 1.26
+          },
+          {
+            "name": "kitchen_window group width",
+            "mesh_mm": 1594.0,
+            "printed_mm": 1594,
+            "absolute_residual_mm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "name": "kitchen_window group height",
+            "mesh_mm": 1600,
+            "printed_mm": 1600,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1600.63,
+            "drawing_reading_residual_mm": 0.63
+          },
+          {
+            "name": "kitchen_window sill height above SFL",
+            "mesh_mm": 1000,
+            "printed_mm": 1000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 998.74,
+            "drawing_reading_residual_mm": 1.26
+          }
+        ],
+        "tolerance_mm": 25,
+        "mesh_structural_height_mm": 3101,
+        "overall_structural_height_from_printed_dimension": false,
+        "all_selected_printed_dimensions_within_tolerance": true,
+        "all_recorded_drawing_readings_within_tolerance": true,
+        "full_pdf_agreement": "incomplete",
+        "independent_review": "pending"
+      },
+      "verification_status": "selected printed dimensions checked and original PDF ink compared; full agreement incomplete"
+    },
+    {
+      "id": "steel0142025_B",
+      "title": "Steel Type B",
+      "sheet": "UN-02",
+      "page": 2,
+      "width_mm": 2800,
+      "depth_mm": 6400,
+      "module_count": 1,
+      "height_mm": 3101,
+      "height_status": "schematic estimate from section including drawn supports",
+      "source_pdf": "datasets/mic/raw_pdfs/steel_MIC0142025_GL.pdf",
+      "source_sha256": "2911f10c0f9689d143d0c3fda8d790b1eb1b8e09b12fd9863888d1edb233dd37",
+      "assumptions": [
+        "Overall structural height of 3,101 mm includes the drawn supports. Their underside, slab thickness and roof thickness are inferred from the section.",
+        "The displayed kitchen and sanitary models follow source footprints. Fixture vertical sizes, frame stock and door heights are schematic assumptions.",
+        "Window offsets, door openings, posts and undimensioned wall runs use visual reads from the plan or section. Printed dimensions govern wherever available.",
+        "Source drawing symbols, tile patterns, hidden service routes, ceiling hatches and A/C equipment are unresolved. The section ink diagnostic includes their visible marks.",
+        "Steel post and shell components meet at shared interfaces. Toilet pedestals leave 2 mm mesh clearance beneath the bowl cavity."
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "model": "results/five_scenes/steel0142025_B/round_1/model.json",
+          "model_sha256": "98d8497c8e6e1091d4bbd8fcab7e76634d1c6cebb26976ca2d46197fa433fb73",
+          "physical_meshes": 31,
+          "changes": [
+            "Build dimensioned envelope, floor and roof, full-height partitions, and clear door and window openings."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9625187406296851,
+            "recall": 0.4507848568790397,
+            "f1": 0.6140066062280969,
+            "predicted_pixels": 4669,
+            "reference_pixels": 16245,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.5,
+                787.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                461.25,
+                620
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_B/round_1/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_B/round_1/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_B/round_1/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_B/round_1/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_B/round_1/plan/valid_region.png"
+          },
+          "plan_f1": 0.6140066062280969,
+          "section": {
+            "type": "section",
+            "precision": 0.9573928480852143,
+            "recall": 0.27342598441777216,
+            "f1": 0.42536899021911767,
+            "predicted_pixels": 3943,
+            "reference_pixels": 18996,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                11.5,
+                322.25
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                462.75,
+                621.5
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 5522.834645669292,
+            "pdf": "results/five_scenes/steel0142025_B/round_1/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_B/round_1/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_B/round_1/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_B/round_1/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_B/round_1/section/valid_region.png"
+          },
+          "section_f1": 0.42536899021911767
+        },
+        {
+          "round": 2,
+          "model": "results/five_scenes/steel0142025_B/round_2/model.json",
+          "model_sha256": "12063ffe241ca8ce00b521bf1c348b2b983160489f77a3d6629eaad9c12a381e",
+          "physical_meshes": 47,
+          "changes": [
+            "Add sheet-derived steel posts and physical entry and folding bathroom door leaves in their drawn open positions."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9830894926847805,
+            "recall": 0.5241612803939674,
+            "f1": 0.6837580798515047,
+            "predicted_pixels": 5263,
+            "reference_pixels": 16245,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.5,
+                787.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                461.25,
+                620
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_B/round_2/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_B/round_2/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_B/round_2/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_B/round_2/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_B/round_2/plan/valid_region.png"
+          },
+          "plan_f1": 0.6837580798515047,
+          "section": {
+            "type": "section",
+            "precision": 0.9346955128205128,
+            "recall": 0.286428721836176,
+            "f1": 0.43848714724502585,
+            "predicted_pixels": 4992,
+            "reference_pixels": 18996,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                11.5,
+                322.25
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                462.75,
+                621.5
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 5522.834645669292,
+            "pdf": "results/five_scenes/steel0142025_B/round_2/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_B/round_2/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_B/round_2/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_B/round_2/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_B/round_2/section/valid_region.png"
+          },
+          "section_f1": 0.43848714724502585
+        },
+        {
+          "round": 3,
+          "model": "results/five_scenes/steel0142025_B/round_3/model.json",
+          "model_sha256": "64acbaf92f710a701ccf5014e03530f0640e12342e8a7a5f318ad00d9f01d119",
+          "physical_meshes": 107,
+          "changes": [
+            "Fit physical window frames, mullions, transoms, glazing and opaque service panels from the flat section."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.962372731297034,
+            "recall": 0.6108341028008618,
+            "f1": 0.747327142421069,
+            "predicted_pixels": 6777,
+            "reference_pixels": 16245,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.5,
+                787.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                461.25,
+                620
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_B/round_3/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_B/round_3/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_B/round_3/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_B/round_3/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_B/round_3/plan/valid_region.png"
+          },
+          "plan_f1": 0.747327142421069,
+          "section": {
+            "type": "section",
+            "precision": 0.905713728549142,
+            "recall": 0.48168035375868606,
+            "f1": 0.6288977511651993,
+            "predicted_pixels": 10256,
+            "reference_pixels": 18996,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                11.5,
+                322.25
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                462.75,
+                621.5
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 5522.834645669292,
+            "pdf": "results/five_scenes/steel0142025_B/round_3/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_B/round_3/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_B/round_3/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_B/round_3/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_B/round_3/section/valid_region.png"
+          },
+          "section_f1": 0.6288977511651993
+        },
+        {
+          "round": 4,
+          "model": "results/five_scenes/steel0142025_B/round_4/model.json",
+          "model_sha256": "cbcf6632f157cef9b2bd6e318c04cb9dfe9e0365ae94fee06b2221fdbdac0f62",
+          "physical_meshes": 118,
+          "changes": [
+            "Add sanitary fixtures with recessed basins and toilet bowls, plus the drawn Type E grab rails."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9210594315245478,
+            "recall": 0.6592797783933518,
+            "f1": 0.7684879981357382,
+            "predicted_pixels": 7740,
+            "reference_pixels": 16245,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.5,
+                787.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                461.25,
+                620
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_B/round_4/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_B/round_4/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_B/round_4/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_B/round_4/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_B/round_4/plan/valid_region.png"
+          },
+          "plan_f1": 0.7684879981357382,
+          "section": {
+            "type": "section",
+            "precision": 0.8942530869928512,
+            "recall": 0.496420299010318,
+            "f1": 0.6384322721695911,
+            "predicted_pixels": 10771,
+            "reference_pixels": 18996,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                11.5,
+                322.25
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                462.75,
+                621.5
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 5522.834645669292,
+            "pdf": "results/five_scenes/steel0142025_B/round_4/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_B/round_4/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_B/round_4/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_B/round_4/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_B/round_4/section/valid_region.png"
+          },
+          "section_f1": 0.6384322721695911
+        },
+        {
+          "round": 5,
+          "model": "results/five_scenes/steel0142025_B/round_5/model.json",
+          "model_sha256": "5e7b465724784829deb67d1f67c47f9897641ff0ac86cd9ae9a209ad19e9b4aa",
+          "physical_meshes": 131,
+          "changes": [
+            "Add the open-kitchen counter and cabinet with a cutout and recessed sink."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9096406160867085,
+            "recall": 0.7053862726992921,
+            "f1": 0.7945973012989416,
+            "predicted_pixels": 8765,
+            "reference_pixels": 16245,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.5,
+                787.5
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                461.25,
+                620
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_B/round_5/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_B/round_5/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_B/round_5/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_B/round_5/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_B/round_5/plan/valid_region.png"
+          },
+          "plan_f1": 0.7945973012989416,
+          "section": {
+            "type": "section",
+            "precision": 0.8776641829838849,
+            "recall": 0.5086860391661402,
+            "f1": 0.6440732072270628,
+            "predicted_pixels": 11542,
+            "reference_pixels": 18996,
+            "tolerance_px": 2.8348214285714284,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                11.5,
+                322.25
+              ],
+              "image_px_per_mm": 0.11339285714285714,
+              "source_horizontal_anchors_pt": [
+                462.75,
+                621.5
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 5522.834645669292,
+            "pdf": "results/five_scenes/steel0142025_B/round_5/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_B/round_5/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_B/round_5/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_B/round_5/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_B/round_5/section/valid_region.png"
+          },
+          "section_f1": 0.6440732072270628
+        }
+      ],
+      "source_plan": "results/five_scenes/steel0142025_B/source_plan.png",
+      "final_gate": {
+        "checks": [
+          {
+            "name": "overall plan width",
+            "mesh_mm": 2800,
+            "printed_mm": 2800,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true
+          },
+          {
+            "name": "overall plan depth",
+            "mesh_mm": 6400,
+            "printed_mm": 6400,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 6402.52,
+            "drawing_reading_residual_mm": 2.52
+          },
+          {
+            "name": "SFL to flat-section overhead",
+            "mesh_mm": 2648,
+            "printed_mm": 2648,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 2650.079,
+            "drawing_reading_residual_mm": 2.079
+          },
+          {
+            "name": "kitchen_window group width",
+            "mesh_mm": 1594.0,
+            "printed_mm": 1594,
+            "absolute_residual_mm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "name": "kitchen_window group height",
+            "mesh_mm": 1600,
+            "printed_mm": 1600,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1600.63,
+            "drawing_reading_residual_mm": 0.63
+          },
+          {
+            "name": "kitchen_window sill height above SFL",
+            "mesh_mm": 1000,
+            "printed_mm": 1000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1000.945,
+            "drawing_reading_residual_mm": 0.945
+          },
+          {
+            "name": "bath_window group width",
+            "mesh_mm": 734.0,
+            "printed_mm": 734,
+            "absolute_residual_mm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "name": "bath_window group height",
+            "mesh_mm": 1600,
+            "printed_mm": 1600,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1600.63,
+            "drawing_reading_residual_mm": 0.63
+          },
+          {
+            "name": "bath_window sill height above SFL",
+            "mesh_mm": 1000,
+            "printed_mm": 1000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1000.945,
+            "drawing_reading_residual_mm": 0.945
+          }
+        ],
+        "tolerance_mm": 25,
+        "mesh_structural_height_mm": 3101,
+        "overall_structural_height_from_printed_dimension": false,
+        "all_selected_printed_dimensions_within_tolerance": true,
+        "all_recorded_drawing_readings_within_tolerance": true,
+        "full_pdf_agreement": "incomplete",
+        "independent_review": "pending"
+      },
+      "verification_status": "selected printed dimensions checked and original PDF ink compared; full agreement incomplete"
+    },
+    {
+      "id": "steel0142025_E",
+      "title": "Steel Type E",
+      "sheet": "UN-05",
+      "page": 5,
+      "width_mm": 5620,
+      "depth_mm": 6400,
+      "module_count": 2,
+      "height_mm": 3101,
+      "height_status": "schematic estimate from section including drawn supports",
+      "source_pdf": "datasets/mic/raw_pdfs/steel_MIC0142025_GL.pdf",
+      "source_sha256": "2911f10c0f9689d143d0c3fda8d790b1eb1b8e09b12fd9863888d1edb233dd37",
+      "assumptions": [
+        "Overall structural height of 3,101 mm includes the drawn supports. Their underside, slab thickness and roof thickness are inferred from the section.",
+        "The displayed kitchen and sanitary models follow source footprints. Fixture vertical sizes, frame stock and door heights are schematic assumptions.",
+        "Window offsets, door openings, posts and undimensioned wall runs use visual reads from the plan or section. Printed dimensions govern wherever available.",
+        "Source drawing symbols, tile patterns, hidden service routes, ceiling hatches and A/C equipment are unresolved. The section ink diagnostic includes their visible marks.",
+        "Steel post and shell components meet at shared interfaces. Toilet pedestals leave 2 mm mesh clearance beneath the bowl cavity."
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "model": "results/five_scenes/steel0142025_E/round_1/model.json",
+          "model_sha256": "16c123d6ed98355acb31f51f7d7fae97f9235a54ea29b87d6b09d7edd3225725",
+          "physical_meshes": 51,
+          "changes": [
+            "Build dimensioned envelope, floor and roof, full-height partitions, and clear door and window openings."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9753710135775182,
+            "recall": 0.45079998371534424,
+            "f1": 0.6166122265447707,
+            "predicted_pixels": 6334,
+            "reference_pixels": 24563,
+            "tolerance_px": 2.8291814946619214,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.25,
+                783.25
+              ],
+              "image_px_per_mm": 0.11316725978647686,
+              "source_horizontal_anchors_pt": [
+                372.125,
+                690.125
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_E/round_1/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_E/round_1/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_E/round_1/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_E/round_1/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_E/round_1/plan/valid_region.png"
+          },
+          "plan_f1": 0.6166122265447707,
+          "section": {
+            "type": "section",
+            "precision": 0.9901192914809013,
+            "recall": 0.38812086928915696,
+            "f1": 0.5576473114741064,
+            "predicted_pixels": 8299,
+            "reference_pixels": 34649,
+            "tolerance_px": 2.834741992882562,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.25,
+                322.25
+              ],
+              "image_px_per_mm": 0.11338967971530249,
+              "source_horizontal_anchors_pt": [
+                372.125,
+                690.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 5549.30817610063,
+            "pdf": "results/five_scenes/steel0142025_E/round_1/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_E/round_1/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_E/round_1/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_E/round_1/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_E/round_1/section/valid_region.png"
+          },
+          "section_f1": 0.5576473114741064
+        },
+        {
+          "round": 2,
+          "model": "results/five_scenes/steel0142025_E/round_2/model.json",
+          "model_sha256": "dea8999a2c9eff0d670cea89e933e8a1c86990568e24f162105546a026062b7f",
+          "physical_meshes": 77,
+          "changes": [
+            "Add sheet-derived steel posts and physical entry and folding bathroom door leaves in their drawn open positions."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.990231150247661,
+            "recall": 0.5180556120994992,
+            "f1": 0.6802351084262424,
+            "predicted_pixels": 7268,
+            "reference_pixels": 24563,
+            "tolerance_px": 2.8291814946619214,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.25,
+                783.25
+              ],
+              "image_px_per_mm": 0.11316725978647686,
+              "source_horizontal_anchors_pt": [
+                372.125,
+                690.125
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_E/round_2/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_E/round_2/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_E/round_2/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_E/round_2/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_E/round_2/plan/valid_region.png"
+          },
+          "plan_f1": 0.6802351084262424,
+          "section": {
+            "type": "section",
+            "precision": 0.9161606090818454,
+            "recall": 0.4390025686166989,
+            "f1": 0.5935770204964027,
+            "predicted_pixels": 11033,
+            "reference_pixels": 34649,
+            "tolerance_px": 2.834741992882562,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.25,
+                322.25
+              ],
+              "image_px_per_mm": 0.11338967971530249,
+              "source_horizontal_anchors_pt": [
+                372.125,
+                690.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 5549.30817610063,
+            "pdf": "results/five_scenes/steel0142025_E/round_2/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_E/round_2/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_E/round_2/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_E/round_2/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_E/round_2/section/valid_region.png"
+          },
+          "section_f1": 0.5935770204964027
+        },
+        {
+          "round": 3,
+          "model": "results/five_scenes/steel0142025_E/round_3/model.json",
+          "model_sha256": "9a65b36a22e7a6b1f4cfe5f2f9ae566a99bb6e66b3f3c89356dabd2c26175072",
+          "physical_meshes": 192,
+          "changes": [
+            "Fit physical window frames, mullions, transoms, glazing and opaque service panels from the flat section."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9210844587784721,
+            "recall": 0.5990310629809062,
+            "f1": 0.7259424623184653,
+            "predicted_pixels": 9922,
+            "reference_pixels": 24563,
+            "tolerance_px": 2.8291814946619214,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.25,
+                783.25
+              ],
+              "image_px_per_mm": 0.11316725978647686,
+              "source_horizontal_anchors_pt": [
+                372.125,
+                690.125
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_E/round_3/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_E/round_3/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_E/round_3/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_E/round_3/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_E/round_3/plan/valid_region.png"
+          },
+          "plan_f1": 0.7259424623184653,
+          "section": {
+            "type": "section",
+            "precision": 0.9422458105227967,
+            "recall": 0.6686195849808075,
+            "f1": 0.7821932292296826,
+            "predicted_pixels": 23929,
+            "reference_pixels": 34649,
+            "tolerance_px": 2.834741992882562,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.25,
+                322.25
+              ],
+              "image_px_per_mm": 0.11338967971530249,
+              "source_horizontal_anchors_pt": [
+                372.125,
+                690.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 5549.30817610063,
+            "pdf": "results/five_scenes/steel0142025_E/round_3/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_E/round_3/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_E/round_3/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_E/round_3/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_E/round_3/section/valid_region.png"
+          },
+          "section_f1": 0.7821932292296826
+        },
+        {
+          "round": 4,
+          "model": "results/five_scenes/steel0142025_E/round_4/model.json",
+          "model_sha256": "ed93d193773b9daebc38c59675ee56b47701af57e1a3f701038ae727c35ea27d",
+          "physical_meshes": 206,
+          "changes": [
+            "Add sanitary fixtures with recessed basins and toilet bowls, plus the drawn Type E grab rails."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9080569543323493,
+            "recall": 0.6753653869641331,
+            "f1": 0.7746135953165886,
+            "predicted_pixels": 11518,
+            "reference_pixels": 24563,
+            "tolerance_px": 2.8291814946619214,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.25,
+                783.25
+              ],
+              "image_px_per_mm": 0.11316725978647686,
+              "source_horizontal_anchors_pt": [
+                372.125,
+                690.125
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_E/round_4/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_E/round_4/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_E/round_4/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_E/round_4/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_E/round_4/plan/valid_region.png"
+          },
+          "plan_f1": 0.7746135953165886,
+          "section": {
+            "type": "section",
+            "precision": 0.9193334138389083,
+            "recall": 0.6720251666714768,
+            "f1": 0.7764625750955547,
+            "predicted_pixels": 24843,
+            "reference_pixels": 34649,
+            "tolerance_px": 2.834741992882562,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.25,
+                322.25
+              ],
+              "image_px_per_mm": 0.11338967971530249,
+              "source_horizontal_anchors_pt": [
+                372.125,
+                690.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 5549.30817610063,
+            "pdf": "results/five_scenes/steel0142025_E/round_4/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_E/round_4/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_E/round_4/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_E/round_4/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_E/round_4/section/valid_region.png"
+          },
+          "section_f1": 0.7764625750955547
+        },
+        {
+          "round": 5,
+          "model": "results/five_scenes/steel0142025_E/round_5/model.json",
+          "model_sha256": "11f7859ea8c3d422f092e6753034e04d2da441e61325db7027646d26c164fa34",
+          "physical_meshes": 219,
+          "changes": [
+            "Add the open-kitchen counter and cabinet with a cutout and recessed sink."
+          ],
+          "plan": {
+            "type": "plan",
+            "precision": 0.9071111815014254,
+            "recall": 0.7157106216667345,
+            "f1": 0.8001237182859773,
+            "predicted_pixels": 12628,
+            "reference_pixels": 24563,
+            "tolerance_px": 2.8291814946619214,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.25,
+                783.25
+              ],
+              "image_px_per_mm": 0.11316725978647686,
+              "source_horizontal_anchors_pt": [
+                372.125,
+                690.125
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                0
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "cut_height_mm": 1565,
+            "section_y_mm": null,
+            "pdf": "results/five_scenes/steel0142025_E/round_5/plan/pdf.png",
+            "projection": "results/five_scenes/steel0142025_E/round_5/plan/projection.png",
+            "overlay": "results/five_scenes/steel0142025_E/round_5/plan/overlay.png",
+            "difference": "results/five_scenes/steel0142025_E/round_5/plan/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_E/round_5/plan/valid_region.png"
+          },
+          "plan_f1": 0.8001237182859773,
+          "section": {
+            "type": "section",
+            "precision": 0.898989122496829,
+            "recall": 0.6809431729631447,
+            "f1": 0.7749199219376961,
+            "predicted_pixels": 26017,
+            "reference_pixels": 34649,
+            "tolerance_px": 2.834741992882562,
+            "calibration": {
+              "method": "printed_width_uniform_scale",
+              "image_origin_px": [
+                12.25,
+                322.25
+              ],
+              "image_px_per_mm": 0.11338967971530249,
+              "source_horizontal_anchors_pt": [
+                372.125,
+                690.75
+              ],
+              "candidate_fitting_allowed": false
+            },
+            "frame": {
+              "origin_mm": [
+                0,
+                0,
+                365
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ],
+              "v": [
+                0,
+                0,
+                1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "cut_height_mm": null,
+            "section_y_mm": 5549.30817610063,
+            "pdf": "results/five_scenes/steel0142025_E/round_5/section/pdf.png",
+            "projection": "results/five_scenes/steel0142025_E/round_5/section/projection.png",
+            "overlay": "results/five_scenes/steel0142025_E/round_5/section/overlay.png",
+            "difference": "results/five_scenes/steel0142025_E/round_5/section/difference.png",
+            "valid_region": "results/five_scenes/steel0142025_E/round_5/section/valid_region.png"
+          },
+          "section_f1": 0.7749199219376961
+        }
+      ],
+      "source_plan": "results/five_scenes/steel0142025_E/source_plan.png",
+      "final_gate": {
+        "checks": [
+          {
+            "name": "overall plan width",
+            "mesh_mm": 5620,
+            "printed_mm": 5620,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true
+          },
+          {
+            "name": "overall plan depth",
+            "mesh_mm": 6400,
+            "printed_mm": 6400,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 6413.074,
+            "drawing_reading_residual_mm": 13.074
+          },
+          {
+            "name": "SFL to flat-section overhead",
+            "mesh_mm": 2648,
+            "printed_mm": 2648,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 2652.358,
+            "drawing_reading_residual_mm": 4.358
+          },
+          {
+            "name": "bath_window_west group width",
+            "mesh_mm": 734.0,
+            "printed_mm": 734,
+            "absolute_residual_mm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "name": "bath_window_west group height",
+            "mesh_mm": 1600,
+            "printed_mm": 1600,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1600.675,
+            "drawing_reading_residual_mm": 0.675
+          },
+          {
+            "name": "bath_window_west sill height above SFL",
+            "mesh_mm": 1000,
+            "printed_mm": 1000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1000.973,
+            "drawing_reading_residual_mm": 0.973
+          },
+          {
+            "name": "bath_window_east group width",
+            "mesh_mm": 734.0,
+            "printed_mm": 734,
+            "absolute_residual_mm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "name": "bath_window_east group height",
+            "mesh_mm": 1600,
+            "printed_mm": 1600,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1600.675,
+            "drawing_reading_residual_mm": 0.675
+          },
+          {
+            "name": "bath_window_east sill height above SFL",
+            "mesh_mm": 1000,
+            "printed_mm": 1000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1000.973,
+            "drawing_reading_residual_mm": 0.973
+          },
+          {
+            "name": "vestibule_window group width",
+            "mesh_mm": 360.0,
+            "printed_mm": 360,
+            "absolute_residual_mm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "name": "vestibule_window group height",
+            "mesh_mm": 1600,
+            "printed_mm": 1600,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1600.675,
+            "drawing_reading_residual_mm": 0.675
+          },
+          {
+            "name": "vestibule_window sill height above SFL",
+            "mesh_mm": 1000,
+            "printed_mm": 1000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1000.973,
+            "drawing_reading_residual_mm": 0.973
+          },
+          {
+            "name": "east_module_west_window group width",
+            "mesh_mm": 780.0,
+            "printed_mm": 780,
+            "absolute_residual_mm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "name": "east_module_west_window group height",
+            "mesh_mm": 1600,
+            "printed_mm": 1600,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1600.675,
+            "drawing_reading_residual_mm": 0.675
+          },
+          {
+            "name": "east_module_west_window sill height above SFL",
+            "mesh_mm": 1000,
+            "printed_mm": 1000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1000.973,
+            "drawing_reading_residual_mm": 0.973
+          },
+          {
+            "name": "kitchen_window group width",
+            "mesh_mm": 1497.0,
+            "printed_mm": 1497,
+            "absolute_residual_mm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "name": "kitchen_window group height",
+            "mesh_mm": 1600,
+            "printed_mm": 1600,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1600.675,
+            "drawing_reading_residual_mm": 0.675
+          },
+          {
+            "name": "kitchen_window sill height above SFL",
+            "mesh_mm": 1000,
+            "printed_mm": 1000,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true,
+            "drawing_reading_mm": 1000.973,
+            "drawing_reading_residual_mm": 0.973
+          },
+          {
+            "name": "west module width",
+            "mesh_mm": 2800,
+            "printed_mm": 2800,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true
+          },
+          {
+            "name": "intermodule gap",
+            "mesh_mm": 20,
+            "printed_mm": 20,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true
+          },
+          {
+            "name": "east module width",
+            "mesh_mm": 2800,
+            "printed_mm": 2800,
+            "absolute_residual_mm": 0,
+            "within_tolerance": true
+          }
+        ],
+        "tolerance_mm": 25,
+        "mesh_structural_height_mm": 3101,
+        "overall_structural_height_from_printed_dimension": false,
+        "all_selected_printed_dimensions_within_tolerance": true,
+        "all_recorded_drawing_readings_within_tolerance": true,
+        "full_pdf_agreement": "incomplete",
+        "independent_review": "pending"
+      },
+      "verification_status": "selected printed dimensions checked and original PDF ink compared; full agreement incomplete"
+    }
+  ]
+}

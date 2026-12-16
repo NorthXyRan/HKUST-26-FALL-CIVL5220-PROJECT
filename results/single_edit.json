@@ -1,0 +1,85 @@
+{
+  "datasets": {
+    "mic": {
+      "plans": 45,
+      "instance_f1": 89.38,
+      "argument_f1": 96.16,
+      "module_iou": 94.68,
+      "unit_iou": 94.79,
+      "room_iou": 92.49,
+      "broke_a_requirement": 44,
+      "new_geometric_violation": 14,
+      "kept_everything": 1
+    },
+    "gni": {
+      "plans": 1225,
+      "instance_f1": 95.46,
+      "argument_f1": 98.16,
+      "module_iou": 96.39,
+      "unit_iou": 95.14,
+      "room_iou": 98.22,
+      "broke_a_requirement": 1203,
+      "new_geometric_violation": 385,
+      "kept_everything": 22
+    },
+    "mendeley": {
+      "plans": 17,
+      "instance_f1": 98.91,
+      "argument_f1": 99.55,
+      "module_iou": 99.45,
+      "unit_iou": 99.12,
+      "room_iou": 99.54,
+      "broke_a_requirement": 17,
+      "new_geometric_violation": 2,
+      "kept_everything": 0
+    },
+    "shaw": {
+      "plans": 4,
+      "instance_f1": 98.74,
+      "argument_f1": 99.72,
+      "module_iou": 99.66,
+      "unit_iou": 100.0,
+      "room_iou": 99.82,
+      "broke_a_requirement": 4,
+      "new_geometric_violation": 3,
+      "kept_everything": 0
+    }
+  },
+  "pooled": {
+    "plans": 1291,
+    "instance_f1": 95.6,
+    "argument_f1": 98.22,
+    "module_iou": 96.63,
+    "unit_iou": 95.42,
+    "room_iou": 98.21,
+    "broke_a_requirement": 1268,
+    "new_geometric_violation": 404,
+    "kept_everything": 23
+  },
+  "by_length": [
+    {
+      "statements": "1-10",
+      "plans": 436,
+      "mean_instance_f1": 77.76,
+      "new_violation_percent": 26.38
+    },
+    {
+      "statements": "11-30",
+      "plans": 566,
+      "mean_instance_f1": 94.64,
+      "new_violation_percent": 34.28
+    },
+    {
+      "statements": "31-100",
+      "plans": 266,
+      "mean_instance_f1": 97.72,
+      "new_violation_percent": 34.21
+    },
+    {
+      "statements": "over 100",
+      "plans": 23,
+      "mean_instance_f1": 99.15,
+      "new_violation_percent": 17.39
+    }
+  ]
+}

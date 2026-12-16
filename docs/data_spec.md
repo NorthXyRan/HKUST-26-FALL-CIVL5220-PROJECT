@@ -112,7 +112,7 @@ python pipeline/pdf2json.py --from-extraction saved_audits/ --output datasets/mi
 ```
 
 The default input is `raw_pdfs/` so dimensions and adjacent views retain their original context. `--input
-datasets/mic/panels` remains supported; choose original sheets or panels, since mixing them duplicates designs.
+datasets/mic/panels` also works after `pipeline/split_mic.py` has rebuilt the panels; choose original sheets or panels, since mixing them duplicates designs.
 `unseen.json` and `dataset.json` contain only the current invocation's records. Always run the complete selected
 source set for the final aggregate; a one-source trial replaces the aggregate with that trial's records.
 `--code-only` is a legacy diagnostic option and deliberately does not emit a complete dataset record.

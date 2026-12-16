@@ -13,7 +13,7 @@ error bound. Native Revit execution has not been performed.
 | Folder | Contents |
 |---|---|
 | `raw_pdfs/` | 96 HK BD accepted MiC general-layout PDFs, 2018–2026 |
-| `panels/` | 621 drawing panels plus page previews and the original split manifest |
+| `panels/` | Not stored. `python pipeline/split_mic.py` rebuilds the 621 drawing panels and page previews from `raw_pdfs/` |
 | `manual_extractions/` | Initial 7 source audits / 28 pages, with unknown dimensions retained as null |
 | `estimated_extractions/` | Completed annotations for 45 drawn residential views, including duplicates/rotations; per-object basis/evidence, room/unit semantics and original transcriptions |
 | `extracted/` | Usable Text2MBL records, source review, validation report and layout preview |
@@ -84,5 +84,4 @@ python -m framework.eval --data datasets/mic/extracted --split unseen --method o
 Note: 3 groups (6 records) of d2 briefs are word-for-word identical while their programs differ; the
 omission-aware score is the meaningful one for them.
 
-Details: [data spec](../../docs/data_spec.md). The panel manifest still contains CHIU's original absolute input
-path; its per-panel paths are relative and remain valid.
+Details: [data spec](../../docs/data_spec.md).

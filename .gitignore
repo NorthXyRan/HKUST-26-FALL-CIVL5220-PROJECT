@@ -12,6 +12,7 @@ _local/
 *.nwd
 *.nwc
 *.ifc
+!results/five_scenes/**/*.ifc
 
 # Python
 __pycache__/
@@ -29,5 +30,8 @@ venv/
 datasets/mic/extracted/_cache/
 datasets/mic/extracted/_previews/
 
-# Experiment outputs (commit summaries, not raw runs)
+# Drawing panels, rebuilt from raw_pdfs/ with pipeline/split_mic.py
+datasets/mic/panels/
+
+# Experiment outputs (summaries go to results/)
 runs/
