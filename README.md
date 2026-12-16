@@ -21,6 +21,10 @@ Our system turns a written housing brief into a modular building layout (MBL) pr
 | [`revit/`](revit/) | The original Text2MBL C# library, for reference |
 | [`tests/`](tests/), [`docs/`](docs/) | Tests and data format notes |
 
+## Restore the original BIM models
+
+Run `python3 pipeline/restore_bim.py` from the repository root with Python 3.9 or later. Allow 6 GiB of free space after cloning. The script joins split archives and verifies all 234 models using SHA256. Existing files are preserved. To restore just one dataset, append `gni`, `mendeley` or `shaw` to the command. See [BIM export instructions](pipeline/BIM.md) for generating floor plans.
+
 ## How it works
 
 1. The [planner and coder](framework/agents/agents.py) extract spatial requirements and write the layout code.

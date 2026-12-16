@@ -25,3 +25,7 @@ python3 -m framework.eval --data datasets/gni/extracted --split unseen --method 
 ```
 
 The original IFC geometry was projected into floor views and interpreted as schematic MBL. Source attribution: Wang, Fuchs, Wu, Esser, Wrabel and Borrmann (2026), Technical University of Munich. [GNI BIM Dataset](https://zenodo.org/records/19722012). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Restore the models
+
+The [raw folder](raw/) contains 15 numbered ZIP parts. From the repository root, run `python3 pipeline/restore_bim.py gni` with Python 3.9 or later. The script reads all parts in order and checks the 224 original files against [bim_sha256.json](bim_sha256.json). It restores the models inside `raw/` and preserves existing files. A different local copy stops the restore for this dataset.

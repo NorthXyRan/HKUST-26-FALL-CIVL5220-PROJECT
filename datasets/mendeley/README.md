@@ -21,3 +21,7 @@ python3 -m framework.eval --data datasets/mendeley/extracted --split unseen --me
 The original IFC geometry was projected into floor views and interpreted as schematic MBL. Residential architecture and structure levels for the same storey were grouped. The floor set excludes roof and upper slab views.
 
 Source attribution: Zhengtao Wang (2025). [BIM Spatial Models for Construction Dependency Inference and Scheduling Optimization](https://data.mendeley.com/datasets/fm9myphk9g/1), version 1, DOI 10.17632/fm9myphk9g.1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Restore the models
+
+The [raw folder](raw/) contains a single ZIP. From the repository root, run `python3 pipeline/restore_bim.py mendeley` with Python 3.9 or later. The script reads all parts in order and checks the 3 original files against [bim_sha256.json](bim_sha256.json). It restores the models inside `raw/` and preserves existing files. A different local copy stops the restore for this dataset.
